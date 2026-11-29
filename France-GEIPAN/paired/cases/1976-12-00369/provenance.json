@@ -3,36 +3,36 @@
   "document_id": "doc-e6d45e3952474928573ba66b",
   "extraction": {
     "engine": "python-html-parser",
-    "generated_at": "2026-08-27T00:49:53Z",
+    "generated_at": "2026-11-29T09:22:44Z",
     "mode": "archived-structured-html",
     "tools": {
       "reader": "python.html.parser"
     }
   },
-  "generated_at": "2026-08-27T00:49:53Z",
+  "generated_at": "2026-11-29T09:22:44Z",
   "page_count": 1,
   "pipeline_version": "ufo-files-french-pipeline/1.0.2",
-  "qa_status": "needs-review",
+  "qa_status": "pass",
   "remaining_manual_review_count": 11,
   "runtime": {
     "machine": "arm64",
-    "platform": "macOS-26.6.2-arm64-arm-64bit-Mach-O",
-    "python": "3.14.6"
+    "platform": "macOS-27.0-arm64-arm-64bit-Mach-O",
+    "python": "3.13.15"
   },
   "schema": "ufo-files-french-provenance/v1",
   "segment_count": 11,
-  "source_bytes": 18685,
-  "source_sha256": "32aa158ba239d467b98a6f0835b26440d4f799df115e41d81cfd515a8a76fcdc",
+  "source_bytes": 18703,
+  "source_sha256": "95d95d6782144ef3f34122624caaeba134f3ec485c1eef3f28e60fa29ac4bb0e",
   "status": "complete",
   "translation": {
-    "generated_at": "2026-08-27T00:49:53Z",
+    "generated_at": "2026-11-29T09:22:44Z",
     "method": "local-mlx-lm",
     "model": "mlx-community/aya-expanse-8b-4bit",
     "model_revision": "3a7cee37dd4ab4ed76642f61f6253da4748e63ba",
-    "prompt_sha256": "2212752d6ec719b84c87d65b09fe6ecd9c52f6b671c5f793ff2b80fd0934d6b0",
-    "review_status": "needs-review",
+    "prompt_sha256": "6e05a472dd3a9630569cd08a1cdb536271348d81c7b54228eca5c68644d7eee2",
+    "review_status": "machine-unreviewed",
     "runtime_version": "0.30.7",
-    "workflow_version": "fr-en-geipan-translation-prompt/v1"
+    "workflow_version": "fr-en-geipan-translation-prompt/v5"
   },
-  "translation_text_sha256": "b756f1588e7857b862e044db2d1e9d6197aa46a3e7e7f1a252d67223550ae1b6"
+  "translation_text_sha256": "0d4b77e72dd6ad4b2d399c2ff622c6d0e9db30e06c5dd49ad2f49cab669e49c0"
 }

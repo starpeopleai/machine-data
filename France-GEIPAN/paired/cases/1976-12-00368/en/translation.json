@@ -43,15 +43,15 @@
           "field": "region",
           "page_id": "page-962e5b5b1da80bc30f44d7db",
           "qa_findings": [],
-          "review_status": "machine-unreviewed",
+          "review_status": "not-required",
           "segment_id": "seg-7c483401719a0618a99fd996",
           "segment_index": 3,
           "source_segment_id": "seg-7c483401719a0618a99fd996",
           "source_text_sha256": "059d12cde048b669eed10ebe9246935a60ce3b994b570c9f85a3754a09ccc658",
           "start_ms": null,
-          "status": "machine-unreviewed",
-          "text": "Region: Provence-Alpes-Côte d'Azur",
-          "translation_text_sha256": "e7afbc080811fff103dcb9e287dd1fb0a0d689053bdf08eda8087b1d27065051"
+          "status": "not-required",
+          "text": "Region: Provence Alpes Cote d'azur",
+          "translation_text_sha256": "5b14e3b48b2fdd5900bcdae8dd5e713b6bef4d1cdf3d01cda781d5947af25b87"
         },
         {
           "end_ms": null,
@@ -59,13 +59,13 @@
           "field": "department",
           "page_id": "page-962e5b5b1da80bc30f44d7db",
           "qa_findings": [],
-          "review_status": "machine-unreviewed",
+          "review_status": "not-required",
           "segment_id": "seg-5b06df7c75a20314b48a5259",
           "segment_index": 4,
           "source_segment_id": "seg-5b06df7c75a20314b48a5259",
           "source_text_sha256": "5f3096cf23bffe593c8afeead3d385551adbc8004b42a3b3277cae5903901074",
           "start_ms": null,
-          "status": "machine-unreviewed",
+          "status": "not-required",
           "text": "Department: Var",
           "translation_text_sha256": "1d3ec2af506cbf320d2570d521ea5248fd2d431e94ba28a8c429ab749687afb4"
         },
@@ -123,15 +123,15 @@
           "field": "documents",
           "page_id": "page-962e5b5b1da80bc30f44d7db",
           "qa_findings": [],
-          "review_status": "machine-unreviewed",
+          "review_status": "not-required",
           "segment_id": "seg-624443b981e93ad701bbeb74",
           "segment_index": 8,
           "source_segment_id": "seg-624443b981e93ad701bbeb74",
           "source_text_sha256": "95702b5799a7d6e54732838d03dad88690bbc44d2609579d72d005aa7560a896",
           "start_ms": null,
-          "status": "machine-unreviewed",
-          "text": "Documents: PV n° 37 (1976309130).pdf",
-          "translation_text_sha256": "fe922a42712c99b508b85956f8341db23be39918c3c5afd16b12c60404738f1d"
+          "status": "not-required",
+          "text": "Documents: PV n°37 (1976309130).pdf",
+          "translation_text_sha256": "95702b5799a7d6e54732838d03dad88690bbc44d2609579d72d005aa7560a896"
         },
         {
           "end_ms": null,
@@ -139,13 +139,13 @@
           "field": "testimonies",
           "page_id": "page-962e5b5b1da80bc30f44d7db",
           "qa_findings": [],
-          "review_status": "machine-unreviewed",
+          "review_status": "not-required",
           "segment_id": "seg-f010edc11c1fd7f5a933277d",
           "segment_index": 9,
           "source_segment_id": "seg-f010edc11c1fd7f5a933277d",
           "source_text_sha256": "2c8e9657702cf3dfc68e169f991a368a0159f8827cdbcc136d98064ebf5434c5",
           "start_ms": null,
-          "status": "machine-unreviewed",
+          "status": "not-required",
           "text": "Testimonies: SAINT-TROPEZ (83) 09.12.1976",
           "translation_text_sha256": "a9d336b2dd9ca7caa020e6d16390c0641447777c4b4257d708fdcb3de47b3a01"
         },
@@ -178,8 +178,8 @@
           "source_text_sha256": "c8903d212042c1968c1f4aca23c5ee49aae64d6024d79491fa263e5dbd413c46",
           "start_ms": null,
           "status": "machine-unreviewed",
-          "text": "Description: On December 9, 1976, a couple out for a walk noticed a stationary, bright white light in the sky. They were very surprised by the variations in light intensity, followed by its rapid and silent movement towards the southeast. No other witnesses were found for this phenomenon, for which we have limited information.",
-          "translation_text_sha256": "680e9de0a8ef6d86db3a6b9d75a316a1d424014d5fe8293db509418695b1efdd"
+          "text": "Description: On December 9, 1976, a couple out for a walk noticed a stationary bright white light in the sky. They were very surprised by the variations in light intensity, then by its rapid and silent movement towards the southeast. No other testimony about this phenomenon was collected, for which we lack information.",
+          "translation_text_sha256": "fc41334e10a91de448c2f7f7b59cfe11e21963aca7e1af5a851432fdf3b89ce1"
         }
       ],
       "source_page_id": "page-962e5b5b1da80bc30f44d7db"
@@ -190,13 +190,13 @@
   "source_language": "fr-FR",
   "target_language": "en",
   "translation": {
-    "generated_at": "2026-08-26T03:45:15Z",
+    "generated_at": "2026-11-29T08:48:35Z",
     "method": "local-mlx-lm",
     "model": "mlx-community/aya-expanse-8b-4bit",
     "model_revision": "3a7cee37dd4ab4ed76642f61f6253da4748e63ba",
-    "prompt_sha256": "2212752d6ec719b84c87d65b09fe6ecd9c52f6b671c5f793ff2b80fd0934d6b0",
+    "prompt_sha256": "6e05a472dd3a9630569cd08a1cdb536271348d81c7b54228eca5c68644d7eee2",
     "review_status": "machine-unreviewed",
     "runtime_version": "0.30.7",
-    "workflow_version": "fr-en-geipan-translation-prompt/v1"
+    "workflow_version": "fr-en-geipan-translation-prompt/v5"
   }
 }

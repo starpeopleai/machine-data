@@ -43,15 +43,15 @@
           "field": "region",
           "page_id": "page-b77fa7a91206c3feabe318a0",
           "qa_findings": [],
-          "review_status": "machine-unreviewed",
+          "review_status": "not-required",
           "segment_id": "seg-bf0faf08fa419c463ec4677d",
           "segment_index": 3,
           "source_segment_id": "seg-bf0faf08fa419c463ec4677d",
           "source_text_sha256": "059d12cde048b669eed10ebe9246935a60ce3b994b570c9f85a3754a09ccc658",
           "start_ms": null,
-          "status": "machine-unreviewed",
-          "text": "Region: Provence-Alpes-Côte d'Azur",
-          "translation_text_sha256": "e7afbc080811fff103dcb9e287dd1fb0a0d689053bdf08eda8087b1d27065051"
+          "status": "not-required",
+          "text": "Region: Provence Alpes Cote d'azur",
+          "translation_text_sha256": "5b14e3b48b2fdd5900bcdae8dd5e713b6bef4d1cdf3d01cda781d5947af25b87"
         },
         {
           "end_ms": null,
@@ -59,13 +59,13 @@
           "field": "department",
           "page_id": "page-b77fa7a91206c3feabe318a0",
           "qa_findings": [],
-          "review_status": "machine-unreviewed",
+          "review_status": "not-required",
           "segment_id": "seg-3a6f876efe5752e3620680ef",
           "segment_index": 4,
           "source_segment_id": "seg-3a6f876efe5752e3620680ef",
           "source_text_sha256": "f8f9b5bb123c593e2b542fd0dfe7ecb03f2b1eeac4a26829dcb70d792d0de5fe",
           "start_ms": null,
-          "status": "machine-unreviewed",
+          "status": "not-required",
           "text": "Department: Alpes-de-Haute-Provence",
           "translation_text_sha256": "c588adbe4961b15d3a08773db7fc80e4b28c2c0202851f8fba0c41e6be149404"
         },
@@ -123,15 +123,15 @@
           "field": "documents",
           "page_id": "page-b77fa7a91206c3feabe318a0",
           "qa_findings": [],
-          "review_status": "machine-unreviewed",
+          "review_status": "not-required",
           "segment_id": "seg-4b00090004dc359eb46c11bb",
           "segment_index": 8,
           "source_segment_id": "seg-4b00090004dc359eb46c11bb",
           "source_text_sha256": "d82cf6771e93b40ad6cbc36bcfb52ebbaf69936d8c1467095db2529750be03a9",
           "start_ms": null,
-          "status": "machine-unreviewed",
-          "text": "Documents: PV n° 134 (1976309131).pdf",
-          "translation_text_sha256": "7bd59180df07045033db431bf9f08e73b717e93c3969d0575e793e0f014782e7"
+          "status": "not-required",
+          "text": "Documents: PV n°134 (1976309131).pdf",
+          "translation_text_sha256": "d82cf6771e93b40ad6cbc36bcfb52ebbaf69936d8c1467095db2529750be03a9"
         },
         {
           "end_ms": null,
@@ -139,13 +139,13 @@
           "field": "testimonies",
           "page_id": "page-b77fa7a91206c3feabe318a0",
           "qa_findings": [],
-          "review_status": "machine-unreviewed",
+          "review_status": "not-required",
           "segment_id": "seg-4f996ae7d1752eb61e8353fa",
           "segment_index": 9,
           "source_segment_id": "seg-4f996ae7d1752eb61e8353fa",
           "source_text_sha256": "c93a198c8ec060937df8e86fa2b39c09990c734a320be2e4ae0aa681f71e4ca5",
           "start_ms": null,
-          "status": "machine-unreviewed",
+          "status": "not-required",
           "text": "Testimonies: MEYRONNES (04) 08.12.1976 T1 MEYRONNES (04) 08.12.1976 T2 MEYRONNES (04) 08.12.1976 T3 MEYRONNES (04) 08.12.1976 T4 MEYRONNES (04) 08.12.1976 T5",
           "translation_text_sha256": "d42f5b9908f8951d79813007ab160f33f70c6178a1aace08be3f2cda180e3ef5"
         },
@@ -173,19 +173,9 @@
           "qa_findings": [
             {
               "added_in_translation": [],
-              "check": "dates",
-              "missing_from_translation": [
-                "1976-12-09"
-              ],
-              "severity": "error",
-              "status": "mismatch"
-            },
-            {
-              "added_in_translation": [],
               "check": "numbers",
               "missing_from_translation": [
-                "10",
-                "6"
+                "10"
               ],
               "severity": "warning",
               "status": "mismatch"
@@ -198,8 +188,8 @@
           "source_text_sha256": "2c9934da635946dd2e980e54371c679cb67a8f0c5e0c74fc6466ac9a3fcc2c57",
           "start_ms": null,
           "status": "needs-review",
-          "text": "Description: On the nights of December 8 and 9, 1976, around 11 PM, military personnel observed for a few seconds several round, unidentified flying objects (UFOs) in the sky that they did not recognize. The UFOs moved slowly and silently from the southeast towards the northwest. About ten kilometers away, a dog handler noticed that on the same nights, his ten dogs had unusually barked at death. Another testimony was collected regarding an observation made six weeks earlier: a witness saw a red light rising into the sky at the foot of the ridges before disappearing behind a peak. Surveillance was established from December 12 to 30 following the military's deposition, but no other observations were reported.",
-          "translation_text_sha256": "c747ce3a51d82abfe04a682e99fc1ee0985dd9a30bb84afb691ee96fa1dedab0"
+          "text": "Description: On the nights of December 8 and 9, 1976, around 11 PM, military personnel observed for several seconds several round flying objects in the sky that they did not recognize. They move slowly and silently from the SE towards the NW. At a distance of about ten kilometers, a canine unit will confirm that during these same nights, their ten dogs have unusually barked and screamed at death. Another witness statement will be collected regarding an observation made 6 weeks prior: a witness saw a red light rising into the sky at the foot of the ridges before disappearing behind a peak. Surveillance will be established from December 12 to 30 following the military's testimony, but no other observations will be reported.",
+          "translation_text_sha256": "e00e13dc112269d9a46b27420af723353a6fa13f32229e808063fe5ea67b2f73"
         }
       ],
       "source_page_id": "page-b77fa7a91206c3feabe318a0"
@@ -210,13 +200,13 @@
   "source_language": "fr-FR",
   "target_language": "en",
   "translation": {
-    "generated_at": "2026-09-08T21:33:29Z",
+    "generated_at": "2026-11-29T08:42:41Z",
     "method": "local-mlx-lm",
     "model": "mlx-community/aya-expanse-8b-4bit",
     "model_revision": "3a7cee37dd4ab4ed76642f61f6253da4748e63ba",
-    "prompt_sha256": "2212752d6ec719b84c87d65b09fe6ecd9c52f6b671c5f793ff2b80fd0934d6b0",
+    "prompt_sha256": "6e05a472dd3a9630569cd08a1cdb536271348d81c7b54228eca5c68644d7eee2",
     "review_status": "needs-review",
     "runtime_version": "0.30.7",
-    "workflow_version": "fr-en-geipan-translation-prompt/v1"
+    "workflow_version": "fr-en-geipan-translation-prompt/v5"
   }
 }

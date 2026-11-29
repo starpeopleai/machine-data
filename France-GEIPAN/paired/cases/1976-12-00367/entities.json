@@ -1,33 +1,5 @@
 {
-  "entities": [
-    {
-      "aliases": [
-        "UFOs"
-      ],
-      "category": "subject",
-      "counting_policy": "one occurrence per canonical source segment; translation is supplemental",
-      "entity_id": "ent-f513cab0f766319c28769063",
-      "evidence_languages": [
-        "en"
-      ],
-      "mention_count": 1,
-      "name": "UFO",
-      "source_segment_ids": [
-        "seg-673cd91cc4e021bf09629edb"
-      ]
-    }
-  ],
-  "occurrences": [
-    {
-      "entity_id": "ent-f513cab0f766319c28769063",
-      "languages": [
-        "en"
-      ],
-      "mentions": [
-        "UFOs"
-      ],
-      "source_segment_id": "seg-673cd91cc4e021bf09629edb"
-    }
-  ],
+  "entities": [],
+  "occurrences": [],
   "schema": "ufo-files-cross-language-entities/v1"
 }

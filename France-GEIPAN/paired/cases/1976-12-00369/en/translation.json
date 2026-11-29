@@ -43,15 +43,15 @@
           "field": "region",
           "page_id": "page-66779e787b8a6e45f353a065",
           "qa_findings": [],
-          "review_status": "machine-unreviewed",
+          "review_status": "not-required",
           "segment_id": "seg-c46a86111de284c02f93f412",
           "segment_index": 3,
           "source_segment_id": "seg-c46a86111de284c02f93f412",
           "source_text_sha256": "059d12cde048b669eed10ebe9246935a60ce3b994b570c9f85a3754a09ccc658",
           "start_ms": null,
-          "status": "machine-unreviewed",
-          "text": "Region: Provence-Alpes-Côte d'Azur",
-          "translation_text_sha256": "e7afbc080811fff103dcb9e287dd1fb0a0d689053bdf08eda8087b1d27065051"
+          "status": "not-required",
+          "text": "Region: Provence Alpes Cote d'azur",
+          "translation_text_sha256": "5b14e3b48b2fdd5900bcdae8dd5e713b6bef4d1cdf3d01cda781d5947af25b87"
         },
         {
           "end_ms": null,
@@ -59,13 +59,13 @@
           "field": "department",
           "page_id": "page-66779e787b8a6e45f353a065",
           "qa_findings": [],
-          "review_status": "machine-unreviewed",
+          "review_status": "not-required",
           "segment_id": "seg-fb5dc6e0e261ec532c4020cf",
           "segment_index": 4,
           "source_segment_id": "seg-fb5dc6e0e261ec532c4020cf",
           "source_text_sha256": "0716fa5e7fe3298cae810fa5950fc427d1874df080d802b28e23009c6e0356d9",
           "start_ms": null,
-          "status": "machine-unreviewed",
+          "status": "not-required",
           "text": "Department: Alpes-Maritimes",
           "translation_text_sha256": "162cba88024230398b4b04cabd08430952f98b3682b244a1f879fc9532e05bcd"
         },
@@ -114,8 +114,8 @@
           "source_text_sha256": "99900c51c71c36a2a52d8f84b280bd72f1dbe6b6c147d45eacda8922dbe78274",
           "start_ms": null,
           "status": "machine-unreviewed",
-          "text": "Phenomenon Type: Identified but unspecified",
-          "translation_text_sha256": "0f68bd0fdb1d7a3497ed7bf1bc9edf9a02576a951db17c43c4da69dd5a5c16cf"
+          "text": "Phenomenon type: Identified phenomenon not specified",
+          "translation_text_sha256": "6623dd06c461c18a3473aa4060657096afedd77488afd0eba7002ae2480dbdcc"
         },
         {
           "end_ms": null,
@@ -123,15 +123,15 @@
           "field": "documents",
           "page_id": "page-66779e787b8a6e45f353a065",
           "qa_findings": [],
-          "review_status": "machine-unreviewed",
+          "review_status": "not-required",
           "segment_id": "seg-73e15d98bae0b138b26eb790",
           "segment_index": 8,
           "source_segment_id": "seg-73e15d98bae0b138b26eb790",
           "source_text_sha256": "ab0a5f70b4ae4e185fe13b09be6de56fea7f8c41d20aab35153b36aa5264b3bc",
           "start_ms": null,
-          "status": "machine-unreviewed",
-          "text": "Documents: PV n° 3137 (1976309129).pdf",
-          "translation_text_sha256": "17049a3403339cba02cda25bc24ac83245bc1022b2f27afbda2a9286868ad37e"
+          "status": "not-required",
+          "text": "Documents: PV n°3137 (1976309129).pdf",
+          "translation_text_sha256": "ab0a5f70b4ae4e185fe13b09be6de56fea7f8c41d20aab35153b36aa5264b3bc"
         },
         {
           "end_ms": null,
@@ -139,13 +139,13 @@
           "field": "testimonies",
           "page_id": "page-66779e787b8a6e45f353a065",
           "qa_findings": [],
-          "review_status": "machine-unreviewed",
+          "review_status": "not-required",
           "segment_id": "seg-ffb7821c83e0dd9046729797",
           "segment_index": 9,
           "source_segment_id": "seg-ffb7821c83e0dd9046729797",
           "source_text_sha256": "40421920886aed1e099dbca6fd755d09a2775d5140094b9841f05f387fbfce9d",
           "start_ms": null,
-          "status": "machine-unreviewed",
+          "status": "not-required",
           "text": "Testimonies: VALBONNE (06) 10.12.1976",
           "translation_text_sha256": "2d5afa82ea984c144a3108715ee7837fc50d0fcdd1730943cf7e8de88d92a7ba"
         },
@@ -170,35 +170,16 @@
           "error": null,
           "field": "description",
           "page_id": "page-66779e787b8a6e45f353a065",
-          "qa_findings": [
-            {
-              "added_in_translation": [
-                "01:00"
-              ],
-              "check": "times",
-              "missing_from_translation": [],
-              "severity": "error",
-              "status": "mismatch"
-            },
-            {
-              "added_in_translation": [],
-              "check": "numbers",
-              "missing_from_translation": [
-                "1"
-              ],
-              "severity": "warning",
-              "status": "mismatch"
-            }
-          ],
-          "review_status": "needs-review",
+          "qa_findings": [],
+          "review_status": "machine-unreviewed",
           "segment_id": "seg-fe08e1d3384a863ab0780825",
           "segment_index": 11,
           "source_segment_id": "seg-fe08e1d3384a863ab0780825",
           "source_text_sha256": "2629e70ca45fec5cd2edfa72e5d7c7c1c66dda1e0f2d33487172e0ba7229b08f",
           "start_ms": null,
-          "status": "needs-review",
-          "text": "Description: On December 10, 1976, at 10:10 PM, a witness observed the passage E-N of a bright point moving silently at a speed equivalent to that of a shooting star. In the shape of an oval and silver in color, the phenomenon left no glowing trail. Visible for a few seconds, it disappeared, hidden by the landscape. On December 11, at 1:00 AM, a military personnel observed for 3 to 4 minutes the passage N-S of an oval object at high altitude, leaving a glowing trail. It is highly probable that these witnesses observed atmospheric reentries.",
-          "translation_text_sha256": "d4286204e983d4abb7d62e30439386372d1980284b5db855ac1a7a04f607e4e2"
+          "status": "machine-unreviewed",
+          "text": "Description: On December 10, 1976, at 10:10 PM, a witness observed the E-N passage of a bright point moving silently at a speed equivalent to that of a shooting star. In the shape of an oval and silver in color, the phenomenon left no glowing trail. Visible for a few seconds, it disappeared, hidden by the landscape. On December 11, at 1:00 AM, a military personnel observed for 3 to 4 minutes the N-S passage of an oval object at high altitude, leaving a glowing trail. It is highly probable that these witnesses observed atmospheric reentries.",
+          "translation_text_sha256": "680aa78aa1025a98b1b89d73f9ee2953d0e71825d69c6f6722f98e6188b6b039"
         }
       ],
       "source_page_id": "page-66779e787b8a6e45f353a065"
@@ -209,13 +190,13 @@
   "source_language": "fr-FR",
   "target_language": "en",
   "translation": {
-    "generated_at": "2026-08-27T00:49:53Z",
+    "generated_at": "2026-11-29T09:22:44Z",
     "method": "local-mlx-lm",
     "model": "mlx-community/aya-expanse-8b-4bit",
     "model_revision": "3a7cee37dd4ab4ed76642f61f6253da4748e63ba",
-    "prompt_sha256": "2212752d6ec719b84c87d65b09fe6ecd9c52f6b671c5f793ff2b80fd0934d6b0",
-    "review_status": "needs-review",
+    "prompt_sha256": "6e05a472dd3a9630569cd08a1cdb536271348d81c7b54228eca5c68644d7eee2",
+    "review_status": "machine-unreviewed",
     "runtime_version": "0.30.7",
-    "workflow_version": "fr-en-geipan-translation-prompt/v1"
+    "workflow_version": "fr-en-geipan-translation-prompt/v5"
   }
 }

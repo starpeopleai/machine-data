@@ -5,14 +5,6 @@
   "segments": [
     {
       "reasons": [
-        "translation-failure-or-qa"
-      ],
-      "review_status": "needs-review",
-      "segment_id": "seg-fe08e1d3384a863ab0780825",
-      "weight": 10
-    },
-    {
-      "reasons": [
         "classification"
       ],
       "review_status": "machine-unreviewed",
@@ -39,7 +31,7 @@
     },
     {
       "reasons": [],
-      "review_status": "machine-unreviewed",
+      "review_status": "not-required",
       "segment_id": "seg-73e15d98bae0b138b26eb790",
       "weight": 0
     },
@@ -51,7 +43,7 @@
     },
     {
       "reasons": [],
-      "review_status": "machine-unreviewed",
+      "review_status": "not-required",
       "segment_id": "seg-c46a86111de284c02f93f412",
       "weight": 0
     },
@@ -63,13 +55,19 @@
     },
     {
       "reasons": [],
-      "review_status": "machine-unreviewed",
+      "review_status": "not-required",
       "segment_id": "seg-fb5dc6e0e261ec532c4020cf",
       "weight": 0
     },
     {
       "reasons": [],
       "review_status": "machine-unreviewed",
+      "segment_id": "seg-fe08e1d3384a863ab0780825",
+      "weight": 0
+    },
+    {
+      "reasons": [],
+      "review_status": "not-required",
       "segment_id": "seg-ffb7821c83e0dd9046729797",
       "weight": 0
     }
