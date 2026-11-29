@@ -1,0 +1,43 @@
+{
+  "schema": "multilingual-paired/v7",
+  "source_rel": "Chile-SEFAA/documents/CASO-N--2089-12032025.pdf",
+  "source": {
+    "bytes": 349137,
+    "country": "CL",
+    "direct_file_url": "https://sefaa.dgac.gob.cl/wp-content/uploads/2025/07/CASO-N°-2089-12032025.pdf",
+    "error": "",
+    "identifier": "chile-sefaa:617821d944c2",
+    "institution": "Seccion de Estudios de Fenomenos Aereos Anomalos",
+    "landing_page_url": "https://sefaa.dgac.gob.cl/2025/07/07/casos-junio-2025/",
+    "media_type": "application/pdf",
+    "original_language": "es-CL",
+    "relative_path": "documents/CASO-N--2089-12032025.pdf",
+    "retrieval": {},
+    "retry": {},
+    "rights_url": "",
+    "sha256": "b1ef774f9eecac68488f58de8479441b4a61c2de6987b80fb76ec18d068bd0ae",
+    "source_name": "SEFAA resolved cases",
+    "status": "existing",
+    "title": "CASO N° 2089 12032025"
+  },
+  "extraction": {
+    "created_utc": "2026-11-12T23:16:54Z",
+    "engine": "mac-m3-imagemagick-tesseract-vision-ocr",
+    "engine_mode": "embedded-text",
+    "pages": 0,
+    "schema": "ufo-files-archive-ocr/v1",
+    "source_bytes": 349137,
+    "source_ctime_ns": 1793354200073528993,
+    "source_file": "Chile-SEFAA/documents/CASO-N--2089-12032025.pdf",
+    "source_mtime_ns": 1788503782000000000,
+    "source_rel": "Chile-SEFAA/documents/CASO-N--2089-12032025.pdf",
+    "source_sha256": "b1ef774f9eecac68488f58de8479441b4a61c2de6987b80fb76ec18d068bd0ae"
+  },
+  "ocr_sha256": "8f8c9ff47bda83e81d8159bd031988d07a88612c97b72d558146455570d6f6d8",
+  "source_sha256": "b1ef774f9eecac68488f58de8479441b4a61c2de6987b80fb76ec18d068bd0ae",
+  "version": "multilingual-paired/v8",
+  "model": "mlx-community/aya-expanse-8b-4bit",
+  "revision": "3a7cee37dd4ab4ed76642f61f6253da4748e63ba",
+  "generated_at": "2026-11-29T17:14:47Z",
+  "prompt_sha256": "5f444008aa14a7e6895d721326b16cb3b6a64990326c5696c2f42001e7f2d3a9"
+}
