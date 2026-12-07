@@ -69,6 +69,7 @@ def stage_page(config, state, page):
         if digest(record)!=item['sha256']:raise ValueError('Observation checksum mismatch')
         cursor=item['sequence']
         value=dict(record,revision=cursor,source_epoch=epoch)
+        value.pop('camera_pointing',None)  # Older exporters can still send checksummed legacy records.
         updates.append((f'Field-Station/{station}/{event}.json',encode(value)))
     if cursor!=page['cursor'] or type(page['head']) is not int or page['head']<cursor or page['has_more']!=(cursor<page['head']):raise ValueError('Invalid feed cursor')
     # No destructive mirror: source outages never cause deletion. Tombstones are

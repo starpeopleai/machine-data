@@ -40,20 +40,32 @@ class Observations(unittest.TestCase):
         self.assertNotIn('private_source',json.dumps(record))
         self.assertEqual(record['ce5_playback']['state'],'unknown')
         self.assertEqual(refresh(self.root,self.station,self.db),0)
-    def test_pointing_is_bound_to_capture_and_remains_stable(self):
-        self.write('notifications/outbox/'+self.event+'/event.json', {'detected_epoch': 1000})
-        pose = {'updated_epoch': 1001, 'camera_azimuth_deg': 0, 'camera_elevation_deg': -5}
-        self.write('air-traffic/settings.json', pose)
-        refresh(self.root, self.station, self.db)
-        first = feed(self.db, self.station)['records'][-1]['record']
-        self.assertNotIn('camera_pointing', first)
-        pose['updated_epoch'] = 999
-        self.write('notifications/outbox/'+self.event+'/camera-pointing.json', pose)
-        refresh(self.root, self.station, self.db)
-        record = feed(self.db, self.station)['records'][-1]['record']
-        validate(record, self.station)
-        self.assertEqual(record['camera_pointing'], {'azimuth_deg':0, 'elevation_deg':-5, 'settings_epoch':999, 'detected_epoch':1000})
-        self.assertEqual(refresh(self.root, self.station, self.db), 0)
+    def test_manual_pointing_is_omitted_from_new_and_replayed_records(self):
+        self.write('notifications/outbox/'+self.event+'/event.json', {'detected_epoch':1000})
+        pose={'updated_epoch':999,'camera_azimuth_deg':0,'camera_elevation_deg':-5}
+        self.write('air-traffic/settings.json',pose)
+        refresh(self.root,self.station,self.db)
+        page=feed(self.db,self.station)
+        record=page['records'][0]['record']
+        self.assertNotIn('camera_pointing',record)
+        self.write('notifications/outbox/'+self.event+'/camera-pointing.json',pose)
+        legacy=dict(record,camera_pointing={'azimuth_deg':0,'elevation_deg':-5,'settings_epoch':999,'detected_epoch':1000})
+        raw=encode(legacy).decode()
+        with self.db:
+            self.db.execute('UPDATE current SET payload=?',(raw,))
+            self.db.execute('UPDATE changes SET payload=?,sha256=?',(raw,digest(legacy)))
+        replay=feed(self.db,self.station)
+        self.assertEqual(replay,page)
+        self.assertEqual(refresh(self.root,self.station,self.db),1)
+        self.assertEqual(feed(self.db,self.station,1)['records'][0]['record'],record)
+        self.assertEqual(refresh(self.root,self.station,self.db),0)
+        page['records'][0].update(record=legacy,sha256=digest(legacy))
+        stage_page(self.config,{},page)
+        saved=json.loads((self.root/'source'/'Field-Station'/self.station/(self.event+'.json')).read_bytes())
+        self.assertNotIn('camera_pointing',saved)
+        page['records'][0]['sha256']='0'*64
+        with self.assertRaisesRegex(ValueError,'checksum'):
+            stage_page(self.config,{},page)
 
     def test_negative_review_withdraws(self):
         refresh(self.root,self.station,self.db)
