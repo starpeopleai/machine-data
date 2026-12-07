@@ -1,5 +1,5 @@
 {
-  "created_at": "2026-09-06T10:17:07Z",
+  "created_at": "2026-12-07T23:07:21Z",
   "input_segments": 105,
   "kept_segments": 105,
   "removed_repeated_filler_segments": 0,
@@ -66,8 +66,8 @@
     },
     {
       "start": 701060,
-      "end": 727000,
-      "duration_ms": 25940
+      "end": 726960,
+      "duration_ms": 25900
     },
     {
       "start": 736660,
@@ -120,5 +120,7 @@
       "duration_ms": 22160
     }
   ],
-  "removed_repeated_filler": []
+  "removed_repeated_filler": [],
+  "removed_empty_segments": 0,
+  "empty_segments": []
 }
