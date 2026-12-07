@@ -1,6 +1,6 @@
 {
   "backend": "mlx",
-  "created_at": "2026-09-28T20:28:04Z",
+  "created_at": "2026-12-07T21:58:11Z",
   "input_normalization": {
     "length_fields": [
       {
@@ -11563,15 +11563,10 @@
   "model": "large-v3",
   "schema": "ufo-files-archive-media-transcripts/v1",
   "source_bytes": 19964112,
-  "source_ctime_ns": 1788414139178328355,
+  "source_ctime_ns": 1796668606204180185,
   "source_file": "originals/France-GEIPAN/cases/2011-06-02777/attachments/005-Video2-temoinV190611_22.240001-a0c11fd650.avi",
-  "source_mtime": 1787638231,
-  "source_mtime_ns": 1787638231770000000,
+  "source_mtime": 1796668602,
+  "source_mtime_ns": 1796668602706929668,
   "source_rel": "France-GEIPAN/cases/2011-06-02777/attachments/005-Video2-temoinV190611_22.240001-a0c11fd650.avi",
-  "transcript_path": "France-GEIPAN/cases/2011-06-02777/attachments/005-Video2-temoinV190611_22.240001-a0c11fd650.tsv",
-  "machine_generated": true,
-  "human_reviewed": false,
-  "source_sha256": "f3f1546d0a08f5375f4ffcb3597594af5881a13cf1ccffcfb578c2d38a84e11b",
-  "review_required": true,
-  "review_reason": "Repetitive model output and zero-duration segments; alternate French-language decoding also produced repetitive output. Audio recovery is verified; transcript content is unreviewed."
+  "transcript_path": "France-GEIPAN/cases/2011-06-02777/attachments/005-Video2-temoinV190611_22.240001-a0c11fd650.tsv"
 }
