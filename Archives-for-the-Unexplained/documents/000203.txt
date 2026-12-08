@@ -1,18 +1,23 @@
-{"schema": "ufo-files-archive-ocr/v1", "engine": "source-text-extraction/v4", "engine_mode": "embedded-text", "source_file": "Archives-for-the-Unexplained/documents/000203.pdf", "source_sha256": "adf63d15865e3a9f6b2e176c9c846ee2a5a23f37d63e7d7e39bebbe4445f8cc6", "source_bytes": 150369, "source_hash_basis": "archived-file", "created_utc": "2026-10-21T21:56:43.794513+00:00"}
+{"collection": "UFO Files Data Archive", "created_utc": "2026-12-08T10:35:50Z", "dpi": 600, "engine": "mac-m3-imagemagick-tesseract-vision-ocr", "engine_mode": "ocr", "lang": "eng", "pages": 1, "preprocessing": "imagemagick target 600dpi (oversized page boxes bounded to 40 megapixels and 9000 pixels per edge): plain gray/auto-orient plus deskew/normalize/contrast/threshold variants; scored Apple Vision OCR and tesseract psm candidates", "schema": "ufo-files-archive-ocr/v1", "source_bytes": 150369, "source_ctime_ns": 1796691803002754257, "source_file": "Archives-for-the-Unexplained/documents/000203.pdf", "source_mtime_ns": 1796691801652965368, "source_rel": "Archives-for-the-Unexplained/documents/000203.pdf", "source_sha256": "adf63d15865e3a9f6b2e176c9c846ee2a5a23f37d63e7d7e39bebbe4445f8cc6"}
 
-7/^                                                                              J
-         ffffff
-          fst     /    l   de       milotvå,          =    1115       1 1 /7     via       f4
-     p     r ap p o rt     jäm likt      f s t / l n r 7 : 4 9 , 12 /6                 1946 =
-     plats      : sveg ( posthusets                       tak    ),     tid     : 9/7 kl          1435 ,
-                                             •   r
-     varaktighet            : högst              2    sek.      , riktn in g        : sydost        ,
-     kurs : s y d l i g         ,    ^cjd : c : a            30 grader ,               b e s k r iv n i n g   :
-     mycket           starkt        mycket           starkt      s iI v e r g lä n s a n d e     avlång
-Q    tin gest  med     svans ’ ’ , i a k t t a g a r e  : ingenjör
-    stra ndberg , 2 ( rom ) m i l b e f s t a b e n . + k
-    ++++
-
-                                                                                 Fst signolstn   ’ Datum
-
-                                                                               Mottagst
+===== PAGE 1 =====
+{"alpha_words": 49, "chars": 452, "method": "ocr", "page": 1, "variant": "plain-vision"}
+1435
+ffffff
+fst / l de milotvå = 1115 11/7 via f4 =
+p rapport jämlikt fst/L nr 7:49 , 12/6 1946 =
+plats : sveg ( posthusets tak ), tid : 9/7 kL 1435 ,
+varaktighet : högst 2 sek. , riktning : sydost ,
+kurs : sydlig , höjd : cia 30 grader , beskrivning :
+mycket starkt mycket starkt silverglänsande avlång
+tingest med '' svans '' , iakttagare : ingenjör
+strandberg, 2 ( rom ) milbefstaben . + k
+++++
+Fst signalstn
+Mottaget
+Sänt (
+Datum
+11/7
+KI
+1225
+Sign
