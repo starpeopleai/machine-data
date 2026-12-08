@@ -1,0 +1,1064 @@
+{"schema": "ufo-files-archive-ocr/v1", "engine": "source-text-extraction/v4", "engine_mode": "embedded-text", "source_file": "Archives-for-the-Unexplained/documents/CIA-RDP96-00789R002200350001-9.pdf", "source_sha256": "b1371444b83858381e552190ec8739eed79267005fe00f9b2feb635941212d48", "source_bytes": 562958, "source_mtime": 1796719765, "source_mtime_ns": 1796719765140813911, "source_ctime_ns": 1796719766579062229, "source_hash_basis": "archived-file", "created_utc": "2026-12-08T12:08:04.954156+00:00"}
+
+- @   I    4
+               ppr:oled For Release 2000/08/6e(CRIBJ)P96-00789R002200350001-9
+
+
+
+•
+
+-         ~                Final Report--Objective F, Task 1                             December 1988
+
+
+
+
+          ©
+                           Covering the Period 1 October 1987 to 30 September 1988
+
+
+
+
+      01           I
+      ~                    APPLICATIONS OF FUZZY SETS TO REMOTE
+•
+          @                VIEWING ANALYSIS (U)
+
+
+
+
+          ~
+          ~
+                           By:            EDWIN C. MAY                       THANE J. FRIVOLD
+                                          BEVERLY S. HUMPHREY                JESSICA M. UTTS
+
+
+
+
+..        @]               Prepared for:
+
+                           Peter J. McNelis, DSW
+
+      ~                    CONTRACTING OFFICER'S TECHNICAL REPRESENTATIVE
+
+
+..
+          ~
+                           SRI Project 1291
+
+
+
+
+                                                       WARNING NOTICE
+                            RESTRICTED DISSEMINATI                                                         SG1A
+                                         TO THE                            PROJECT
+...
+                           Approved by:                                              Copy ; }of 5 Copies
+
+
+
+-                          MURRAY J. BARON, Director
+                           Geoscience and Engineering Center
+                                                                      This document consists of 9 pages
+                                                                                          SRI/GF-0318
+
+
+
+
+-                          CLASSIFIED BY:
+                           DECLASSIFY ON:
+                                                    HQ, USAMRDC (SGRD-ZA)
+                                                    OADR
+
+
+                                                                              NOT RELEASABLE TO
+                                                                              FOREIGN NATIONALS
+
+
+                                                   SECRET
+                            333 Ravenswood Ave. • Menlo Park, CA 94025
+                   ed For Rete'asff>"2~07o8Y6~~ CClrA--~~gT~~trotlt9~~02200350001-9
+-   Approved For Release 2t>Jffe!~S'!ffi'Ef)00789R002200350001-9
+
+
+
+
+                                     I INTRODUCTION (U)
+
+           (U) Since the publication of results of the initial remote viewing (RV) effort at SRI
+    International (SRI)* 1 two basic questions have remained in evaluating remote viewing data:
+            •   What is the definition of the target?
+            •   What is the definition of the RV response?
+
+           (U) The first attempt at quantitatively defining an RV response involved reducing the raw
+    transcript to a series of declarative statements called concepts.:z It was found that a coherent
+
+
+-   concept should not be reduced to its component parts. For example, a small red VW car would
+    be considered a single concept rather than four separate concepts, small, red, VW, and car.
+    Once a transcript had been "conceptualized," the list of concepts constituted, by definition, the
+    RV response. The analyst rated the concept lists against the sites. Although this represented a
+    major advance over previous methods, no attempt was made to define the target site. It was also
+    extremely labor intensive and did not readily allow for rapid processing of RV data.
+
+           (U) In 1983, a procedure was developed to define both the target and response materia1.3
+    It became evident that before a site can be quantified, the overall remote viewing goal must be
+    clearly defined. If the goal is simply to demonstrate the existence of the RV phenomena, then
+    anything that is perceived at the site is important. But if the goal is to gain specific information
+    about the RV process, then possibly specific items at the site are important while others remain
+
+
+
+-
+    insignificant.
+
+           (U) In 1984, work began on a computerized evaluation procedure, which underwent
+    significant expansion and refinement during 1985. 4 The mathematical formalism underlying this
+    procedure is known as the "figure of merit" (FM) analysis.         This method is predicated on
+    descriptor list technology, which represented a significant improvement over earlier "conceptual
+    analysis" techniques, both in terms of "objectifying" the analysis of RV data and in increasing the
+    speed and efficiency with which evaluation can be accomplished. These techniques were based
+
+
+-   upon the pioneering work of Honorton et al. to encode target and response material in
+    accordance with the presence or absence of specific elements. s
+
+
+-
+-    • (U) References may be found at the end of this report.
+
+
+
+
+-
+                                                      1
+
+                                      UNCLASSIFIED
+    Approved For Release 2000/08/08 : CIA-RDP96-00789R002200350001-9
+-
+    Approved For Release ~£~51S1ff1Ef)'00789R002200350001-9
+-
+-         (U) It became increasingly evident, however, that this particular application of descriptor
+    lists was inadequate in providing discriminators that were "fine" enough to describe a complex
+
+
+
+-
+    target accurately; it was also unable to exploit fully the more subtle or abstract information
+    content of the RV response. To decrease the granularity of the RV evaluation system, therefore,
+    the technology would have to evolve in the direction of allowing the analyst a gradation of
+
+
+-   judgment about target and response features, rather than the hard-edged (and rather imprecise),
+    ali-or-nothing binary determinations.   A preliminary survey of various disciplines and their
+    evaluation methods (spanning such diverse fields as artificial intelligence, linguistics, and
+
+-   environmental psychology) revealed a branch of mathematics, known as "fuzzy set theory,"
+    which provides a mathematical framework for modeling situations that are inherently imprecise.
+
+-         (U) During FY 1986 and FY 1987, a fuzzy set implementation of remote viewing analysis
+    was developed.6,7 The primary application of this new technology, however, was to create an
+    objective measure for target orthogonality. The orthogonal targets were then used in rank-order
+    judging.
+
+          (U) During FY 1988, the analysis task was to determine appropriate parameters for fuzzy
+    set remote viewing analysis. To accomplish this task, SRI reanalyzed the RV data collected
+    during FY 1987, trimmed the National Geographic magazine target pool, and explored various
+    ways to encode RV data in an entropy formalism. •
+
+
+
+
+-
+-
+
+-
+-
+    • (U) This report constitutes the deliverable for Objective F, Task 1.
+
+
+
+
+-
+                                                    2
+
+                                     UNCLASSIFIED
+-   Approved For Release 2000/08/08 : CIA-RDP96-00789R002200350001-9
+                                                    Rl! 'DP96-00789R002200350001-9
+-   Approved For Release 2000/lf~
+
+
+
+
+-                             II TECHNICAL DISCUSSION (U)
+
+    A.    (U) Retrospective Analysis
+
+          (S/NF) We have reanalyzed all of the remote viewing experiments conducted during FY
+    1987 that used National Geographic magazine targets. There were a total of 292 sessions from
+
+
+-
+    the tachistoscope, real-time versus precognition, and hypnosis experiments. Using an overall
+    p-value < 0.05 as a definition of statistical evidence of RV, only the real-time versus
+    precognition experiment failed to meet that criterion.
+
+-          (S/NF) During FY 1987, the analysis of these data used a subjective rank-order
+    technique. For each RV response, the intended target and 6 decoys were ranked in order from
+    most to least correspondence.     The combined average sum-of-ranks was 3. 781, where the
+    expected average was 4.00 (z = 1.87; p < 0.031). Thus, even including the real-time versus
+    precognition experiment, the total RV effort for FY 19 8 7 showed statistical evidence of an
+    information transfer anomaly.
+
+           (S/NF) It is possible that a mechanism other than psychoenergetics could account for this
+    overall result. Suppose that analysts tended to rank the target packs in order of complexity--the
+
+
+-   most complex first, the least last. That is to say, a target with an abundance of elements would
+    have more correspondence with any response, psychoenergetically mediated or not. To examine
+
+
+
+-   this hypothesis, complexity was defined as the total number of target elements such that their
+    membership (in the target fuzzy set) was non-zero. • Two distributions were then constructed:
+
+                 (1) The distribution of complexities for the targets ranked first by the analyst
+                 (2) The distribution of complexities for the correct target regardless of rank.
+
+
+-          (S/NF) Figure 1 shows these two distributions. The black histogram clearly demonstrates
+    a bias (X2 = 11.30, df =6; p < 0.08) on the part of the analysts to favor the most complex target
+
+
+-   as the best match to a given response. This is to be expected, in that the instructions to the
+    analysts are to find the best match between target and response. Thus, especially for noisy data,
+    it is not surprising to find such a bias. On the other hand, the complexity distribution shows no
+
+-    • (U) The universe of elements for the target fuzzy sets was described during FY 19 87, 7 but
+       is repeated here in the Appendix.
+
+-                                                    3
+
+                                            -5E,Afi
+    Approved For Release 2000/08/08 : CIA-RDP96-00789R002200350001-9
+-
+       Approved For Release 2000i8'f'e                  It!! 'li'P96-00789R002200350001-9
+
+-      (S/NF)
+       such bias for the intended target (X2 = 9.29, df = 6; p < 0.16).        In other words, since the
+
+
+
+-
+       intended target is chosen by a random number generator, the cross-hatched histogram is a
+       simple test of the randomization algorithm. To test the null hypothesis that the proportions are
+       the same in the two distributions, a chi-square was computed where the expected value in each
+       cell was the row-total times the column-total divided by the grand-total. The proportions are
+       significantly different for these distributions (X2 = 15.35, df =6; p S 0.018). Thus it is unlikely
+       that judging bias in favor of the most complex target can account for the overall significant
+....   evidence of RV during FY 1987.
+
+
+
+-
+-                             = - - - - - - - - - - - - - - - 1 - First-Ranked
+                                                                        [((:j\)1 Intended Target
+
+
+
+-           Sessions
+
+
+
+
+-                             1
+                             Max
+                                        2          3         4
+                                                       Complexity
+                                                                       5          6        7
+                                                                                          Min
+
+
+-        SECRET/NOFORN
+                  FIGURE 1        (U) COMPLEXITY DISTRIBUTIONS FOR FIRST-RANKED
+                                      AND INTENDED TARGETS
+
+
+
+
+-      B.       (U) Target Pool Reduction
+
+                (U) To provide a more manageable target pool for rank-order judging, we reduced the
+
+
+
+-      original National Geographic magazine target pool from 200 to 100 targets.           The fuzzy set
+       approach, in conjunction with cluster analysis, was used to produce 20 sets of 5 orthogonal
+       targets. These sets were "fine tuned" by visual inspection to provide the best possible target sets.
+
+
+-      Approximately 20 percent of the targets required changing.           The set of 100 targets was
+       photographed and duplicated to form to identical target pools, one for analysis purposes only and
+       the other for target purposes only. Separating these functions into two separate pools ensured
+       that there could be no inadvertent handling cues (i.e., the experiment team "marking" the
+
+
+
+-
+       intended target so the analyst could recognize it).
+
+
+                                                         4
+
+ -                                               SECRET
+       Approved For Release 2000/08/08 : CIA-RDP96-00789R002200350001-9
+ -
+-      Approved For Release 2fJN~t.8ACS!"Ift!E)00789R002200350001-9
+
+       C.    (U)   Entropy Encoding
+
+             (U) One of the most pressing problems in remote viewing, one which must be solved
+
+
+-      before any basic models can be developed, is determining the quantitative amount of information
+       that is transferred during the procedure. There have been a number of attempts to quantify the
+       information content in natural scenes in the past, but none of them appeared to work as a
+       reasonable description of either the target or the response.
+
+             (U) One approach that has been tried in the past is to define an entropy-like measure for
+       the elements of a fuzzy set.s Unfortunately, these approaches assume that some estimate of a
+
+
+
+-
+       "random" fuzzy set can either be assumed or calculated. In remote viewing terms, this amounts
+       to knowing how a viewer might respond in a session in which there was no defined target. In
+       free-response experiments, this is referred to as a response bias. Response biases are difficult to
+
+
+-      measure, and are very strong functions of time.
+
+             (U) To obtain an estimate of the average response bias of a given viewer during an RV
+....   series, we modified an earlier attempt.      Assuming all response errors are due to bias, we define,
+       for a given viewer, a bias fuzzy set, B, whose elements and membership values are defined by
+
+
+                                         1
+                                 Jlk(B) =N
+                                             [NLJlk.j(R)- LJlk.z(T
+                                                          N        n R) ] .
+                                              J=l               l=l
+
+       In the general case, the J.L(X) notation indicates that the J.L-values are from the set X, and T and
+
+
+-      R are the target and response sets, respectively. In words, the above relationship is the total
+       response. in a series of N trials (for a given element) minus that part of the response that was
+
+
+..     correct (i.e., possessed some overlap with the intended target).           Each element, k, in B,
+       represents the average value for the response being incorrect, or, ostensibly, a result of bias. (See
+       the Appendix for the universe of elements, k).
+
+              (U) There are a number of ways in which this bias set can be used. One is to simply
+       reduce the assigned (by the analyst) J.L-values by a percent equal to their associated value in B to
+       account for the bias contribution,
+
+
+
+
+-                                           Jlk (R') =Jlk (R)( 1 - Jlk (B)).
+
+
+
+       For example, if the bias membership value for the roads-bit was 0.15, the transformed value
+       would be (1.0 - 0.15) times the assigned value, or a 15 percent reduction of the assigned value.
+       R' represents the adjusted value (by the average bias) for a response, R.
+
+
+
+                                                            5
+
+ -                                        UNCLASSIFIED
+       Approved For Release 2000/08/08 : CIA-RDP96-00789R002200350001-9
+ -
+-       Approved For Release 2eJN~ACS~Ifli!!)>0789R002200350001-9
+
+
+
+-
+               (U) For the first attempt at using R' to obtain an estimate of the accurate information
+        transferred during a remote viewing experiment, we used basic information theory.                  In the
+        theory, entropy is defined as a measure of uncertainty.                The more uncertain, the larger the
+        entropy.   Correspondingly, complete certainty implies zero entropy.                 In symbols, a formal
+        definition of entropy 13 for a fuzzy set is given as
+
+
+                          H(X) =- L.Uk(X) logz(u~c(X))- L (1-,u~c(X)) logz(1-,u~c(X))
+                                        k                            lc
+
+
+
+-              (U) If the usual probabilistic interpretation of entropy is to be adopted, then we must
+        scale the J.L-values to the interval [0.5, 1]. The maximum uncertainty about a given bit is a
+....    J.L-value of 0 (assigned by an analyst). If this value is shifted to 0.5, then H(X) is a maximum .
+
+               (U) The most uncertain response that a viewer can contribute is a blank page. All the
+...     assigned J.L-values would be zero; the transformed values would be 0.5. If we consider the target
+        set to be an ~-cut of the target fuzzy set T, we define the maximum entropy possible for a
+        response, H 0 , as follows:
+
+
+
+
+-                    Ho =-     I      0.5log 2 (0.5)
+                          lc(target bits)
+                                                               I       0.5logz(0.5) = # of target bits.
+                                                           k(target bits)
+
+
+
+
+-       For any non-null response, the entropy is defined as
+
+
+
+
+        The sums in H(R') are over all bits in TorR'. It is important to realize that the primed values in
+ ....   R are used, so H(R') accounts for a possible response bias. Finally, the information perceived
+        (judged) in an RV session is defined as the difference between the maximum uncertainty of a
+
+ ..     response and its observed uncertainty. In symbols:
+
+                                                       AH(R') = H 0 (R') - H(R')
+
+               (U) In order to test this and other ideas, it was necessary to have a database of encoded
+        targets and responses. Thus, all of the responses for the tachistoscope experiment were coded in
+        the fuzzy set representation using the universe of elements shown in the Appendix.
+
+               (U) To determine whether such an information encoding made sense, it was important to
+
+ -      develop a criterion to define success. Since we could use the above formulation for the actual
+        response, the modified (by the bias) responses, or a set of randomly assigned cross-matches
+
+ -                                                                 6
+
+  -                                            UNCLASSIFIED
+        Approved For Release 2000/08/08 : CIA-RDP96-00789R002200350001-9
+  -
+-     Approved For Release 200016JIE                   Rl 'Ja:!BlP96-00789R002200350001-9
+
+-     (U)
+      (i.e., responses assigned to targets that were not the intended target for the session), we were
+      able to explore a number of options. If the information channel is not saturated, then it is
+      reasonable to assume that the more information available in the target, the more information
+      could be received via remote viewing. The criterion that was adopted was that the information
+
+
+-     calculated from a set of randomly selected cross-matches could not show significant correlations
+      with the complexity (defined by the sigma count) of the associated targets.
+
+            (S/NF) Unfortunately, this method failed. A strong correlation was found between the
+      cross matches and target complexity. In retrospect, the problem is obvious.        Even using the
+      modified responses, the probability of a match with a random target increases with target
+      complexity (i.e., the more that is said, the more likely that there is a match to a random target).
+
+
+
+-           (S/NF) We explored a number of different variations on the above formalism. To date,
+      however, we have been unable to arrive at an appropriate formulation that meets the above or
+      other criteria for a measure of information transfer during remote viewing experiments .
+
+
+
+...
+
+
+
+
+-
+-
+                                                       7
+
+                                               !!etti!T
+
+-     Approved For Release 2000/08/08 : CIA-RDP96-00789R002200350001-9
+-   Approved For Release 2000JoiiS Riii!P96-00789R002200350001-9
+
+
+
+-
+                  III CONCLUSIONS AND RECOMMENDATIONS (U)
+
+          (S/NF) It is extremely likely that there is an even more fundamental reason why the
+    various procedures failed as a measure of information transfer during remote viewing.          The
+    elements from which the target and response sets are drawn are not of equal weight in
+    information space. For example there is considerably more information (in any sense of that
+    term) contained in an element such as church compared to an abstract element such as
+
+-   horizontal lines. Yet in this first attempt, the JJ,-values were all weighted equally.
+
+           (U) One direction that deserves exploration is limiting the target descriptions (by the
+    weighting factors for each element in the fuzzy set) to sets of targets that appear to have constant
+    "information" content.     This might allow for a more systematic search for an appropriate
+    information representation.
+
+
+
+
+-
+           (U) Another problem was that the most uncertainty in a response was assumed to be a
+    blank page. In the final days of FY 1988, Dr. L. Gatlin, a specialist in biological information
+    systems, suggested that we approach the problem from a different point of view.           The most
+    uncertain situation is that in which a viewer is completely driven by his/her own response biases.
+    Thus, H 0 should be calculated from the bias set, B, or something like it.
+
+
+-          (U) It is very important to continue along these lines. Until a meaningful encoding of the
+    information transferred during remote viewing experiment is found, there is little hope of success
+    for quantitative modeling.    We recommend that a consultant be found who is a specialist in
+    applying information theory to natural scenes and natural language.
+
+
+-
+
+-                                                     8
+
+-                                             SECRET
+    Approved For Release 2000/08/08 : CIA-RDP96-00789R002200350001-9
+-
+    Approved For Release ~f.~S15fllle!)00789R002200350001-9
+
+
+
+-
+                                     REFERENCES          (U)
+
+    1.   Puthoff, H. E., and Targ, R., "A Perceptual Channel for Information Transfer Over
+         Kilometer Distances: Historical Perspective and Recent Research," Proceedings of the
+         IEEE, Vol. 64, No 3 (March 1976) UNCLASSIFIED.
+
+-   2.
+
+    3.
+         Targ, R., Puthoff, H. E., and May, E. C., 1977 Proceedings of the International
+         Conference of Cybernetics and Society, pp'. 519-529 (1977) UNCLASSIFIED.
+         May, E. C., "A Remote Viewing Evaluation Protocol (U)," Final Report (revised), SRI
+         International Project 4028, SRI International, Menlo Park, California, (July 1983)
+         SECRET.
+    4.   May, E. C., Humphrey, B. S., and Mathews, C., "A Figure of Merit Analysis for
+         Free-Response Material," Proceedings of the 28th Annual Convention of the
+         Parapsychological Association, pp. 343-354, Tufts University, Medford, Massachusetts
+         (August 1985) UNCLASSIFIED.
+    5.   Honorton, C., "Objective Determination of Information Rate in Psi Tasks with Pictorial
+         Stimuli," Journal of the American Society for Psychical Research, Vol. 69, pp. 353-359
+         (1975) UNCLASSIFIED.
+    6.   Humphrey B. S., May, E. C., Trask, V. V., and Thomson, M. J., "Remote Viewing
+         Evaluation Techniques," Final Report, SRI International Project 1291, SRI International,
+         Menlo Park, California (December 1986) SECRET.
+    7.   Humphrey B. S., May, E. C., Utts, J. M., Frivold, T. J., Luke, W. L., and Trask, V. V.,
+         "Fuzzy Set Applications in Remote Viewing Analysis," Final Report, SRI International
+
+
+-   8.
+         Project 1291, SRI International, Menlo Park, California (December 1987)
+         UNCLASSIFIED.
+         Luca A, De, and Termini, S., "A Definition of Nonprobabilistic Entropy in the Setting of
+
+
+-        Fuzzy Sets Theory," Information and Control, Vol. 20, pp. 301-312 (1972)
+         UNCLASSIFIED.
+
+
+
+
+-
+
+-
+-                                                 9
+
+-                                  UNCLASSIFIED
+    Approved For Release 2000/08/08 : CIA-RDP96-00789R002200350001-9
+
+-
+-   Approved For Release ~2~§15JfJtlfED00789R002200350001-9
+
+
+
+-
+                               APPENDIX (U)
+
+
+
+
+       UNIVERSE OF ELEMENTS FOR TARGET AND RESPONSE FUZZY SETS (U)
+
+-                        (This Appendix is Unclassified)
+
+
+
+
+-
+
+-
+-
+-
+
+-
+-
+-
+-                                       A-1
+
+
+-                          UNCLASSIFIED
+    Approved For Release 2000/08/08 : CIA-RDP96-00789R002200350001-9
+l              l     l     I         I        I         I        l         I        I   l   I   l    l        I         I       l       l   l
+
+
+
+
+                                                              CONCRETE DESCRIPTOR LEVELS I
+         ~
+         "'0
+                                                                                                                  Experiment:
+                                                                                                                                                 )>
+                                                                                                                  Trial:
+         a                                                                                                        Response:
+                                                                                                                                                 "'0
+                                                                                                                                                 "'0
+         <
+         CD
+         a.                                                                                                       Coder:
+                                                                                                                                                 a
+                                                                                                                                                 <
+                                                                                                                                                 CD
+         "11
+         0
+                                                                                                                  Viewer:                        a.
+                                                                                                                                                 "11
+         ""'
+         ;;o                                                                                                                                     0
+         CD                                                                                                                                      ""'
+                                                                                                                                                 ;;o
+         CD        LEVEL        SINGLE STRUCTURES                                                     SUBSTRUCTURES                              CD
+         Q)
+         en                                                                                                                                      CD
+         CD                                                                                                                                      Q)
+                                                                                                                                                 en
+         1\)
+         0                     1c=J fort                                                                                                         CD
+         gc
+
+                                                                                                                                                !5
+                               2c=J castle
+         gZ                    3c=J palace
+         on
+         cor-       10         4c=J church (other religious buildings, monastery)
+      n l>>                    sc=J mosque
+     > en~                     sc=J pagoda                                                                                                       en
+     ;;a en                    7c=J coliseum (stadium,                                                                                           p,
+     o-                             amphitheater, arena)
+     "tJ-n
+     CD-
+     cnm                                                                                                                                     !!
+                                                                                                    1or:==J boats (barges)
+     gC
+     ......
+     co
+                               sc=J bridge
+                               gc=J (dam (lock, spillway)]                                          11 r:==J pier (jetty)                   I'
+                                                                                                                                             0
+                                                                                                                                             0
+     CD
+     ;;o
+                                                                                                    12 r---i (cars,
+                                                                                                             [motorized vehicles
+                                                                                                                     trucks, trains)]
+                                                                                                                                            ......
+                                                                                                                                            co
+     0
+     0
+    1\)
+                                                                                                    13 r:==J column                         CD
+                                                                                                                                            I'
+    1\)
+    0                9
+                                                                                                    14c=J spire (minaret, tower)            I
+                                                                                                                                            I
+    0
+    w                                                                                               15 c=J fountain                         I
+                                                                                                                                            I
+    0'1
+    0                                                                                               1sc=J fence                             I
+                                                                                                                                            I
+    0
+    0
+    ....Jo.
+                                                                                                    17c=J arch
+     I
+    CD                                                                                              1sc=J wall (e.g., the Great Wall)
+                                                                                                    191 l monument
+                     8                                                                              20 r:==J roads
+I                    l           I            I      I          l           l         l           l           l          l        I         l       l          I            l             l           l          l
+
+
+
+
+             )>
+                                                                                   CONCRETE DESCRIPTOR LEVELS II                                                   Experiment:
+         "'0                                                                                                                                                       Trial:                                             )>
+         "'0
+             0""'                                                                                                                                                  Response:
+             <
+             CD
+             a.
+                                                                                                                                                                   Coder:                                            a
+                                                                                                                                                                                                                     <
+                                                                                                                                                                   Viewer:                                        CD
+             "11                                                                                                                                                                                                  a.
+                              r=~:::=~=:::::::::::~==~=-=:===================================N~0====================~::::::::::::::::::::::~:1sr
+         0
+         ""'
+         ;;o
+         CD                    LEVEL          SETTLEMENT             ELEVATION                        LAND/WATER                 WATER OR              VEGETATION                    AMBIENCE/                    ;;tJ
+         CD
+         Q)                                                                                           INTERFACE                  VEGETATION                                          FUNCTION                     ~
+         en                                                                                                                                                                                                       CD
+         CD                                                                                  21       c : : J port (harbor)                       23    l .l agricultural
+                                                                                                                                                             fields
+                                                                                                                                                                           r-i
+                                                                                                                                                                          2 4 1 1 industrial
+                                                                                                                                                                                                                  Q)
+                                                                                                                                                                                                                  en
+         1\)
+         0
+                    c::                                                                      22    c : : J [oasis]                                             (orchards)            r------1
+                                                                                                                                                                                2511 recreational                 CD
+
+
+         -- nz
+         0
+         0
+         0                                                                                                                                                                      26 c : : J religious
+         co                                                                                                                                                                     27 c : : J mechanical
+         0                           7
+         co         r-                                                                                                                                                          28 c : : J technical
+
+      0             l:>:x:-                                                                                                                                                     29 c : : J agricultural
+                    (/)~
+
+     0
+      )>
+      ;;o
+     "'tJ
+     CD
+         I
+
+
+                    --m
+                    (/)
+                    -n
+                                          , . - , ruins
+                                         341----1 (incomplete
+                                                  buildings)
+                                                                    35
+                                                                       11 (plateau)
+                                                                          mesa
+                                                                                                  36 c : : J waterfall
+                                                                                                  37 c : : J glacier
+                                                                                                                              39 c : : J desert   40 c : : J forest
+                                                                                                                                                  41 c : : J jungle
+                                                                                                                                                                                30 c : : J commercial
+                                                                                                                                                                                3t c : : J wilderness
+                                                                                                                                                                                32 c : : J urban
+     en  I
+                      c              '                                                            38 r - i canal (channel,
+                                                                                                     I - I        manmade                                                       33
+                                                                                                                                                                                     l l (pastoral)
+                                                                                                                                                                                         rural
+     0
+     0                                                                                                            waterway)                                                          r----1. historical    .     11
+     ......                                                                                                                                                                     131 1 _       I (archaeological)
+     co
+     CD
+     ;;o
+     0
+                                         43   l l settlement
+                                                  isolated          46 c : : J single peak        54 L
+                                                                                                       r - i unbounded large
+                                                                                                            I expanse of water
+                                                                                                                                                  60 c : : J vegetation
+                                                                                                                                                             (trees)
+     0
+    1\)
+                                              ,.-,
+                                         44L_J town (village) 47
+                                                                      II hills (slopes,
+                                                                         bumps, humps,
+                                                                                                 (ocean, sea)
+                                                                                                       r-.
+                                                                                                 completely bounded
+    1\)
+                                                                         mounds)        55 1.--1 expanse of water
+    0                                                                                            (lake, pool, pond)
+    0                                    45c::J city          4ac::J mountains
+    w                                5                                                  56
+                                                                                                       r-1
+                                                                                                 partially bounded
+                                                                                                 expanse of water (bay)
+    0'1                                                       49 c : : J cliff(s)
+    0
+    0                                                                                             57 c : : J island
+    0                                                               50 c : : J [plain, delta]
+    ....Jo.
+     I
+                                                                       c : : J valley (cleft,     58 c : : J river (stream, creek)
+    CD                                                              51         gully, i~e.g.
+                                                                               aepressmnJ         59 c : : J coastline
+                                                                    52 c : : J canyon
+                                                                       c : : J [crater, bowl-
+                                                                    53         shape, re8!Jiar
+                                                                               depression]
+l                        I       I          I          l          l         l        l          l          I_      l        l          I      l        I            I          I          l          , l
+
+
+              )>                                                                    ABSTRACT DESCRIYI'OR LEVELS I                                          Experiment:
+            "C
+            "C                                                                                                                                             Trial:                                         )>
+             0""'                                                                                                                                          Response:                                     "C
+                <                                                                                                                                                                                        "C
+                CD
+                c.                                                                                                                                         Coder:                                         a
+                                                                                                                                                                                                          <
+                "TT                                                                                                                                        Viewer:                                        CD
+                0                                                                                                                                                                                         c.
+                ""'
+                ;;o                                                                                                                                                                                       "TT
+                                                                                                                                                                                                          0
+            CD
+            CD                                                                                            QUALITIES
+                                                                                                                                                                                                         ""'
+                                                                                                                                                                                                         ;;o
+            Q)                                                                                                                                                                                           CD
+            en                                                                                                                                                                                           CD
+            CD
+            ....,              LEVEL        COLOR               OTHER                      IMPLIED                     IMPLIED              IMPLIED                 AMBIENCE                             Q)
+                                                                                                                                                                                                         en
+        0                                                       VISUAL                     TEXTURE                     TEMPERATURE          MOVEMENT                                                     CD
+
+
+        -- c:z
+        0
+
+                                                                                                                                                                                                        ~
+        0
+        0                              61~ yellow 71 ~ shiny (reflective)80~ smooth                               8S~ hot                  89~ flowing         91~ congested (cluttered,
+        00                                                                                                                                                                    dense, busy)
+        0
+        00 n
+           .....
+                                       62~ orange 72 ~ (gold]
+                                       63~ red             73~ (silver]
+                                                                                         81~ fuzzy                86 ~ cold (snow, ice)90 ~ ?the~ d
+
+                                                                                         82 ~ grain{; (sandy, 87c==J humid
+                                                                                                                                            nnphe
+                                                                                                                                            movement92
+                                                                                                                                                                    r-'1      serene (peaceful
+                                                                                                                                                                                    .
+                                                                                                                                                                              unhume~,
+                                                                                                                                                                                                 ,     ~
+        (')
+        )>
+            I
+                      l>>
+                      (1)1-.
+                                       64~ blue
+                                       6S
+                                                           74 c==J [chrome]
+                                          ~ green 7S ~ (copper1
+                                                                                                crum ly)
+                                                                                                rocky (ragged, 88 c==J dry (arid)
+                                                                                         83c==J ruaed, jagged
+                                                                                                ru led rough)
+                                                                                                                                                               93 c==J
+                                                                                                                                                                       unfrenetlc)
+                                                                                                                                                                       closed  1n
+                                                                                                                                                                       (claustrophobic)
+                                                                                                                                                                                   .
+                                                                                                                                                                                                       $
+                                                                                                                                                                                                      !In
+        ;;o
+                      "'--.,                                    r-1                                        '                                                        11
+                                4           ~                                                                                                                          open (spaciOus,
+
+                                                                                                                                                                                                      ~
+        0                              66    ~rple 76     o?scured (fuzzy, 84~ striated                                                                        94      vast, expansive)
+        "'0                                 (pmk)         dnn, smoky)
+        CD                             61 ~ brown 77 c==J cloudy (foggy,                                                                                       9sc==J ordered (aligned)
+
+
+                                                                                                                                                                                                      ~
+        en            m                     (beige)       misty)
+                                                                                                                                                                    r-l disordered
+                      c
+        I
+    0                                     ~           ~                                                                                                        96                  Oumbled,
+    0                                  68   black 78      old                                                                                                           unaligned)
+
+    '""
+    00
+    CD
+    ;;o
+                                       69~ white
+                                       10 ~
+                                                           79
+                                                                ~ weathered
+                                                                       (eroded,
+                                                                                                                                                                                                     0
+                                                                                                                                                                                                     0
+
+    0
+                                                    grey               mcomplete)
+                                                                                                                                                                                                     '""
+                                                                                                                                                                                                     00
+                                                                                                                                                                                                     CD
+    ....,
+    0
+    ....,                                                                                                                                                                                            ;;o
+                                                                                                                                                                                                     0
+    0
+                                                                                                          ARCHETYPES                                                                                 0
+    0                                                                                                                                                                                                1\.:l
+    w                                                                                                                                                                                                1\.:l
+    0'1
+    0
+    0
+                                            STRUCTURE                    ELEVATION                     INTERFACE                      UNIQUENESS                          AMBIENCE                   ~
+                                                                                                                                                                                                     w
+                                                                                                                                                                                                     §
+    0
+    ~
+                                       97 ~ building(~
+                                            (structure s))
+                                                                              rise (vertical rise 100 ~ light/dark areas
+                                                                      98 c==J as                                                104
+                                                                                                                                    r-1 single (or central)
+                                                                                                                                        preaominant feature         106   r 1 manmade
+                                                                                                                                                                              (or altered)
+    I                                                                             well as slope)           (big swaths)
+    CD                          3
+                                                                      99c==J flat                 101 c==J boundaries
+                                                                                                                                tos
+                                                                                                                                    r-l odd  (or surprising)
+                                                                                                                                                                    107 c==J natural
+                                                                                                                                                                                                     ~
+
+
+
+                                                                                                    102 ~ !and/water
+                                                                                                                                        juxtaposition of
+                                                                                                                                           elements                                                  to
+                                                                                                          mterface
+                                                                                                    103 ~ land/sky
+                                                                                                          interface (horizon)
+I                     I       l         I        l          l           I     l        l             l         I             l          I           II_         I         I       l   l      I
+
+
+
+
+             )>                                                             ABSTRACT DESCRIPTOR LEVELS II                                                           Experiment:
+         "'0
+         "'0                                                                                                                                                        Trial:                       )>
+                                                                                                                                                                                              "'0
+             0""'                                                                                                                                                   Response:                 "'0
+             CD<
+             a.
+                                                                                                                                                                    Coder:                       a
+                                                                                                                                                                                                 <
+             "11
+                                                                                                                                                                    Viewer:                      CD
+                                                                                                                                                                                                 a.
+             0
+                                                                                                                                                                                                 "11
+         ""'
+         ;;o                                                                                                                                                                                     0
+         CD                                                                                2-D & 3-D GEOMETRIES
+                                                                                                                                                                                              ""'
+                                                                                                                                                                                              ;;o
+         CD'
+         Q)
+
+         CDen              r====r================================================================dCDCD                                                                                        Q)
+         1\)                LEVEL
+                                   RECTILINEAR  CURVILINEAR MIXED    IRREGULAR REPEAT
+                                                                               MOTIF                CDen
+         0
+                    c:             FORMS        FORMS       FORMS    FORMS
+
+
+         -- nz                                                                                                                                                                                ~
+         0
+         0
+         0
+         co                             r----1 rectangle         112r-l circle (oval,
+                                                                        sphere)       114
+                                                                                                 r--, cylinder              . - - - .I forms
+                                                                                                                         11 7 L -
+                                                                                                                                       irregular   11 8   c=J repeat motif
+                                  108 1--1 (square,
+                                                                        CJ [torus]               CJ cone                                                                                      ~
+                                                                                                                                      (irregular
+         0
+         co r-                                  box)              113                      ttS                                        features)
+
+         0
+            l>>                         r--1 triangle
+                                  1091--1 (trapezoid,                                          . - - - . semicircle
+                                                                                                                                                                                              ~
+                    ~                          pyramid)                                    116 l _    . 1 (hemisphere,
+
+
+                    "'--
+                              2                                                                           dome)
+      )>
+         I                            ,-----,. other polygonal                                                                                                                                c\n
+      ;;o                         110 1      1 (> 4 s1des: hexagon,                                                                                                                           )II)
+      0             -n                         octagon, etc.)                                                                                                                                 1-
+
+      "'tJ
+      CD            m             111 r---1 cross-hatch                                                                                                                                      ~11
+                                      1--J (grid)
+     en
+                    c                                                                                                                                                                        -.n
+                           r===~========================================~============~~
+         I
+     0
+     0
+     ......
+     co                                                                                                                                                                                      0
+     CD                                                                              ......
+                                                                                     1-D GEOMETRY                                                                   jviSUAL CORRESPONDENCE
+     ;;o
+     0
+     0                     t-----+--------------------------------------------------------------+-------------------J~0;;o
+    1\)
+    1\)
+                                  119 CJ stepped          127 CJ arc (curve)         130 CJ meandering curve CJ rank order fraction 0
+                                  120 I::J parallel lines 128 CJ wave form (ripples)
+    0                                                                                                                                                                                        1\)
+    0                                                                                                                                                                                        1\)
+    w                             121 I=:J vertical lines 129 CJ spiral
+                                                                                                                                    0
+    0'1                                                                                                                             0
+    0                                                                                                                               w
+    0                             122!:=1 horizontal lines                                                                                                                                   0'1
+    0                         1                                                                                                                                                              0
+    ....Jo.                       123(=:l diagonal lines                                                                                                                                     0
+     I                                                                                                                                                                                       0
+    CD
+                                        c:::::J V-shape
+                                                                                                                                                                                             ~
+                                  124
+
+                                  US ( = : l inverted V-shape
+                                  t26   c::J other angles
