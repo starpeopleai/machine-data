@@ -1,0 +1,8897 @@
+{"schema": "ufo-files-archive-ocr/v1", "engine": "source-text-extraction/v4", "engine_mode": "plain-text", "source_file": "Archives-for-the-Unexplained/documents/2019-07-10---The-Grimerica-Show---Rizwan-Virk---Simulation-Hypothesis-and-Game-Development_2JzWpdQ7htU---transcript-automated-.txt", "source_sha256": "940ac95b5839b4636ee3f37f6fb039dc776c81095cd76d3389f7f002178bed05", "source_bytes": 172054, "source_mtime": 1796699039, "source_mtime_ns": 1796699039159711736, "source_ctime_ns": 1796699040940048189, "source_hash_basis": "archived-file", "created_utc": "2026-12-08T05:37:10.116470+00:00"}
+
+1
+00:00:02,990 --> 00:00:01,370
+while we're doing the show he's sort of
+
+2
+00:00:04,640 --> 00:00:03,000
+volunteered his services he's always
+
+3
+00:00:06,920 --> 00:00:04,650
+sort of standing by so if there's
+
+4
+00:00:08,570 --> 00:00:06,930
+anything that you know we need to double
+
+5
+00:00:10,580 --> 00:00:08,580
+check or check we can sort of just
+
+6
+00:00:12,140 --> 00:00:10,590
+mention it and it'll get checked and
+
+7
+00:00:15,020 --> 00:00:12,150
+it'll pop up on my screen a couple of
+
+8
+00:00:18,580 --> 00:00:15,030
+minutes later so oh cool feel free to
+
+9
+00:00:23,150 --> 00:00:18,590
+take advantage of that okay cool
+
+10
+00:00:31,849 --> 00:00:23,160
+and yeah I think we're all good I think
+
+11
+00:00:34,569 --> 00:00:31,859
+we're streaming and it dad yeah we're
+
+12
+00:00:34,579 --> 00:00:40,780
+yeah we're life always a little amazing
+
+13
+00:00:56,150 --> 00:00:43,520
+hmm good stop that we can just go live
+
+14
+00:00:57,380 --> 00:00:56,160
+with the laptop okay ready yeah all
+
+15
+00:00:58,670 --> 00:00:57,390
+right this has been in the works for a
+
+16
+00:01:02,119 --> 00:00:58,680
+couple months so we're super excited
+
+17
+00:01:04,609 --> 00:01:02,129
+they have Rizwan Burke with us he's he
+
+18
+00:01:07,190 --> 00:01:04,619
+currently runs Bayview labs and play
+
+19
+00:01:09,260 --> 00:01:07,200
+labs at MIT and he's a video game
+
+20
+00:01:11,750 --> 00:01:09,270
+industry pioneer and independent film
+
+21
+00:01:15,140 --> 00:01:11,760
+producer and author or his latest book
+
+22
+00:01:17,210 --> 00:01:15,150
+which was fantastic is the simulation
+
+23
+00:01:19,100 --> 00:01:17,220
+hypothesis something that we talk about
+
+24
+00:01:22,969 --> 00:01:19,110
+a lot here and it's an MIT computer
+
+25
+00:01:25,010 --> 00:01:22,979
+scientist shows why AI quantum physics
+
+26
+00:01:27,350 --> 00:01:25,020
+and Eastern mystics all agree that we
+
+27
+00:01:30,350 --> 00:01:27,360
+are in a video game so welcome to the
+
+28
+00:01:32,060 --> 00:01:30,360
+show as one how's it going thanks for
+
+29
+00:01:33,499 --> 00:01:32,070
+having me on I'm doing okay how about
+
+30
+00:01:37,249 --> 00:01:33,509
+yourself yeah we're okay
+
+31
+00:01:38,960 --> 00:01:37,259
+today Darren's learning how to hack the
+
+32
+00:01:43,520 --> 00:01:38,970
+simulation so we want to talk about that
+
+33
+00:01:45,230 --> 00:01:43,530
+for sure well it's less than I'm
+
+34
+00:01:47,090 --> 00:01:45,240
+learning outta Hackett and I think I
+
+35
+00:01:50,270 --> 00:01:47,100
+just got some I got some more summary
+
+36
+00:01:51,980 --> 00:01:50,280
+affirmations this last week that's that
+
+37
+00:01:53,840 --> 00:01:51,990
+maybe thought made me think that the
+
+38
+00:01:55,639 --> 00:01:53,850
+path the path I've been trying to take
+
+39
+00:01:57,550 --> 00:01:55,649
+to maybe influence I won't say Hackett
+
+40
+00:02:00,679 --> 00:01:57,560
+it's more like subtly influence it
+
+41
+00:02:02,420 --> 00:02:00,689
+seemed to be on the right path so I'm
+
+42
+00:02:04,010 --> 00:02:02,430
+curious to see what your thoughts are
+
+43
+00:02:06,170 --> 00:02:04,020
+about that I don't know if we want to
+
+44
+00:02:07,340 --> 00:02:06,180
+dump jump right into the deep end of the
+
+45
+00:02:08,630 --> 00:02:07,350
+pool right away like that
+
+46
+00:02:10,279 --> 00:02:08,640
+yeah we can start in the shallow end
+
+47
+00:02:11,110 --> 00:02:10,289
+yeah we should probably wait into that
+
+48
+00:02:16,340 --> 00:02:11,120
+because
+
+49
+00:02:20,270 --> 00:02:16,350
+complex topic yeah but it's one that
+
+50
+00:02:22,610 --> 00:02:20,280
+that I don't know it seems it's getting
+
+51
+00:02:24,410 --> 00:02:22,620
+harder and harder harder to refute so
+
+52
+00:02:27,400 --> 00:02:24,420
+it's like well relatively is go
+
+53
+00:02:29,840 --> 00:02:27,410
+relativity is going down and popularity
+
+54
+00:02:34,640 --> 00:02:29,850
+simulation is going up so I mean at what
+
+55
+00:02:35,660 --> 00:02:34,650
+point are they gonna be like equal so I
+
+56
+00:02:38,030 --> 00:02:35,670
+guess that's true
+
+57
+00:02:39,440 --> 00:02:38,040
+I guess we could start with you you've
+
+58
+00:02:41,810 --> 00:02:39,450
+been interested in this for a long time
+
+59
+00:02:44,420 --> 00:02:41,820
+since you you know met video games back
+
+60
+00:02:46,250 --> 00:02:44,430
+in the in the 80s probably but when did
+
+61
+00:02:48,830 --> 00:02:46,260
+you decide to actually like write the
+
+62
+00:02:51,800 --> 00:02:48,840
+book and get get into this further for
+
+63
+00:02:53,630 --> 00:02:51,810
+the broader public well yeah like you
+
+64
+00:02:56,510 --> 00:02:53,640
+said I've been interested in this for a
+
+65
+00:02:58,730 --> 00:02:56,520
+while I mean even going back to when I
+
+66
+00:03:01,100 --> 00:02:58,740
+was playing Atari video games and I
+
+67
+00:03:02,990 --> 00:03:01,110
+would see like in the racing games there
+
+68
+00:03:04,610 --> 00:03:03,000
+would be a set of bleachers and I'd
+
+69
+00:03:06,620 --> 00:03:04,620
+always wonder was there a virtual world
+
+70
+00:03:08,090 --> 00:03:06,630
+you know inside there beyond the
+
+71
+00:03:10,400 --> 00:03:08,100
+bleachers were there actual virtual
+
+72
+00:03:13,520 --> 00:03:10,410
+people there I mean the answer ended up
+
+73
+00:03:15,740 --> 00:03:13,530
+being no for those Atari 8-bit video
+
+74
+00:03:19,460 --> 00:03:15,750
+games but then as you know I started to
+
+75
+00:03:21,440 --> 00:03:19,470
+play some of MMORPGs the 3d games in the
+
+76
+00:03:23,540 --> 00:03:21,450
+90s and 2000's and particularly virtual
+
+77
+00:03:25,400 --> 00:03:23,550
+worlds like Second Life I started to get
+
+78
+00:03:27,170 --> 00:03:25,410
+even more intrigued by this question of
+
+79
+00:03:30,470 --> 00:03:27,180
+you know is there a virtual world that
+
+80
+00:03:33,140 --> 00:03:30,480
+exists when I'm not playing it but
+
+81
+00:03:36,380 --> 00:03:33,150
+probably the most direct experience that
+
+82
+00:03:38,990 --> 00:03:36,390
+I had recently was a couple years ago I
+
+83
+00:03:41,090 --> 00:03:39,000
+think in 2016 I was playing a virtual
+
+84
+00:03:43,340 --> 00:03:41,100
+reality game and so you know I had on
+
+85
+00:03:46,070 --> 00:03:43,350
+the VR headset yeah and it was a
+
+86
+00:03:47,570 --> 00:03:46,080
+ping-pong game table tennis game and I
+
+87
+00:03:49,910 --> 00:03:47,580
+had the controller in my hand and I
+
+88
+00:03:52,430 --> 00:03:49,920
+started to to play and the physics
+
+89
+00:03:54,980 --> 00:03:52,440
+engine was so good that it felt like I
+
+90
+00:03:56,449 --> 00:03:54,990
+was really playing ping pong and I had a
+
+91
+00:03:58,640 --> 00:03:56,459
+paddle in my hand and there was an
+
+92
+00:04:00,410 --> 00:03:58,650
+actual table and there was an opponent
+
+93
+00:04:02,810 --> 00:04:00,420
+on the other side of the table now the
+
+94
+00:04:05,030 --> 00:04:02,820
+resolution wasn't even that great I mean
+
+95
+00:04:07,940 --> 00:04:05,040
+if the the opponent was just kind of a
+
+96
+00:04:09,979 --> 00:04:07,950
+blocky figure but it felt so realistic
+
+97
+00:04:12,170 --> 00:04:09,989
+that at the end of the game I totally
+
+98
+00:04:14,030 --> 00:04:12,180
+forgot that I was in virtual reality and
+
+99
+00:04:15,710 --> 00:04:14,040
+I felt like I was really playing ping
+
+100
+00:04:17,479 --> 00:04:15,720
+pong so I set the paddle down on the
+
+101
+00:04:20,690 --> 00:04:17,489
+table and I leaned against the table and
+
+102
+00:04:22,430 --> 00:04:20,700
+of course there was no cable so the
+
+103
+00:04:24,830 --> 00:04:22,440
+controller fell to the floor and I
+
+104
+00:04:26,920 --> 00:04:24,840
+almost fell over and I realized that oh
+
+105
+00:04:30,020 --> 00:04:26,930
+we're getting to that point of immersion
+
+106
+00:04:33,110 --> 00:04:30,030
+where you know we may not be able to
+
+107
+00:04:35,060 --> 00:04:33,120
+distinguish between physical reality and
+
+108
+00:04:37,040 --> 00:04:35,070
+virtual reality and we're not quite
+
+109
+00:04:38,990 --> 00:04:37,050
+there yet but we'll get there and so I
+
+110
+00:04:41,090 --> 00:04:39,000
+started to think about what are some of
+
+111
+00:04:43,850 --> 00:04:41,100
+the stages of technology that would be
+
+112
+00:04:46,640 --> 00:04:43,860
+needed to get there and that really led
+
+113
+00:04:48,260 --> 00:04:46,650
+me you know more directly to writing the
+
+114
+00:04:51,650 --> 00:04:48,270
+book I had also been interested in a lot
+
+115
+00:04:53,180 --> 00:04:51,660
+of paranormal and spiritual topics and
+
+116
+00:04:55,310 --> 00:04:53,190
+and had kind of delved into some of the
+
+117
+00:04:58,190 --> 00:04:55,320
+Eastern traditions about how the world
+
+118
+00:04:59,510 --> 00:04:58,200
+around us is Maya or illusion which
+
+119
+00:05:01,310 --> 00:04:59,520
+leads us to the question of what's
+
+120
+00:05:03,650 --> 00:05:01,320
+beyond that and so all of those ideas
+
+121
+00:05:05,840 --> 00:05:03,660
+kind of came together really about a
+
+122
+00:05:07,820 --> 00:05:05,850
+year ago when I wrote an article putting
+
+123
+00:05:09,650 --> 00:05:07,830
+together some of my ideas and it ended
+
+124
+00:05:12,590 --> 00:05:09,660
+up being my most popular you know blog
+
+125
+00:05:14,600 --> 00:05:12,600
+post ever ever so I then decided to go
+
+126
+00:05:17,390 --> 00:05:14,610
+ahead and write a book and really flesh
+
+127
+00:05:19,430 --> 00:05:17,400
+out these ideas oh that's great yeah I'm
+
+128
+00:05:21,260 --> 00:05:19,440
+not much of a video gamer myself but I
+
+129
+00:05:23,960 --> 00:05:21,270
+do remember playing in the 80s as well
+
+130
+00:05:26,390 --> 00:05:23,970
+and and I actually it was some city that
+
+131
+00:05:27,800 --> 00:05:26,400
+got me IDEO games in the 80s much yeah
+
+132
+00:05:29,420 --> 00:05:27,810
+it was Sim City and the late eighties
+
+133
+00:05:31,100 --> 00:05:29,430
+really nice it got me kind of addicted I
+
+134
+00:05:32,900 --> 00:05:31,110
+was like whoa whoa this is like I'm
+
+135
+00:05:34,909 --> 00:05:32,910
+staying up all night playing these
+
+136
+00:05:37,670 --> 00:05:34,919
+simulation games and then and then
+
+137
+00:05:39,290 --> 00:05:37,680
+recently I did try on the VR mask as
+
+138
+00:05:41,779 --> 00:05:39,300
+well because my sister works at this
+
+139
+00:05:44,600 --> 00:05:41,789
+cloud head cloud head games or a VR
+
+140
+00:05:46,370 --> 00:05:44,610
+developer on Vancouver Island and it's a
+
+141
+00:05:46,880 --> 00:05:46,380
+game like it's kind of like Goonies
+
+142
+00:05:49,880 --> 00:05:46,890
+meets
+
+143
+00:05:51,770 --> 00:05:49,890
+mist that game from the nineties
+
+144
+00:05:52,850 --> 00:05:51,780
+whatever and you're fully immersed like
+
+145
+00:05:53,750 --> 00:05:52,860
+you're in that you're on the beach
+
+146
+00:05:55,340 --> 00:05:53,760
+you're in all these different
+
+147
+00:05:58,370 --> 00:05:55,350
+environments like you're almost like in
+
+148
+00:06:00,770 --> 00:05:58,380
+a movie and and that's what made me
+
+149
+00:06:02,480 --> 00:06:00,780
+realize like the potential of just being
+
+150
+00:06:04,490 --> 00:06:02,490
+in this world and now that like Facebook
+
+151
+00:06:06,440 --> 00:06:04,500
+I think owns oculus like where are we
+
+152
+00:06:07,900 --> 00:06:06,450
+going with this virtual world like and
+
+153
+00:06:10,310 --> 00:06:07,910
+then reading your book makes you think
+
+154
+00:06:11,920 --> 00:06:10,320
+you know soon there's millions or
+
+155
+00:06:15,010 --> 00:06:11,930
+billions of people can be plugged in
+
+156
+00:06:17,300 --> 00:06:15,020
+literally plugged into another world
+
+157
+00:06:19,909 --> 00:06:17,310
+right it's kind of like I don't know if
+
+158
+00:06:22,159 --> 00:06:19,919
+you saw the movie ready player one yeah
+
+159
+00:06:23,750 --> 00:06:22,169
+where you know they had the Oasis which
+
+160
+00:06:25,490 --> 00:06:23,760
+was a virtual reality world and
+
+161
+00:06:27,860 --> 00:06:25,500
+everybody used it for everything I'm
+
+162
+00:06:30,860 --> 00:06:27,870
+going to school too you know
+
+163
+00:06:32,540 --> 00:06:30,870
+Fitness Sports socializing all these
+
+164
+00:06:34,550 --> 00:06:32,550
+different things and of course those are
+
+165
+00:06:36,649 --> 00:06:34,560
+still you know with virtual reality
+
+166
+00:06:37,830 --> 00:06:36,659
+glasses so although it's very possible
+
+167
+00:06:39,900 --> 00:06:37,840
+you'll forget
+
+168
+00:06:41,520 --> 00:06:39,910
+that you're in a virtual world at some
+
+169
+00:06:43,650 --> 00:06:41,530
+point you'll be reminded because of the
+
+170
+00:06:47,010 --> 00:06:43,660
+VR glasses and you know I had another
+
+171
+00:06:50,460 --> 00:06:47,020
+experience where it was an early VR of a
+
+172
+00:06:52,800 --> 00:06:50,470
+game where I was inside a cave cavern
+
+173
+00:06:56,190 --> 00:06:52,810
+complex and they had a crypt to the
+
+174
+00:06:58,290 --> 00:06:56,200
+right and a huge fall and I was afraid
+
+175
+00:07:00,330 --> 00:06:58,300
+to move my leg to the right because I
+
+176
+00:07:02,520 --> 00:07:00,340
+felt like I was gonna actually fall into
+
+177
+00:07:05,040 --> 00:07:02,530
+this print cuz there was no crypt I was
+
+178
+00:07:07,110 --> 00:07:05,050
+in a VR room but you know the question
+
+179
+00:07:10,320 --> 00:07:07,120
+then is at what point do we no longer
+
+180
+00:07:12,090 --> 00:07:10,330
+need the glasses and at what point can
+
+181
+00:07:15,360 --> 00:07:12,100
+we reproduce that experience and you
+
+182
+00:07:17,280 --> 00:07:15,370
+know this leads us to the the most
+
+183
+00:07:19,020 --> 00:07:17,290
+popular incarnation of this idea in
+
+184
+00:07:21,450 --> 00:07:19,030
+science fiction which is the matrix
+
+185
+00:07:23,879 --> 00:07:21,460
+right yes even people who haven't seen
+
+186
+00:07:26,460 --> 00:07:23,889
+the movie you know the basic idea that
+
+187
+00:07:28,110 --> 00:07:26,470
+canneries is playing neo he's a hacker
+
+188
+00:07:30,210 --> 00:07:28,120
+and he's living his kind of drol
+
+189
+00:07:32,159 --> 00:07:30,220
+existence life and he comes across
+
+190
+00:07:33,900 --> 00:07:32,169
+Morpheus who's played by Laurence
+
+191
+00:07:35,700 --> 00:07:33,910
+Fishburne who's named after the Greek
+
+192
+00:07:38,159 --> 00:07:35,710
+god of Dreams who tells him you have
+
+193
+00:07:39,540 --> 00:07:38,169
+been living in a dream world and I can't
+
+194
+00:07:41,010 --> 00:07:39,550
+really tell you what the matrix is you
+
+195
+00:07:42,920 --> 00:07:41,020
+have to be shown and he gives them this
+
+196
+00:07:46,020 --> 00:07:42,930
+choice of the red pill or the blue pill
+
+197
+00:07:48,930 --> 00:07:46,030
+and Keanu Reeves you know neo takes the
+
+198
+00:07:50,430 --> 00:07:48,940
+red pill he wakes up inside a pod so it
+
+199
+00:07:52,590 --> 00:07:50,440
+was so fully immersive that he wasn't
+
+200
+00:07:54,779 --> 00:07:52,600
+aware that he was living a virtual world
+
+201
+00:07:57,480 --> 00:07:54,789
+and so you know in the book I lay out
+
+202
+00:08:00,090 --> 00:07:57,490
+ten stages of development video games
+
+203
+00:08:02,100 --> 00:08:00,100
+and technology that would get us to that
+
+204
+00:08:03,900 --> 00:08:02,110
+point which I called a simulation point
+
+205
+00:08:06,690 --> 00:08:03,910
+the point at which we can create
+
+206
+00:08:08,520 --> 00:08:06,700
+something like The Matrix that is is
+
+207
+00:08:10,980 --> 00:08:08,530
+quite indistinguishable and it's not
+
+208
+00:08:12,510 --> 00:08:10,990
+just about the resolution so it turns
+
+209
+00:08:14,969 --> 00:08:12,520
+out our pixel resolution has gotten
+
+210
+00:08:17,219 --> 00:08:14,979
+quite good yeah most movies you see
+
+211
+00:08:19,469 --> 00:08:17,229
+today are digital movies it's
+
+212
+00:08:21,120 --> 00:08:19,479
+transmitted over digitally to the movie
+
+213
+00:08:21,779 --> 00:08:21,130
+theater and they projected a 2k
+
+214
+00:08:26,460 --> 00:08:21,789
+resolution
+
+215
+00:08:28,379 --> 00:08:26,470
+and pretty soon we're gonna have 8k
+
+216
+00:08:30,540 --> 00:08:28,389
+resolution and if you've seen a movie
+
+217
+00:08:33,060 --> 00:08:30,550
+like Blade Runner 2049 or The Avengers
+
+218
+00:08:34,860 --> 00:08:33,070
+or the later Star Wars movies the
+
+219
+00:08:37,589 --> 00:08:34,870
+special effects blend in pretty well
+
+220
+00:08:39,329 --> 00:08:37,599
+with the live-action and you sometimes
+
+221
+00:08:41,040 --> 00:08:39,339
+can't tell the difference and that's
+
+222
+00:08:42,570 --> 00:08:41,050
+because the pixel resolution is so good
+
+223
+00:08:44,310 --> 00:08:42,580
+but the problem with technology from a
+
+224
+00:08:46,860 --> 00:08:44,320
+technology perspective is how do you
+
+225
+00:08:47,940 --> 00:08:46,870
+render that in real time right and
+
+226
+00:08:49,800 --> 00:08:47,950
+that's always been the problem with
+
+227
+00:08:51,600 --> 00:08:49,810
+virtual reality is you know if you have
+
+228
+00:08:53,519 --> 00:08:51,610
+glasses on and you move
+
+229
+00:08:55,350 --> 00:08:53,529
+to the right or to the left you know you
+
+230
+00:08:57,750 --> 00:08:55,360
+have to actually render the pixels
+
+231
+00:08:59,910 --> 00:08:57,760
+moving and so that technology is getting
+
+232
+00:09:01,350 --> 00:08:59,920
+better but it's not quite there you
+
+233
+00:09:03,150 --> 00:09:01,360
+can't do that with photorealistic
+
+234
+00:09:05,579 --> 00:09:03,160
+and so and in the book I lay out the ten
+
+235
+00:09:07,139 --> 00:09:05,589
+stages of technology development and you
+
+236
+00:09:09,329 --> 00:09:07,149
+know starting with text adventure games
+
+237
+00:09:11,759 --> 00:09:09,339
+which you know takes us back to the
+
+238
+00:09:13,860 --> 00:09:11,769
+1970s or the debenture and then the 80s
+
+239
+00:09:15,750 --> 00:09:13,870
+woods or then you have arcade games like
+
+240
+00:09:18,210 --> 00:09:15,760
+pac-man and space invaders and those
+
+241
+00:09:20,069 --> 00:09:18,220
+were the games that I grew up with then
+
+242
+00:09:21,540 --> 00:09:20,079
+you have more role-playing games where
+
+243
+00:09:23,340 --> 00:09:21,550
+you take on a character which started
+
+244
+00:09:25,350 --> 00:09:23,350
+off with like King's Quest as graphical
+
+245
+00:09:27,210 --> 00:09:25,360
+adventures but if you've ever played any
+
+246
+00:09:28,590 --> 00:09:27,220
+of those games but you notices the
+
+247
+00:09:30,360 --> 00:09:28,600
+character kind of walks across the
+
+248
+00:09:32,730 --> 00:09:30,370
+screen and he gets to the edge of the
+
+249
+00:09:34,650 --> 00:09:32,740
+screen and the screen shifts and what's
+
+250
+00:09:36,780 --> 00:09:34,660
+really happening is that the pixels are
+
+251
+00:09:39,480 --> 00:09:36,790
+moving so all of those pixels are
+
+252
+00:09:41,100 --> 00:09:39,490
+already rendered so all of the screens
+
+253
+00:09:43,949 --> 00:09:41,110
+are basically pixels stored in memory
+
+254
+00:09:46,130 --> 00:09:43,959
+and the computer is just moving them but
+
+255
+00:09:48,660 --> 00:09:46,140
+if you ask somebody in the 80s can you
+
+256
+00:09:52,949 --> 00:09:48,670
+render a fully 3d world like World of
+
+257
+00:09:55,620 --> 00:09:52,959
+Warcraft or a fortnight or Second Life
+
+258
+00:09:57,300 --> 00:09:55,630
+or even the sims online the answer would
+
+259
+00:09:59,850 --> 00:09:57,310
+be no there isn't enough computing power
+
+260
+00:10:01,980 --> 00:09:59,860
+to render all of those pixels but the
+
+261
+00:10:03,240 --> 00:10:01,990
+real breakthrough came with 3d modeling
+
+262
+00:10:05,069 --> 00:10:03,250
+where you didn't have to render all the
+
+263
+00:10:07,380 --> 00:10:05,079
+pixels you just had to have the shapes
+
+264
+00:10:09,240 --> 00:10:07,390
+of the objects and then textures and
+
+265
+00:10:11,639 --> 00:10:09,250
+then the the rule of thumb was only
+
+266
+00:10:13,769 --> 00:10:11,649
+render that which can be observed from
+
+267
+00:10:15,180 --> 00:10:13,779
+your character right and so that was
+
+268
+00:10:17,730 --> 00:10:15,190
+kind of a big breakthrough that allowed
+
+269
+00:10:20,519 --> 00:10:17,740
+us to do these 3d immersive virtual
+
+270
+00:10:21,930 --> 00:10:20,529
+worlds at least on a screen and and so
+
+271
+00:10:24,210 --> 00:10:21,940
+that's a key you know part of
+
+272
+00:10:26,430 --> 00:10:24,220
+development virtual reality and
+
+273
+00:10:29,100 --> 00:10:26,440
+augmented reality or like stages four
+
+274
+00:10:31,319 --> 00:10:29,110
+and five but we're still using glasses
+
+275
+00:10:33,600 --> 00:10:31,329
+so if you remember when neo woke up
+
+276
+00:10:36,920 --> 00:10:33,610
+outside the matrix he had an actual
+
+277
+00:10:38,970 --> 00:10:36,930
+cable I was plugged into his his
+
+278
+00:10:42,660 --> 00:10:38,980
+neocortex which is probably why they
+
+279
+00:10:44,460 --> 00:10:42,670
+call him neo and they could swap out the
+
+280
+00:10:47,220 --> 00:10:44,470
+simulation right they had the dojo the
+
+281
+00:10:48,840 --> 00:10:47,230
+martial arts dojo and they had the scene
+
+282
+00:10:50,699 --> 00:10:48,850
+where you know there were lots of people
+
+283
+00:10:53,220 --> 00:10:50,709
+in gray and one woman in red who is a
+
+284
+00:10:55,829 --> 00:10:53,230
+virtual character or what we would call
+
+285
+00:10:58,500 --> 00:10:55,839
+in the video game world an NPC a
+
+286
+00:11:01,350 --> 00:10:58,510
+non-player character right and so that
+
+287
+00:11:04,050 --> 00:11:01,360
+is area is called today it's called BCI
+
+288
+00:11:05,580 --> 00:11:04,060
+or brain computer interface and so the
+
+289
+00:11:07,650 --> 00:11:05,590
+question is will we be able to be
+
+290
+00:11:09,390 --> 00:11:07,660
+scenes directly to the braid and then we
+
+291
+00:11:11,040 --> 00:11:09,400
+would be able to read your responses
+
+292
+00:11:13,170 --> 00:11:11,050
+it's like when I was playing ping-pong
+
+293
+00:11:14,940 --> 00:11:13,180
+will we be able to read them directly
+
+294
+00:11:17,130 --> 00:11:14,950
+from the rain and send them back to the
+
+295
+00:11:19,320 --> 00:11:17,140
+cloud and if we can do that then we're
+
+296
+00:11:21,300 --> 00:11:19,330
+well on our way to reaching this
+
+297
+00:11:24,300 --> 00:11:21,310
+theoretical point and then there's AI
+
+298
+00:11:26,730 --> 00:11:24,310
+and having realistic NPCs like Agent
+
+299
+00:11:28,140 --> 00:11:26,740
+Smith in that in the matrix and then
+
+300
+00:11:29,790 --> 00:11:28,150
+finally there's this idea of
+
+301
+00:11:32,010 --> 00:11:29,800
+downloadable consciousness this is
+
+302
+00:11:33,960 --> 00:11:32,020
+actually a very popular topic here in
+
+303
+00:11:36,270 --> 00:11:33,970
+Silicon Valley which is can i download
+
+304
+00:11:38,310 --> 00:11:36,280
+my consciousness onto a silicon device
+
+305
+00:11:41,820 --> 00:11:38,320
+there's people who think that you'll be
+
+306
+00:11:44,760 --> 00:11:41,830
+able to do that within you know 20 to 50
+
+307
+00:11:46,350 --> 00:11:44,770
+years and that brings up all kinds of
+
+308
+00:11:47,760 --> 00:11:46,360
+philosophical questions about what is
+
+309
+00:11:50,040 --> 00:11:47,770
+consciousness and is that really
+
+310
+00:11:52,410 --> 00:11:50,050
+possible or not but in any case you know
+
+311
+00:11:55,560 --> 00:11:52,420
+my estimate is we'll get to the
+
+312
+00:11:59,190 --> 00:11:55,570
+simulation point ourselves within 50 to
+
+313
+00:12:01,080 --> 00:11:59,200
+100 years so let's say by 2100 or 2150
+
+314
+00:12:03,510 --> 00:12:01,090
+where we can produce something like the
+
+315
+00:12:06,210 --> 00:12:03,520
+matrix and so the question that that
+
+316
+00:12:09,000 --> 00:12:06,220
+gets asked is if we're gonna be there in
+
+317
+00:12:10,800 --> 00:12:09,010
+another 50 to 100 years what would a
+
+318
+00:12:14,160 --> 00:12:10,810
+civilization that has had computers for
+
+319
+00:12:15,650 --> 00:12:14,170
+a thousand years or a million years you
+
+320
+00:12:18,930 --> 00:12:15,660
+know what have they been able to produce
+
+321
+00:12:21,120 --> 00:12:18,940
+and so are we already inside some kind
+
+322
+00:12:23,160 --> 00:12:21,130
+of a simulated world that was produced
+
+323
+00:12:25,140 --> 00:12:23,170
+by one of these civilizations and that's
+
+324
+00:12:28,440 --> 00:12:25,150
+that's become to be known as a
+
+325
+00:12:30,030 --> 00:12:28,450
+simulation hypothesis which makes a lot
+
+326
+00:12:33,560 --> 00:12:30,040
+of sense because we're running a bunch
+
+327
+00:12:36,570 --> 00:12:33,570
+of these things you know we're running
+
+328
+00:12:39,090 --> 00:12:36,580
+probably you know I would guess hundreds
+
+329
+00:12:40,380 --> 00:12:39,100
+of thousands of rudimentary simulations
+
+330
+00:12:42,780 --> 00:12:40,390
+all around the world right now
+
+331
+00:12:46,110 --> 00:12:42,790
+as we speak and that number is probably
+
+332
+00:12:48,570 --> 00:12:46,120
+only gonna increase as we get closer to
+
+333
+00:12:54,060 --> 00:12:48,580
+that point so if you only have one base
+
+334
+00:12:56,550 --> 00:12:54,070
+reality and you have 10 million virtual
+
+335
+00:12:58,830 --> 00:12:56,560
+realities or simulations running where
+
+336
+00:13:00,780 --> 00:12:58,840
+all the parts of the simulation are
+
+337
+00:13:04,080 --> 00:13:00,790
+somewhat are programmed to be at least
+
+338
+00:13:05,610 --> 00:13:04,090
+think they're self-aware then you know
+
+339
+00:13:06,570 --> 00:13:05,620
+that's interesting and that right
+
+340
+00:13:08,430 --> 00:13:06,580
+because if you just look at the
+
+341
+00:13:10,580 --> 00:13:08,440
+statistics at that point right and
+
+342
+00:13:13,860 --> 00:13:10,590
+suppose each of those 10 million worlds
+
+343
+00:13:16,440 --> 00:13:13,870
+have a billion or a trillion beings
+
+344
+00:13:18,750 --> 00:13:16,450
+within them so there was a philosopher
+
+345
+00:13:19,470 --> 00:13:18,760
+at Oxford named Nick Bostrom and he
+
+346
+00:13:21,000 --> 00:13:19,480
+wrote a paper into
+
+347
+00:13:22,560 --> 00:13:21,010
+three called are we living in a
+
+348
+00:13:23,879 --> 00:13:22,570
+simulation and he made a statistical
+
+349
+00:13:25,860 --> 00:13:23,889
+argument which is sort of what we're
+
+350
+00:13:27,720 --> 00:13:25,870
+talking about here which is he said that
+
+351
+00:13:29,610 --> 00:13:27,730
+if you count up all the beings in those
+
+352
+00:13:30,810 --> 00:13:29,620
+simulated worlds and then you count up
+
+353
+00:13:33,180 --> 00:13:30,820
+how many beings there are in base
+
+354
+00:13:35,730 --> 00:13:33,190
+reality there's more simulated beings
+
+355
+00:13:38,550 --> 00:13:35,740
+than in based reality assuming that some
+
+356
+00:13:41,009 --> 00:13:38,560
+civilization gets to that point where
+
+357
+00:13:42,780 --> 00:13:41,019
+they can do that right and and you know
+
+358
+00:13:44,790 --> 00:13:42,790
+we all think it's gonna be possible very
+
+359
+00:13:46,949 --> 00:13:44,800
+soon so statistically speaking if you
+
+360
+00:13:48,810 --> 00:13:46,959
+are a being you are more likely to be
+
+361
+00:13:50,759 --> 00:13:48,820
+assimilated being than a purely
+
+362
+00:13:52,439 --> 00:13:50,769
+biological being in base reality that
+
+363
+00:13:55,319 --> 00:13:52,449
+was his argument you know and that's
+
+364
+00:13:57,090 --> 00:13:55,329
+just one of the versions of the
+
+365
+00:13:59,759 --> 00:13:57,100
+simulation hypothesis I call that the
+
+366
+00:14:01,920 --> 00:13:59,769
+NPC version which says that all of those
+
+367
+00:14:04,530 --> 00:14:01,930
+beings are basically simulated
+
+368
+00:14:05,730 --> 00:14:04,540
+consciousness then there's the pc
+
+369
+00:14:07,740 --> 00:14:05,740
+version which is the player-character
+
+370
+00:14:11,120 --> 00:14:07,750
+version which is more like the matrix
+
+371
+00:14:14,370 --> 00:14:11,130
+where you know the people like neo and
+
+372
+00:14:16,319 --> 00:14:14,380
+Morpheus existed outside the matrix as
+
+373
+00:14:18,240 --> 00:14:16,329
+conscious beings and in this case there
+
+374
+00:14:21,000 --> 00:14:18,250
+were biological beings but then they
+
+375
+00:14:23,370 --> 00:14:21,010
+also existed inside the matrix and they
+
+376
+00:14:24,930 --> 00:14:23,380
+were doing a virtual character that they
+
+377
+00:14:27,059 --> 00:14:24,940
+were role-playing inside the matrix and
+
+378
+00:14:28,500 --> 00:14:27,069
+so that's more akin to our video games
+
+379
+00:14:30,809 --> 00:14:28,510
+and that's why I like the video game
+
+380
+00:14:33,180 --> 00:14:30,819
+model because it can accommodate both of
+
+381
+00:14:35,009 --> 00:14:33,190
+those both the player characters and the
+
+382
+00:14:41,759 --> 00:14:35,019
+non player characters into one
+
+383
+00:14:47,009 --> 00:14:41,769
+theoretical model it also seems like it
+
+384
+00:14:51,269 --> 00:14:47,019
+seems like it would be you know I don't
+
+385
+00:14:54,120 --> 00:14:51,279
+know what the best way to say that is in
+
+386
+00:14:55,949 --> 00:14:54,130
+in that model that like that model just
+
+387
+00:14:57,720 --> 00:14:55,959
+to me the game theory I don't know you
+
+388
+00:15:00,300 --> 00:14:57,730
+know that's probably not the correct use
+
+389
+00:15:01,769 --> 00:15:00,310
+of the term but that version of it seems
+
+390
+00:15:04,259 --> 00:15:01,779
+to fit more with like Eastern
+
+391
+00:15:05,879 --> 00:15:04,269
+philosophical traditions where you know
+
+392
+00:15:07,740 --> 00:15:05,889
+that ties in to soul groups that ties
+
+393
+00:15:09,420 --> 00:15:07,750
+into reading reincarnate you know all
+
+394
+00:15:12,620 --> 00:15:09,430
+that stuff can sort of fit into that a
+
+395
+00:15:15,150 --> 00:15:12,630
+little better than the NPC model I think
+
+396
+00:15:16,829 --> 00:15:15,160
+yeah I think that's very true and that's
+
+397
+00:15:18,329 --> 00:15:16,839
+why you know sometimes some of the
+
+398
+00:15:19,920 --> 00:15:18,339
+science people get upset with me they're
+
+399
+00:15:21,689 --> 00:15:19,930
+like you wrote this book about the
+
+400
+00:15:23,550 --> 00:15:21,699
+simulation hypothesis which is about
+
+401
+00:15:25,590 --> 00:15:23,560
+computation in science and why did you
+
+402
+00:15:27,030 --> 00:15:25,600
+dedicate like a whole third of the book
+
+403
+00:15:29,579 --> 00:15:27,040
+to talking about you know mystical
+
+404
+00:15:33,240 --> 00:15:29,589
+tradition is it reincarnation and karma
+
+405
+00:15:35,040 --> 00:15:33,250
+and I said well you know for me that's
+
+406
+00:15:37,980 --> 00:15:35,050
+the science is supposed to be the search
+
+407
+00:15:40,080 --> 00:15:37,990
+for truth and what is really going on in
+
+408
+00:15:42,300 --> 00:15:40,090
+the universe and that was also the
+
+409
+00:15:44,120 --> 00:15:42,310
+domain of religion right it was most
+
+410
+00:15:47,520 --> 00:15:44,130
+religions get founded because somebody
+
+411
+00:15:49,260 --> 00:15:47,530
+peeked outside the simulation they were
+
+412
+00:15:51,660 --> 00:15:49,270
+able to see what was on the other side
+
+413
+00:15:53,910 --> 00:15:51,670
+and then they came back and they said
+
+414
+00:15:55,920 --> 00:15:53,920
+you know this is what I saw now you know
+
+415
+00:15:57,930 --> 00:15:55,930
+each religion has its own version of
+
+416
+00:16:00,270 --> 00:15:57,940
+that which I liken to the old story of
+
+417
+00:16:02,220 --> 00:16:00,280
+the blind man who saw the elephant where
+
+418
+00:16:03,660 --> 00:16:02,230
+they felt the elephant right each each
+
+419
+00:16:05,430 --> 00:16:03,670
+of them felt a different part of the
+
+420
+00:16:06,750 --> 00:16:05,440
+elephant so they said you know this is a
+
+421
+00:16:08,670 --> 00:16:06,760
+different kind of thing one said it's
+
+422
+00:16:11,040 --> 00:16:08,680
+like a snake there's the trunk one said
+
+423
+00:16:12,630 --> 00:16:11,050
+it's like a tree which waves the legs
+
+424
+00:16:15,330 --> 00:16:12,640
+and one said it's like a house right and
+
+425
+00:16:17,340 --> 00:16:15,340
+so you know if we take what the
+
+426
+00:16:19,530 --> 00:16:17,350
+religions have been telling us and say
+
+427
+00:16:21,450 --> 00:16:19,540
+okay let's step back from any particular
+
+428
+00:16:22,860 --> 00:16:21,460
+religion and say what are the patterns
+
+429
+00:16:24,600 --> 00:16:22,870
+and what is it that they're all saying
+
+430
+00:16:26,970 --> 00:16:24,610
+and they're all saying that this
+
+431
+00:16:28,770 --> 00:16:26,980
+physical reality around us is not the
+
+432
+00:16:31,560 --> 00:16:28,780
+ultimate reality that it's more like a
+
+433
+00:16:34,710 --> 00:16:31,570
+training ground and that whatever we do
+
+434
+00:16:37,050 --> 00:16:34,720
+here is being watched okay being watched
+
+435
+00:16:38,100 --> 00:16:37,060
+by who now is where you start to get
+
+436
+00:16:40,200 --> 00:16:38,110
+into the difference between the the
+
+437
+00:16:42,420 --> 00:16:40,210
+Western judeo-christian religious
+
+438
+00:16:44,400 --> 00:16:42,430
+traditions versus the Eastern traditions
+
+439
+00:16:46,680 --> 00:16:44,410
+and in the Western traditions it's more
+
+440
+00:16:48,450 --> 00:16:46,690
+you know angels are watching us and
+
+441
+00:16:49,950 --> 00:16:48,460
+recording our deeds and our good deeds
+
+442
+00:16:52,800 --> 00:16:49,960
+and our bad deeds and you go to heaven
+
+443
+00:16:54,150 --> 00:16:52,810
+or hell based upon that in the Eastern
+
+444
+00:16:57,120 --> 00:16:54,160
+traditions you have this idea of
+
+445
+00:16:58,680 --> 00:16:57,130
+multiple lives that you come back and
+
+446
+00:17:02,040 --> 00:16:58,690
+you play a different character in each
+
+447
+00:17:03,870 --> 00:17:02,050
+life and you have tasks that are based
+
+448
+00:17:06,569 --> 00:17:03,880
+upon your karma from the previous life
+
+449
+00:17:08,850 --> 00:17:06,579
+right and in this is where Buddhism and
+
+450
+00:17:11,220 --> 00:17:08,860
+Hinduism differ a little bit they both
+
+451
+00:17:13,740 --> 00:17:11,230
+have this idea of reincarnation and
+
+452
+00:17:15,660 --> 00:17:13,750
+karma is what drives the reincarnation
+
+453
+00:17:17,250 --> 00:17:15,670
+right so if you look at those it well
+
+454
+00:17:20,179 --> 00:17:17,260
+why do you have to have another life
+
+455
+00:17:22,439 --> 00:17:20,189
+it's because of your Karma and in
+
+456
+00:17:24,929 --> 00:17:22,449
+Hinduism there is an indestructible soul
+
+457
+00:17:27,059 --> 00:17:24,939
+that goes through lives and in Buddhism
+
+458
+00:17:28,530 --> 00:17:27,069
+they say well the reason you come back
+
+459
+00:17:30,390 --> 00:17:28,540
+is because of your karma so you're
+
+460
+00:17:32,790 --> 00:17:30,400
+really more like a bag of karma which is
+
+461
+00:17:34,920 --> 00:17:32,800
+like a set of information about you
+
+462
+00:17:36,480 --> 00:17:34,930
+which is like your score in a video game
+
+463
+00:17:38,970 --> 00:17:36,490
+so you know the more I thought about how
+
+464
+00:17:41,160 --> 00:17:38,980
+video games work we have quests and
+
+465
+00:17:43,380 --> 00:17:41,170
+achievements right when we make video
+
+466
+00:17:45,570 --> 00:17:43,390
+games that's how we direct the user you
+
+467
+00:17:46,950 --> 00:17:45,580
+could think of a questing system that is
+
+468
+00:17:49,889 --> 00:17:46,960
+a very complex questing
+
+469
+00:17:51,899 --> 00:17:49,899
+that says you know you do acts and you
+
+470
+00:17:53,610 --> 00:17:51,909
+have to fulfill this quest with person
+
+471
+00:17:55,049 --> 00:17:53,620
+why you may not have to do it in this
+
+472
+00:17:57,029 --> 00:17:55,059
+gameplay session you could do it in the
+
+473
+00:17:58,769 --> 00:17:57,039
+next gameplay session when you're a new
+
+474
+00:18:00,360 --> 00:17:58,779
+character and so where does karma live
+
+475
+00:18:03,029 --> 00:18:00,370
+you know I'm a computer science guy so I
+
+476
+00:18:05,310 --> 00:18:03,039
+say I like to look at this and say you
+
+477
+00:18:07,289 --> 00:18:05,320
+know how would it work right getting
+
+478
+00:18:09,029 --> 00:18:07,299
+apart from the question of does God
+
+479
+00:18:12,450 --> 00:18:09,039
+exist or not I'd say how does this whole
+
+480
+00:18:14,639 --> 00:18:12,460
+thing work and it made more sense to me
+
+481
+00:18:17,010 --> 00:18:14,649
+that this stuff exists outside the
+
+482
+00:18:19,590 --> 00:18:17,020
+rendered world on what we would consider
+
+483
+00:18:21,269 --> 00:18:19,600
+like a cloud server right obviously it's
+
+484
+00:18:23,399 --> 00:18:21,279
+a different kind of computation than
+
+485
+00:18:25,200 --> 00:18:23,409
+what we're used to but it lives outside
+
+486
+00:18:27,930 --> 00:18:25,210
+the rendering world just like our score
+
+487
+00:18:29,789 --> 00:18:27,940
+in a video game or our inventory for
+
+488
+00:18:32,010 --> 00:18:29,799
+things that we have to do and so you can
+
+489
+00:18:34,380 --> 00:18:32,020
+envision a pretty complex quest system
+
+490
+00:18:36,840 --> 00:18:34,390
+where every quest unlocks a new quest
+
+491
+00:18:40,049 --> 00:18:36,850
+and so if you end up having a certain
+
+492
+00:18:43,620 --> 00:18:40,059
+task and you accomplish it like go find
+
+493
+00:18:46,860 --> 00:18:43,630
+the map to the Goblin King then go get
+
+494
+00:18:49,649 --> 00:18:46,870
+the treasure go kill an orc right if you
+
+495
+00:18:51,960 --> 00:18:49,659
+do that in in our video game of life it
+
+496
+00:18:54,299 --> 00:18:51,970
+creates more karma and more tasks that
+
+497
+00:18:56,010 --> 00:18:54,309
+you have to follow up on and so I found
+
+498
+00:18:58,710 --> 00:18:56,020
+that the Eastern traditions it actually
+
+499
+00:19:00,389 --> 00:18:58,720
+fits very well into this idea of the
+
+500
+00:19:02,700 --> 00:19:00,399
+simulation hypothesis so they have a
+
+501
+00:19:04,380 --> 00:19:02,710
+term in the Hindu Vedas which are kind
+
+502
+00:19:07,710 --> 00:19:04,390
+of the oldest known you know scriptures
+
+503
+00:19:10,440 --> 00:19:07,720
+of the Leela which is like a grand play
+
+504
+00:19:12,870 --> 00:19:10,450
+like a stage play of life that we're all
+
+505
+00:19:14,460 --> 00:19:12,880
+engaged in now of course back then they
+
+506
+00:19:16,649 --> 00:19:14,470
+didn't necessarily have computers but
+
+507
+00:19:20,010 --> 00:19:16,659
+today we would say what's an interactive
+
+508
+00:19:22,110 --> 00:19:20,020
+multi player stage play well it's like a
+
+509
+00:19:24,480 --> 00:19:22,120
+video game that's how we would describe
+
+510
+00:19:25,409 --> 00:19:24,490
+it today that we're all in inside this
+
+511
+00:19:27,419 --> 00:19:25,419
+world No
+
+512
+00:19:29,789 --> 00:19:27,429
+so I found that the religious traditions
+
+513
+00:19:32,549 --> 00:19:29,799
+fit pretty well yeah the Akashic records
+
+514
+00:19:34,470 --> 00:19:32,559
+would be the cloud probably them that's
+
+515
+00:19:36,480 --> 00:19:34,480
+right so the Akashic record be the place
+
+516
+00:19:37,200 --> 00:19:36,490
+where this information is stored now
+
+517
+00:19:39,419 --> 00:19:37,210
+this is where it gets interesting
+
+518
+00:19:41,639 --> 00:19:39,429
+because you know people who claim to be
+
+519
+00:19:44,070 --> 00:19:41,649
+able to access the Akashic records don't
+
+520
+00:19:46,529 --> 00:19:44,080
+just access knowledge they can see what
+
+521
+00:19:47,909 --> 00:19:46,539
+actually happened so you know another
+
+522
+00:19:49,710 --> 00:19:47,919
+reason I wrote the book was a couple
+
+523
+00:19:52,260 --> 00:19:49,720
+years ago I was working on a start-up
+
+524
+00:19:54,000 --> 00:19:52,270
+here in Silicon Valley which was a
+
+525
+00:19:57,720 --> 00:19:54,010
+virtual reality startup and they would
+
+526
+00:20:00,120 --> 00:19:57,730
+take a video game like League of Legends
+
+527
+00:20:00,750 --> 00:20:00,130
+or world of warcraft which are like 3d
+
+528
+00:20:03,390 --> 00:20:00,760
+worlds but
+
+529
+00:20:05,820 --> 00:20:03,400
+on a 2d screen and they would record a
+
+530
+00:20:07,290 --> 00:20:05,830
+scene for you and then later you could
+
+531
+00:20:09,840 --> 00:20:07,300
+replay that scene but instead of
+
+532
+00:20:12,300 --> 00:20:09,850
+watching it like on a video feed you
+
+533
+00:20:14,640 --> 00:20:12,310
+would actually put on VR headset and
+
+534
+00:20:16,950 --> 00:20:14,650
+it's like you were on the actual
+
+535
+00:20:19,440 --> 00:20:16,960
+battlefield and like this guy's killing
+
+536
+00:20:21,450 --> 00:20:19,450
+this guy you could see it from any place
+
+537
+00:20:22,920 --> 00:20:21,460
+you could be like avert it was what we
+
+538
+00:20:25,380 --> 00:20:22,930
+called a virtual camera you could put
+
+539
+00:20:27,210 --> 00:20:25,390
+the virtual camera anywhere and that
+
+540
+00:20:29,490 --> 00:20:27,220
+reminded me a lot of the Akashic records
+
+541
+00:20:32,340 --> 00:20:29,500
+but also like people that have had
+
+542
+00:20:33,780 --> 00:20:32,350
+near-death experience yes so you know
+
+543
+00:20:36,630 --> 00:20:33,790
+good friend of mine is a gentleman named
+
+544
+00:20:38,700 --> 00:20:36,640
+Danny and Brinkley same by the light he
+
+545
+00:20:40,680 --> 00:20:38,710
+was struck by lightning and had multiple
+
+546
+00:20:42,600 --> 00:20:40,690
+near-death experiences and one of the
+
+547
+00:20:43,920 --> 00:20:42,610
+the most interesting aspects of his
+
+548
+00:20:46,020 --> 00:20:43,930
+experiences is what he called the life
+
+549
+00:20:48,990 --> 00:20:46,030
+review he called out the panoramic life
+
+550
+00:20:50,700 --> 00:20:49,000
+review said he saw every event that had
+
+551
+00:20:53,520 --> 00:20:50,710
+ever happened in his life but he saw it
+
+552
+00:20:55,800 --> 00:20:53,530
+not from his perspective he saw it from
+
+553
+00:20:58,860 --> 00:20:55,810
+the perspective of the other person that
+
+554
+00:21:01,260 --> 00:20:58,870
+he did stuff to and so now he actually
+
+555
+00:21:03,120 --> 00:21:01,270
+saw and felt right so we're at a
+
+556
+00:21:04,590 --> 00:21:03,130
+different level than what we we did we
+
+557
+00:21:05,790 --> 00:21:04,600
+were just showing you visually what it
+
+558
+00:21:07,530 --> 00:21:05,800
+would look like if you were seeing it
+
+559
+00:21:09,540 --> 00:21:07,540
+from the other person's point of view in
+
+560
+00:21:12,030 --> 00:21:09,550
+this case you could feel what the other
+
+561
+00:21:13,710 --> 00:21:12,040
+person was feeling so but it reminded me
+
+562
+00:21:14,970 --> 00:21:13,720
+very much of this and you know even in
+
+563
+00:21:17,580 --> 00:21:14,980
+the Western traditions they have this
+
+564
+00:21:19,170 --> 00:21:17,590
+idea of the book of life in Judaism and
+
+565
+00:21:21,570 --> 00:21:19,180
+Christianity which your your deeds are
+
+566
+00:21:23,550 --> 00:21:21,580
+recorded and in Islam which is part of
+
+567
+00:21:25,500 --> 00:21:23,560
+that whole Abrahamic line of religions
+
+568
+00:21:28,200 --> 00:21:25,510
+they actually explicitly say you have
+
+569
+00:21:29,520 --> 00:21:28,210
+these recordings you know one is writing
+
+570
+00:21:30,900 --> 00:21:29,530
+down your good deeds and one is writing
+
+571
+00:21:32,850 --> 00:21:30,910
+on your bad deeds and then when you die
+
+572
+00:21:34,440 --> 00:21:32,860
+and you go in front of God you are
+
+573
+00:21:36,450 --> 00:21:34,450
+actually have to review those deeds but
+
+574
+00:21:39,300 --> 00:21:36,460
+you don't just see a list on a piece of
+
+575
+00:21:41,550 --> 00:21:39,310
+paper you see the impact of what you did
+
+576
+00:21:43,470 --> 00:21:41,560
+on other people well it sounded a lot
+
+577
+00:21:45,540 --> 00:21:43,480
+like the life review the panoramic life
+
+578
+00:21:47,310 --> 00:21:45,550
+review and I thought as a computer
+
+579
+00:21:49,470 --> 00:21:47,320
+scientist how would that be implemented
+
+580
+00:21:51,840 --> 00:21:49,480
+well you know doesn't make sense to have
+
+581
+00:21:54,300 --> 00:21:51,850
+you know 14 billion angels two for each
+
+582
+00:21:55,710 --> 00:21:54,310
+of us you would have AI or computer
+
+583
+00:21:58,320 --> 00:21:55,720
+programs that are just recording this
+
+584
+00:22:00,030 --> 00:21:58,330
+stuff as we go through and that gets
+
+585
+00:22:02,460 --> 00:22:00,040
+stored somewhere in the cloud database
+
+586
+00:22:04,320 --> 00:22:02,470
+like the Akashic records and that could
+
+587
+00:22:07,410 --> 00:22:04,330
+be pulled up and viewed from any angle
+
+588
+00:22:09,690 --> 00:22:07,420
+or any persons angle and that's where I
+
+589
+00:22:12,150 --> 00:22:09,700
+think there's a real overlap from the
+
+590
+00:22:13,500 --> 00:22:12,160
+simulation hypothesis with not just any
+
+591
+00:22:14,220 --> 00:22:13,510
+particular religious tradition but
+
+592
+00:22:15,480 --> 00:22:14,230
+really with
+
+593
+00:22:18,180 --> 00:22:15,490
+all the religious traditions they all
+
+594
+00:22:20,070 --> 00:22:18,190
+kind of fit pretty well idea yeah I was
+
+595
+00:22:21,810 --> 00:22:20,080
+really glad they didn't shy away from
+
+596
+00:22:24,000 --> 00:22:21,820
+that in the book and you dedicated that
+
+597
+00:22:25,919 --> 00:22:24,010
+much to it I mean because you know these
+
+598
+00:22:28,080 --> 00:22:25,929
+scientists are pooh-poohing you on one
+
+599
+00:22:30,390 --> 00:22:28,090
+hand yet the evidence shows that you're
+
+600
+00:22:31,770 --> 00:22:30,400
+you know the evidence is good I mean it
+
+601
+00:22:33,539 --> 00:22:31,780
+already shows but I mean it's gonna be
+
+602
+00:22:34,799 --> 00:22:33,549
+widely accepted I'm pretty soon I'm
+
+603
+00:22:37,200 --> 00:22:34,809
+pretty sure soon enough I mean
+
+604
+00:22:39,780 --> 00:22:37,210
+materialism is kind of falling down
+
+605
+00:22:41,310 --> 00:22:39,790
+anyways and the NDE evidence the obe
+
+606
+00:22:42,690 --> 00:22:41,320
+evidence I mean there's all kinds of
+
+607
+00:22:44,460 --> 00:22:42,700
+evidence that consciousness is not
+
+608
+00:22:47,460 --> 00:22:44,470
+created in the brain you know that we
+
+609
+00:22:49,350 --> 00:22:47,470
+are more like an antenna so you know I
+
+610
+00:22:51,690 --> 00:22:49,360
+mean it's funny that there's still that
+
+611
+00:22:53,460 --> 00:22:51,700
+pushback although I don't think in like
+
+612
+00:22:54,659 --> 00:22:53,470
+two or five years it's it's gonna be
+
+613
+00:22:57,120 --> 00:22:54,669
+this I think people are gonna realize
+
+614
+00:22:59,400 --> 00:22:57,130
+that you know well I hope so but you
+
+615
+00:23:02,100 --> 00:22:59,410
+know they're very slow-moving within a
+
+616
+00:23:04,560 --> 00:23:02,110
+kid and it's a paradigm shift for them
+
+617
+00:23:08,100 --> 00:23:04,570
+which is odd because if you look at
+
+618
+00:23:09,900 --> 00:23:08,110
+physics and science itself you know if
+
+619
+00:23:12,990 --> 00:23:09,910
+they already are saying there is no
+
+620
+00:23:14,460 --> 00:23:13,000
+material in the world so you know the
+
+621
+00:23:17,909 --> 00:23:14,470
+more they look for this physical world
+
+622
+00:23:19,710 --> 00:23:17,919
+you open up molecules and mostly space
+
+623
+00:23:24,270 --> 00:23:19,720
+and then you open up the atom and it's
+
+624
+00:23:25,860 --> 00:23:24,280
+like 99.999% empty space and then you go
+
+625
+00:23:28,110 --> 00:23:25,870
+to the nucleus of the atom and you say
+
+626
+00:23:29,640 --> 00:23:28,120
+okay let's look inside these protons to
+
+627
+00:23:31,260 --> 00:23:29,650
+the subatomic you say where is this
+
+628
+00:23:31,980 --> 00:23:31,270
+thing called matter and it's like the
+
+629
+00:23:34,650 --> 00:23:31,990
+Russian dolls
+
+630
+00:23:38,100 --> 00:23:34,660
+you just keep opening up the dolls and
+
+631
+00:23:39,419 --> 00:23:38,110
+there's almost nothing there and you
+
+632
+00:23:40,980 --> 00:23:39,429
+know eventually it gets to the point
+
+633
+00:23:44,070 --> 00:23:40,990
+where it seems like it's just
+
+634
+00:23:46,680 --> 00:23:44,080
+information so even scientists are
+
+635
+00:23:48,690 --> 00:23:46,690
+agreeing with that there's a there's a
+
+636
+00:23:51,659 --> 00:23:48,700
+really famous physicist named John
+
+637
+00:23:53,490 --> 00:23:51,669
+Wheeler and he was last living physicist
+
+638
+00:23:55,289 --> 00:23:53,500
+to work with Einstein and many of the
+
+639
+00:23:57,840 --> 00:23:55,299
+Great's of quantum physics and you know
+
+640
+00:23:59,909 --> 00:23:57,850
+he he said you know when he died he rose
+
+641
+00:24:01,350 --> 00:23:59,919
+autobiography and he said that physics
+
+642
+00:24:04,230 --> 00:24:01,360
+and his life time went through three
+
+643
+00:24:06,180 --> 00:24:04,240
+phases and in the first phase it was
+
+644
+00:24:08,250 --> 00:24:06,190
+everything is a particle like a physical
+
+645
+00:24:10,380 --> 00:24:08,260
+object right and that tied to Newtonian
+
+646
+00:24:12,780 --> 00:24:10,390
+classical mechanics and he said then
+
+647
+00:24:15,090 --> 00:24:12,790
+everything was a field there was a field
+
+648
+00:24:17,310 --> 00:24:15,100
+of probabilities and that tied to
+
+649
+00:24:19,530 --> 00:24:17,320
+quantum mechanics he said by the end he
+
+650
+00:24:22,110 --> 00:24:19,540
+came the conclusion that there was no
+
+651
+00:24:25,710 --> 00:24:22,120
+actual field it was just information and
+
+652
+00:24:27,600 --> 00:24:25,720
+that every particle was really a bit of
+
+653
+00:24:29,970 --> 00:24:27,610
+one or a zero
+
+654
+00:24:32,760 --> 00:24:29,980
+and so he has this famous phrase that he
+
+655
+00:24:35,250 --> 00:24:32,770
+coined called it from bit and so the
+
+656
+00:24:37,590 --> 00:24:35,260
+idea is a physical object it actually
+
+657
+00:24:39,210 --> 00:24:37,600
+comes from bits so you know now we're
+
+658
+00:24:40,680 --> 00:24:39,220
+back to computer science now I think you
+
+659
+00:24:42,360 --> 00:24:40,690
+know he passed away before we got to
+
+660
+00:24:44,190 --> 00:24:42,370
+quantum computers but in quantum
+
+661
+00:24:46,710 --> 00:24:44,200
+computers you have this idea of bits
+
+662
+00:24:48,780 --> 00:24:46,720
+that can have multiple values which ties
+
+663
+00:24:50,160 --> 00:24:48,790
+to you know quantum indeterminacy which
+
+664
+00:24:52,620 --> 00:24:50,170
+we could talk about in a minute but you
+
+665
+00:24:54,539 --> 00:24:52,630
+know it was sort of getting to this idea
+
+666
+00:24:57,000 --> 00:24:54,549
+that the physical universe is an
+
+667
+00:24:57,690 --> 00:24:57,010
+information computation machine but just
+
+668
+00:25:00,210 --> 00:24:57,700
+getting back to what you were saying
+
+669
+00:25:02,580 --> 00:25:00,220
+about OBEs and you know they've done
+
+670
+00:25:04,080 --> 00:25:02,590
+remote viewing exercises and some of the
+
+671
+00:25:05,970 --> 00:25:04,090
+statistics are pretty amazing that they
+
+672
+00:25:07,890 --> 00:25:05,980
+had like right here in Silicon Valley at
+
+673
+00:25:09,480 --> 00:25:07,900
+Stanford Research Institute they were
+
+674
+00:25:11,460 --> 00:25:09,490
+while they were inventing the internet
+
+675
+00:25:14,070 --> 00:25:11,470
+and they were ARPANET which is a
+
+676
+00:25:16,110 --> 00:25:14,080
+predecessor guys like Jacques Vallee and
+
+677
+00:25:17,850 --> 00:25:16,120
+how boot off and others we're also
+
+678
+00:25:19,770 --> 00:25:17,860
+experimenting with the remote viewing
+
+679
+00:25:21,960 --> 00:25:19,780
+experiments with guys like Ingo Swann
+
+680
+00:25:23,549 --> 00:25:21,970
+and others history test subjects so this
+
+681
+00:25:25,110 --> 00:25:23,559
+is in error even here when I talk to
+
+682
+00:25:28,049 --> 00:25:25,120
+technologists they're not aware of this
+
+683
+00:25:32,190 --> 00:25:28,059
+but there's a real you know a
+
+684
+00:25:34,740 --> 00:25:32,200
+convergence of these ideas and you know
+
+685
+00:25:37,289 --> 00:25:34,750
+remote viewing where you're just seeing
+
+686
+00:25:38,820 --> 00:25:37,299
+another place again you can model that
+
+687
+00:25:40,950 --> 00:25:38,830
+very easily and say how would that work
+
+688
+00:25:44,310 --> 00:25:40,960
+well you can place a virtual camera
+
+689
+00:25:46,710 --> 00:25:44,320
+anywhere in the 3d video game world and
+
+690
+00:25:48,690 --> 00:25:46,720
+so that's what we do we just say put it
+
+691
+00:25:50,730 --> 00:25:48,700
+at at coordinates X Y Z and let's see
+
+692
+00:25:53,010 --> 00:25:50,740
+that's interesting yeah and it could be
+
+693
+00:25:57,090 --> 00:25:53,020
+rendered anywhere you know which is
+
+694
+00:26:00,630 --> 00:25:57,100
+pretty interesting what do you think do
+
+695
+00:26:03,360 --> 00:26:00,640
+you think do you think how when we try
+
+696
+00:26:05,310 --> 00:26:03,370
+and look at at numbers like pi and a lot
+
+697
+00:26:07,919 --> 00:26:05,320
+of these these numbers that seem to
+
+698
+00:26:10,680 --> 00:26:07,929
+break down the the nature of reality and
+
+699
+00:26:12,510 --> 00:26:10,690
+the fact that a lot of them are the
+
+700
+00:26:16,260 --> 00:26:12,520
+rational numbers do you think that is
+
+701
+00:26:18,690 --> 00:26:16,270
+anyway some sort of like almost like the
+
+702
+00:26:20,310 --> 00:26:18,700
+Van Allen belt stopping us from getting
+
+703
+00:26:23,430 --> 00:26:20,320
+to the moon like is that some so do you
+
+704
+00:26:25,799 --> 00:26:23,440
+think is there reason those numbers are
+
+705
+00:26:27,930 --> 00:26:25,809
+rational like is there it just seems
+
+706
+00:26:31,020 --> 00:26:27,940
+weird to me that those like basic
+
+707
+00:26:34,890 --> 00:26:31,030
+building blocks of reality seem to be so
+
+708
+00:26:36,299 --> 00:26:34,900
+elusive to us yeah you know that is
+
+709
+00:26:37,770 --> 00:26:36,309
+interesting I mean I can't say I've
+
+710
+00:26:41,130 --> 00:26:37,780
+specifically thought about irrational
+
+711
+00:26:43,530 --> 00:26:41,140
+numbers but it seems like we live in
+
+712
+00:26:45,799 --> 00:26:43,540
+what an MIT physicist named max tegmark
+
+713
+00:26:48,060 --> 00:26:45,809
+calls a mathematical universe right
+
+714
+00:26:50,970 --> 00:26:48,070
+where everything is based on
+
+715
+00:26:53,310 --> 00:26:50,980
+mathematical principles underneath and
+
+716
+00:26:55,260 --> 00:26:53,320
+if you think about what a virtual world
+
+717
+00:26:57,750 --> 00:26:55,270
+looks like we're also it's the same
+
+718
+00:27:01,140 --> 00:26:57,760
+thing everything is based on geometry
+
+719
+00:27:03,930 --> 00:27:01,150
+and mathematics and so you know I think
+
+720
+00:27:06,960 --> 00:27:03,940
+the piece missing from the math is that
+
+721
+00:27:09,180 --> 00:27:06,970
+there's a computational element to the
+
+722
+00:27:12,390 --> 00:27:09,190
+physical world and we're realizing this
+
+723
+00:27:13,760 --> 00:27:12,400
+more and more as we go on and there's
+
+724
+00:27:16,799 --> 00:27:13,770
+this idea of computational
+
+725
+00:27:19,770 --> 00:27:16,809
+irreducibility which says that you can't
+
+726
+00:27:21,780 --> 00:27:19,780
+just calculate you know step one
+
+727
+00:27:24,930 --> 00:27:21,790
+thousand and five because you actually
+
+728
+00:27:27,150 --> 00:27:24,940
+go through the iterations along the way
+
+729
+00:27:28,650 --> 00:27:27,160
+to get to step one thousand five and
+
+730
+00:27:31,140 --> 00:27:28,660
+then you'll know what happens it's def
+
+731
+00:27:32,700 --> 00:27:31,150
+1005 that's why you need a simulation
+
+732
+00:27:34,620 --> 00:27:32,710
+that's why you need computers and when
+
+733
+00:27:36,240 --> 00:27:34,630
+you think about irrational numbers and
+
+734
+00:27:38,220 --> 00:27:36,250
+then what's almost similar it's like you
+
+735
+00:27:41,100 --> 00:27:38,230
+you can't just compute what the one
+
+736
+00:27:42,870 --> 00:27:41,110
+millionth digit is you have to jump over
+
+737
+00:27:45,000 --> 00:27:42,880
+it you have to go through the steps to
+
+738
+00:27:48,240 --> 00:27:45,010
+get there so I think it's an interesting
+
+739
+00:27:50,580 --> 00:27:48,250
+idea but somehow these constants are
+
+740
+00:27:52,230 --> 00:27:50,590
+built into the fabric of reality and you
+
+741
+00:27:56,039 --> 00:27:52,240
+know there are a number of people who
+
+742
+00:27:57,810 --> 00:27:56,049
+said that well if if these numbers in
+
+743
+00:27:59,970 --> 00:27:57,820
+the physical universe were off by just a
+
+744
+00:28:01,230 --> 00:27:59,980
+little bit you know including the rate
+
+745
+00:28:03,930 --> 00:28:01,240
+of acceleration and the gravitational
+
+746
+00:28:05,909 --> 00:28:03,940
+constant that the universe would not
+
+747
+00:28:08,180 --> 00:28:05,919
+support life right so it's called the
+
+748
+00:28:10,950 --> 00:28:08,190
+anthropic principle and people like
+
+749
+00:28:14,490 --> 00:28:10,960
+Lanza with his book biocentrism talked
+
+750
+00:28:16,350 --> 00:28:14,500
+up its idea was the universe set up to
+
+751
+00:28:17,820 --> 00:28:16,360
+be able to create life and so there's
+
+752
+00:28:20,100 --> 00:28:17,830
+another set of numbers which can't be
+
+753
+00:28:22,620 --> 00:28:20,110
+derived but somehow they are the
+
+754
+00:28:24,030 --> 00:28:22,630
+fundamental constants of this physical
+
+755
+00:28:27,210 --> 00:28:24,040
+universe it's almost as if somebody was
+
+756
+00:28:29,700 --> 00:28:27,220
+fiddling with the numbers and then you
+
+757
+00:28:31,799 --> 00:28:29,710
+know found a set that could simulate
+
+758
+00:28:34,020 --> 00:28:31,809
+what they particularly wanted to
+
+759
+00:28:35,580 --> 00:28:34,030
+simulate but if we go back to to biology
+
+760
+00:28:38,700 --> 00:28:35,590
+and computational irreducibility there's
+
+761
+00:28:40,140 --> 00:28:38,710
+this idea of fractal algorithms and they
+
+762
+00:28:42,600 --> 00:28:40,150
+you know if you really want to simulate
+
+763
+00:28:45,090 --> 00:28:42,610
+the physical world you need these
+
+764
+00:28:46,740 --> 00:28:45,100
+fractal algorithms to show like what
+
+765
+00:28:48,210 --> 00:28:46,750
+leaves and different structures like
+
+766
+00:28:50,100 --> 00:28:48,220
+lightning
+
+767
+00:28:52,799 --> 00:28:50,110
+you know fractals came from a guy
+
+768
+00:28:54,419 --> 00:28:52,809
+Mandelbrot who asked back in the 70s is
+
+769
+00:28:55,020 --> 00:28:54,429
+if you look at the question of how long
+
+770
+00:28:57,840 --> 00:28:55,030
+is a code
+
+771
+00:28:59,280 --> 00:28:57,850
+why well it depends on how you measured
+
+772
+00:29:01,500 --> 00:28:59,290
+if you measure it at the level of
+
+773
+00:29:04,380 --> 00:29:01,510
+satellite in miles you can say how long
+
+774
+00:29:05,790 --> 00:29:04,390
+it is but if you go to the curves it's
+
+775
+00:29:07,740 --> 00:29:05,800
+actually longer and then you keep going
+
+776
+00:29:09,810 --> 00:29:07,750
+smaller and smaller and there's more and
+
+777
+00:29:12,330 --> 00:29:09,820
+more curves all the way down to the
+
+778
+00:29:14,550 --> 00:29:12,340
+atomic level but it depends on what
+
+779
+00:29:16,710 --> 00:29:14,560
+scale and so fractal algorithms turns
+
+780
+00:29:18,330 --> 00:29:16,720
+out are pretty good at simulating the
+
+781
+00:29:20,280 --> 00:29:18,340
+biological world in the physical world
+
+782
+00:29:22,680 --> 00:29:20,290
+there was a game called no man's sky
+
+783
+00:29:25,650 --> 00:29:22,690
+which came out a few years ago and it
+
+784
+00:29:27,690 --> 00:29:25,660
+had eight million planets each with
+
+785
+00:29:29,280 --> 00:29:27,700
+their own flora and fauna and different
+
+786
+00:29:31,350 --> 00:29:29,290
+trees and different types of life now
+
+787
+00:29:32,490 --> 00:29:31,360
+the guys who made that game you know
+
+788
+00:29:34,560 --> 00:29:32,500
+they didn't sit there and come up with
+
+789
+00:29:35,640 --> 00:29:34,570
+18 quintillion planets they would they
+
+790
+00:29:38,640 --> 00:29:35,650
+would still be added for another
+
+791
+00:29:41,190 --> 00:29:38,650
+thousand years they did what's called
+
+792
+00:29:43,650 --> 00:29:41,200
+procedural generation they used these
+
+793
+00:29:46,710 --> 00:29:43,660
+fractal algorithms to generate it when
+
+794
+00:29:48,030 --> 00:29:46,720
+it's needed so when you were there and
+
+795
+00:29:50,070 --> 00:29:48,040
+and so I think that's where you know
+
+796
+00:29:53,310 --> 00:29:50,080
+this idea of computation and information
+
+797
+00:29:55,350 --> 00:29:53,320
+may lie at the basics of what we call
+
+798
+00:29:56,610 --> 00:29:55,360
+physical reality and we're realizing
+
+799
+00:29:58,170 --> 00:29:56,620
+that more and more and I think in
+
+800
+00:30:00,750 --> 00:29:58,180
+another 50 or hundred years that it'll
+
+801
+00:30:02,100 --> 00:30:00,760
+it'll continue to realize that so even
+
+802
+00:30:04,710 --> 00:30:02,110
+scientists will start to realize that
+
+803
+00:30:06,810 --> 00:30:04,720
+the universe is about information and
+
+804
+00:30:09,000 --> 00:30:06,820
+then the question comes into play where
+
+805
+00:30:10,710 --> 00:30:09,010
+is the information stored is there
+
+806
+00:30:12,210 --> 00:30:10,720
+somebody looking at the information now
+
+807
+00:30:14,160 --> 00:30:12,220
+we're getting these bigger metaphysical
+
+808
+00:30:15,930 --> 00:30:14,170
+questions which are more questions the
+
+809
+00:30:18,080 --> 00:30:15,940
+religion has been asking all along like
+
+810
+00:30:21,180 --> 00:30:18,090
+what's out there beyond what we can see
+
+811
+00:30:22,290 --> 00:30:21,190
+and that's why I think you know one of
+
+812
+00:30:24,630 --> 00:30:22,300
+the reasons I wrote this book so I was
+
+813
+00:30:27,450 --> 00:30:24,640
+on you know another show fade to black
+
+814
+00:30:29,430 --> 00:30:27,460
+would you guys may know a church yeah he
+
+815
+00:30:31,200 --> 00:30:29,440
+goes I know why you wrote this book
+
+816
+00:30:33,000 --> 00:30:31,210
+where is he was it so you can talk about
+
+817
+00:30:34,830 --> 00:30:33,010
+the same stuff you know with a bunch of
+
+818
+00:30:37,110 --> 00:30:34,840
+UFO people on my show and you can go to
+
+819
+00:30:39,570 --> 00:30:37,120
+MIT and talk about the same stuff and I
+
+820
+00:30:41,370 --> 00:30:39,580
+said you're right that may have been my
+
+821
+00:30:43,470 --> 00:30:41,380
+underlying motivation is I can talk
+
+822
+00:30:45,060 --> 00:30:43,480
+about this with the science people and I
+
+823
+00:30:47,040 --> 00:30:45,070
+can talk about it with people in kind of
+
+824
+00:30:48,750 --> 00:30:47,050
+the paranormal world as well and the
+
+825
+00:30:50,670 --> 00:30:48,760
+religious the traditional religions as
+
+826
+00:30:52,560 --> 00:30:50,680
+well they get it also yeah you know I
+
+827
+00:30:54,390 --> 00:30:52,570
+mean sometimes I'll get pushback that's
+
+828
+00:30:55,680 --> 00:30:54,400
+not what Jesus Christ said but the more
+
+829
+00:30:57,840 --> 00:30:55,690
+you look at what the religions are
+
+830
+00:31:00,090 --> 00:30:57,850
+trying to tell us the more it fits this
+
+831
+00:31:04,110 --> 00:31:00,100
+model better than a material world model
+
+832
+00:31:07,830 --> 00:31:04,120
+ever will do you think that's just by
+
+833
+00:31:08,850 --> 00:31:07,840
+nature of that's where we are like you
+
+834
+00:31:11,130 --> 00:31:08,860
+know maybe like the
+
+835
+00:31:13,169 --> 00:31:11,140
+ancients didn't have computers probably
+
+836
+00:31:15,630 --> 00:31:13,179
+maybe they did but I don't I don't think
+
+837
+00:31:17,460 --> 00:31:15,640
+they did I think they were now how they
+
+838
+00:31:20,730 --> 00:31:17,470
+figured that stuff out I don't know I
+
+839
+00:31:21,960 --> 00:31:20,740
+tend to think yeah that's what I tend to
+
+840
+00:31:24,180 --> 00:31:21,970
+think is a lot of it had to do with
+
+841
+00:31:28,049 --> 00:31:24,190
+entheogens and plant medicines and stuff
+
+842
+00:31:29,789 --> 00:31:28,059
+like that and other spiritual practice -
+
+843
+00:31:31,110 --> 00:31:29,799
+I mean if yeah if we don't have all
+
+844
+00:31:32,820 --> 00:31:31,120
+these distractions and we're meditating
+
+845
+00:31:34,880 --> 00:31:32,830
+you know 10 hours a day we'd have a
+
+846
+00:31:36,900 --> 00:31:34,890
+different perspective on unreality
+
+847
+00:31:38,370 --> 00:31:36,910
+that's exactly right and I don't even
+
+848
+00:31:40,770 --> 00:31:38,380
+think they needed plants so if you look
+
+849
+00:31:42,299 --> 00:31:40,780
+at the ancient Indian traditions you
+
+850
+00:31:45,480 --> 00:31:42,309
+know they studied consciousness quite a
+
+851
+00:31:47,100 --> 00:31:45,490
+bit and one of the areas that that I've
+
+852
+00:31:50,520 --> 00:31:47,110
+studied is you know within Tibetan
+
+853
+00:31:53,520 --> 00:31:50,530
+Buddhism there's this idea of the six
+
+854
+00:31:55,740 --> 00:31:53,530
+yoga's of Naropa and one of those yoga's
+
+855
+00:31:58,919 --> 00:31:55,750
+is dream yoga and the idea is that
+
+856
+00:32:01,049 --> 00:31:58,929
+within the dream you you become awake as
+
+857
+00:32:03,690 --> 00:32:01,059
+a lucid dream and you realize that the
+
+858
+00:32:05,909 --> 00:32:03,700
+dream isn't real that it is an illusion
+
+859
+00:32:07,610 --> 00:32:05,919
+around you and then you use that
+
+860
+00:32:10,620 --> 00:32:07,620
+awareness so that when you're awake
+
+861
+00:32:13,169 --> 00:32:10,630
+quote-unquote awake you realize that the
+
+862
+00:32:15,480 --> 00:32:13,179
+world around you is an illusion as well
+
+863
+00:32:18,030 --> 00:32:15,490
+so it's like a training method that they
+
+864
+00:32:20,610 --> 00:32:18,040
+use so clearly they had these ideas
+
+865
+00:32:22,320 --> 00:32:20,620
+already and turns out it you know
+
+866
+00:32:24,419 --> 00:32:22,330
+earlier I talked about the ten stages of
+
+867
+00:32:26,580 --> 00:32:24,429
+technological development including
+
+868
+00:32:30,060 --> 00:32:26,590
+beaming into the brain pulling responses
+
+869
+00:32:31,980 --> 00:32:30,070
+out of the brain false memories NPCs
+
+870
+00:32:33,390 --> 00:32:31,990
+well it turns out there's already a
+
+871
+00:32:35,580 --> 00:32:33,400
+biological mechanism where all that
+
+872
+00:32:37,289 --> 00:32:35,590
+happens it's called dreaming right it
+
+873
+00:32:39,330 --> 00:32:37,299
+happens every night we have these little
+
+874
+00:32:41,310 --> 00:32:39,340
+mini simulations that we think we're in
+
+875
+00:32:43,530 --> 00:32:41,320
+a fully engrossed in a real world and
+
+876
+00:32:44,789 --> 00:32:43,540
+there's like non-player characters and
+
+877
+00:32:47,070 --> 00:32:44,799
+some of the people we meet in our dreams
+
+878
+00:32:48,480 --> 00:32:47,080
+might be actual player characters right
+
+879
+00:32:50,720 --> 00:32:48,490
+many of us I have experience with
+
+880
+00:32:53,789 --> 00:32:50,730
+precognitive dreams or something happens
+
+881
+00:32:55,230 --> 00:32:53,799
+you know I had an experience I don't
+
+882
+00:32:57,360 --> 00:32:55,240
+think I've ever talked about this on a
+
+883
+00:33:01,289 --> 00:32:57,370
+radio show but you know one morning I
+
+884
+00:33:03,539 --> 00:33:01,299
+had a dream about my my uncle who had
+
+885
+00:33:05,880 --> 00:33:03,549
+passed away years earlier and I was
+
+886
+00:33:08,430 --> 00:33:05,890
+visiting my parents in Michigan and I
+
+887
+00:33:09,630 --> 00:33:08,440
+saw my uncle and I said uncle what are
+
+888
+00:33:11,010 --> 00:33:09,640
+you doing here you passed away a few
+
+889
+00:33:13,770 --> 00:33:11,020
+years ago and I never see him in my
+
+890
+00:33:15,810 --> 00:33:13,780
+dreams right and so that's what made it
+
+891
+00:33:17,669 --> 00:33:15,820
+unusual it's what I call a clue in my
+
+892
+00:33:20,610 --> 00:33:17,679
+previous treasure hunt because it was
+
+893
+00:33:22,670 --> 00:33:20,620
+unusual and then I I saw him carrying
+
+894
+00:33:24,800 --> 00:33:22,680
+like what looked like an Egyptian casket
+
+895
+00:33:27,710 --> 00:33:24,810
+but kind of this wide person with a
+
+896
+00:33:29,240 --> 00:33:27,720
+weird eye and as I woke up I found out
+
+897
+00:33:31,700 --> 00:33:29,250
+that my parents had just gotten a call
+
+898
+00:33:33,830 --> 00:33:31,710
+that morning from Pakistan and my
+
+899
+00:33:35,360 --> 00:33:33,840
+uncle's wife was there and she has this
+
+900
+00:33:36,770 --> 00:33:35,370
+weird thing she had this weird thing
+
+901
+00:33:39,620 --> 00:33:36,780
+with one of her eyes and she was kind of
+
+902
+00:33:41,810 --> 00:33:39,630
+a wide bodied person and she had just
+
+903
+00:33:44,330 --> 00:33:41,820
+passed away that morning and so it's
+
+904
+00:33:46,160 --> 00:33:44,340
+almost like he was there right and so
+
+905
+00:33:47,360 --> 00:33:46,170
+these types of experiences start to
+
+906
+00:33:50,060 --> 00:33:47,370
+convinced us that there's more than
+
+907
+00:33:51,470 --> 00:33:50,070
+material reality going on so where do
+
+908
+00:33:54,620 --> 00:33:51,480
+the people live who are beyond material
+
+909
+00:33:56,240 --> 00:33:54,630
+reality yeah that's where the simulation
+
+910
+00:33:58,280 --> 00:33:56,250
+hypothesis but also the ancients seemed
+
+911
+00:34:01,670 --> 00:33:58,290
+to know that that's what we were talking
+
+912
+00:34:04,400 --> 00:34:01,680
+about and so they were able to to to
+
+913
+00:34:05,660 --> 00:34:04,410
+actually figure things out and actually
+
+914
+00:34:08,270 --> 00:34:05,670
+the one thing I wanted to talk about in
+
+915
+00:34:09,980 --> 00:34:08,280
+that realm is I mentioned the six yoga's
+
+916
+00:34:12,470 --> 00:34:09,990
+of Naropa well turns out there's a
+
+917
+00:34:14,690 --> 00:34:12,480
+secret seventh yoga yeah it's one that
+
+918
+00:34:17,659 --> 00:34:14,700
+they didn't teach too widely but it
+
+919
+00:34:19,310 --> 00:34:17,669
+allowed a yogi to actually take his
+
+920
+00:34:23,060 --> 00:34:19,320
+consciousness out of his physical body
+
+921
+00:34:24,800 --> 00:34:23,070
+and then put it into another entity so
+
+922
+00:34:26,990 --> 00:34:24,810
+now we're at the point of downloadable
+
+923
+00:34:28,790 --> 00:34:27,000
+consciousness and there's this idea we
+
+924
+00:34:30,500 --> 00:34:28,800
+download when we're born and we upload
+
+925
+00:34:32,330 --> 00:34:30,510
+and we die so there's already a natural
+
+926
+00:34:35,690 --> 00:34:32,340
+yeah but but in this case there was a
+
+927
+00:34:37,790 --> 00:34:35,700
+famous story of a Tibetan yogi who fell
+
+928
+00:34:40,159 --> 00:34:37,800
+off his horse and he was about to crack
+
+929
+00:34:42,770 --> 00:34:40,169
+his neck and died he projected his
+
+930
+00:34:45,919 --> 00:34:42,780
+consciousness out into a pigeon tell his
+
+931
+00:34:48,919 --> 00:34:45,929
+flying the pigeon flew to India he found
+
+932
+00:34:51,200 --> 00:34:48,929
+a recently deceased body he projected
+
+933
+00:34:53,780 --> 00:34:51,210
+his consciousness from the pigeon to the
+
+934
+00:34:55,399 --> 00:34:53,790
+dead body of this young man and then he
+
+935
+00:34:58,130 --> 00:34:55,409
+proceeded to teach yoga for the next
+
+936
+00:35:00,350 --> 00:34:58,140
+fifty years and then later when another
+
+937
+00:35:01,910 --> 00:35:00,360
+one of his father's disciples wanted
+
+938
+00:35:03,260 --> 00:35:01,920
+somebody to study this yoga he said go
+
+939
+00:35:05,570 --> 00:35:03,270
+talk to this guy who they called the
+
+940
+00:35:07,100 --> 00:35:05,580
+pigeon Saint in India because he was the
+
+941
+00:35:08,420 --> 00:35:07,110
+expert right and there's many stories
+
+942
+00:35:10,430 --> 00:35:08,430
+like this that's not the only story
+
+943
+00:35:11,660 --> 00:35:10,440
+which makes me take it a little more
+
+944
+00:35:13,340 --> 00:35:11,670
+seriously when you start to have
+
+945
+00:35:15,350 --> 00:35:13,350
+multiple cases of this as opposed to
+
+946
+00:35:16,850 --> 00:35:15,360
+somebody just spinning the yarn but they
+
+947
+00:35:18,680 --> 00:35:16,860
+knew how to download and upload
+
+948
+00:35:21,050 --> 00:35:18,690
+consciousness yeah you know which brings
+
+949
+00:35:23,300 --> 00:35:21,060
+us to there's this interesting ideas so
+
+950
+00:35:25,580 --> 00:35:23,310
+I think they had figured out you know a
+
+951
+00:35:28,130 --> 00:35:25,590
+lot of this we're now figuring it out
+
+952
+00:35:29,750 --> 00:35:28,140
+and from a technological point of view
+
+953
+00:35:32,480 --> 00:35:29,760
+so it's a very different point of view
+
+954
+00:35:34,880 --> 00:35:32,490
+and it may be a while though before that
+
+955
+00:35:36,440 --> 00:35:34,890
+paradigm is really accepted you know by
+
+956
+00:35:39,230 --> 00:35:36,450
+by science and scientists
+
+957
+00:35:41,120 --> 00:35:39,240
+because you know what we're learning is
+
+958
+00:35:43,430 --> 00:35:41,130
+that there is no objective world it's
+
+959
+00:35:48,079 --> 00:35:43,440
+really a subjective world and that's
+
+960
+00:35:51,530 --> 00:35:48,089
+just very difficult to test in a you
+
+961
+00:35:53,510 --> 00:35:51,540
+know kind of a laughs yeah yeah although
+
+962
+00:35:54,920 --> 00:35:53,520
+it's malleable I mean you know although
+
+963
+00:35:57,829 --> 00:35:54,930
+we're learning more and more I think
+
+964
+00:35:59,060 --> 00:35:57,839
+that that is malleable but it does it
+
+965
+00:36:00,620 --> 00:35:59,070
+does remind me of like we've done a
+
+966
+00:36:02,060 --> 00:36:00,630
+couple episodes on lucid dreaming as
+
+967
+00:36:04,370 --> 00:36:02,070
+well and there's thousands of people
+
+968
+00:36:05,270 --> 00:36:04,380
+that have had these experiences that
+
+969
+00:36:07,339 --> 00:36:05,280
+you're talking about we get people
+
+970
+00:36:09,470 --> 00:36:07,349
+emailing all the time with you know deep
+
+971
+00:36:10,970 --> 00:36:09,480
+synchronicities or Precog dreams and
+
+972
+00:36:12,980 --> 00:36:10,980
+there's that whole lucid dreaming
+
+973
+00:36:14,720 --> 00:36:12,990
+aspects which is another part of where
+
+974
+00:36:17,329 --> 00:36:14,730
+the contemporary evidence is going to
+
+975
+00:36:19,370 --> 00:36:17,339
+show us that that there is these other
+
+976
+00:36:22,730 --> 00:36:19,380
+other dimensions or other realms well
+
+977
+00:36:27,460 --> 00:36:22,740
+not only that I just wonder if like if
+
+978
+00:36:30,200 --> 00:36:27,470
+soul groups and reincarnation and and
+
+979
+00:36:31,970 --> 00:36:30,210
+soul mates and things like that we're
+
+980
+00:36:35,780 --> 00:36:31,980
+just a different way of explaining you
+
+981
+00:36:37,670 --> 00:36:35,790
+know we're using NPC or we're using you
+
+982
+00:36:39,200 --> 00:36:37,680
+know reality and like they just didn't
+
+983
+00:36:41,150 --> 00:36:39,210
+have those terms as did weren't terms
+
+984
+00:36:42,950 --> 00:36:41,160
+they had so they came up with you know
+
+985
+00:36:45,290 --> 00:36:42,960
+where it's almost like we're coming up
+
+986
+00:36:47,990 --> 00:36:45,300
+with the same stuff as they came up with
+
+987
+00:36:50,839 --> 00:36:48,000
+what we're using a whole new lexicon to
+
+988
+00:36:52,460 --> 00:36:50,849
+describe it yeah I actually agree with
+
+989
+00:36:55,130 --> 00:36:52,470
+that I mean I you know as a video game
+
+990
+00:36:58,160 --> 00:36:55,140
+designer right we always have this idea
+
+991
+00:37:00,530 --> 00:36:58,170
+of friends and your friends list the
+
+992
+00:37:03,829 --> 00:37:00,540
+game right and you decide to go on a
+
+993
+00:37:06,829 --> 00:37:03,839
+quest or a you know array didn't or the
+
+994
+00:37:08,390 --> 00:37:06,839
+Warcraft right with your guild and you
+
+995
+00:37:10,370 --> 00:37:08,400
+were like sending each other messages
+
+996
+00:37:11,839 --> 00:37:10,380
+saying hey let's at this point in time
+
+997
+00:37:13,760 --> 00:37:11,849
+we're gonna meet at this place
+
+998
+00:37:15,680 --> 00:37:13,770
+inside the virtual world right but
+
+999
+00:37:17,510 --> 00:37:15,690
+you're making these plans outside the
+
+1000
+00:37:19,550 --> 00:37:17,520
+virtual world you know I'm an investor
+
+1001
+00:37:26,780 --> 00:37:19,560
+in a company called discord which is a
+
+1002
+00:37:30,440 --> 00:37:26,790
+really a slash chats join the
+
+1003
+00:37:32,870 --> 00:37:30,450
+conversation don't be a dick there you
+
+1004
+00:37:34,579 --> 00:37:32,880
+go so weird discord came from it was
+
+1005
+00:37:36,980 --> 00:37:34,589
+actually a game company initially they
+
+1006
+00:37:38,660 --> 00:37:36,990
+were making a video game and a mobile
+
+1007
+00:37:40,790 --> 00:37:38,670
+game it didn't work out but they had
+
+1008
+00:37:42,290 --> 00:37:40,800
+created this cool chat thing and they
+
+1009
+00:37:44,599 --> 00:37:42,300
+said they were using it to talk to each
+
+1010
+00:37:46,670 --> 00:37:44,609
+other and so then players of video games
+
+1011
+00:37:48,230 --> 00:37:46,680
+started to use the app to talk to each
+
+1012
+00:37:50,180 --> 00:37:48,240
+other so as a gamer chatter initially
+
+1013
+00:37:51,470 --> 00:37:50,190
+now it's used for many things just for
+
+1014
+00:37:53,440 --> 00:37:51,480
+the currency it's used for lots of
+
+1015
+00:37:55,700 --> 00:37:53,450
+things but that reminded me a lot of
+
+1016
+00:37:58,010 --> 00:37:55,710
+journey of souls if you guys have never
+
+1017
+00:38:00,410 --> 00:37:58,020
+read that book by Michael dr. Michael
+
+1018
+00:38:02,870 --> 00:38:00,420
+Newton who would he did hypnosis
+
+1019
+00:38:04,849 --> 00:38:02,880
+hypnotic regression of his patients back
+
+1020
+00:38:07,460 --> 00:38:04,859
+to birth and then he started finding out
+
+1021
+00:38:09,740 --> 00:38:07,470
+what happened in between one life in the
+
+1022
+00:38:11,059 --> 00:38:09,750
+next and and they started to say they
+
+1023
+00:38:15,140 --> 00:38:11,069
+started to tell stories of how they
+
+1024
+00:38:17,150 --> 00:38:15,150
+would plan out with other individuals we
+
+1025
+00:38:19,069 --> 00:38:17,160
+might call soul groups or in video games
+
+1026
+00:38:22,130 --> 00:38:19,079
+we would call our guild yeah or her
+
+1027
+00:38:24,049 --> 00:38:22,140
+friends specific encounters that they
+
+1028
+00:38:27,079 --> 00:38:24,059
+might have like you're supposed to meet
+
+1029
+00:38:29,000 --> 00:38:27,089
+you know your soul mate you know at this
+
+1030
+00:38:30,740 --> 00:38:29,010
+point in your life and she's gonna have
+
+1031
+00:38:32,690 --> 00:38:30,750
+a certain necklace and you're just gonna
+
+1032
+00:38:34,670 --> 00:38:32,700
+be drawn to it isn't and there's
+
+1033
+00:38:36,980 --> 00:38:34,680
+something funny about that as a deja vu
+
+1034
+00:38:39,349 --> 00:38:36,990
+and so I think this idea of soul groups
+
+1035
+00:38:41,450 --> 00:38:39,359
+fits really well and we didn't have they
+
+1036
+00:38:42,950 --> 00:38:41,460
+didn't have this digital narrative and
+
+1037
+00:38:45,140 --> 00:38:42,960
+we're coming up with it because the
+
+1038
+00:38:46,910 --> 00:38:45,150
+video games more than anything but it's
+
+1039
+00:38:49,640 --> 00:38:46,920
+the same kind of concepts than they
+
+1040
+00:38:52,069 --> 00:38:49,650
+apply equally well I think to both of
+
+1041
+00:38:54,130 --> 00:38:52,079
+these these areas yeah yeah I mean I
+
+1042
+00:38:57,049 --> 00:38:54,140
+used to have when we used to talk about
+
+1043
+00:38:58,670 --> 00:38:57,059
+simulation hypothesis I I used to feel
+
+1044
+00:39:01,339 --> 00:38:58,680
+like there was it was more of a
+
+1045
+00:39:04,010 --> 00:39:01,349
+materialistic way to look at the reality
+
+1046
+00:39:05,510 --> 00:39:04,020
+but I'm glad that you you approached the
+
+1047
+00:39:07,390 --> 00:39:05,520
+consciousness part of it because it did
+
+1048
+00:39:09,319 --> 00:39:07,400
+it finally clicked for me that like how
+
+1049
+00:39:11,059 --> 00:39:09,329
+consciousness not being part of the
+
+1050
+00:39:13,490 --> 00:39:11,069
+brain would fit into the simulation
+
+1051
+00:39:15,440 --> 00:39:13,500
+hypothesis so I finally just kind of
+
+1052
+00:39:18,440 --> 00:39:15,450
+leveled up in my understanding about
+
+1053
+00:39:24,980 --> 00:39:18,450
+that part of it and then what else was I
+
+1054
+00:39:26,690 --> 00:39:24,990
+gonna say about that the well I come
+
+1055
+00:39:28,490 --> 00:39:26,700
+down to tooth there's the way I look at
+
+1056
+00:39:29,809 --> 00:39:28,500
+it we're down to two possibilities and
+
+1057
+00:39:33,019 --> 00:39:29,819
+they actually boil down to one
+
+1058
+00:39:36,049 --> 00:39:33,029
+possibility unless I mean I think
+
+1059
+00:39:39,589 --> 00:39:36,059
+there's a little bit of wiggle room with
+
+1060
+00:39:41,059 --> 00:39:39,599
+electric universe theory because or and
+
+1061
+00:39:43,309 --> 00:39:41,069
+I I don't really have a good enough
+
+1062
+00:39:46,010 --> 00:39:43,319
+understanding a unified field theory yet
+
+1063
+00:39:47,809 --> 00:39:46,020
+to say for sure but I think the nature
+
+1064
+00:39:50,569 --> 00:39:47,819
+of electricity and fields like that
+
+1065
+00:39:53,900 --> 00:39:50,579
+could maybe cause some of these
+
+1066
+00:39:55,970 --> 00:39:53,910
+constants that we seem to see in like I
+
+1067
+00:39:58,130 --> 00:39:55,980
+mean like just a little thing around the
+
+1068
+00:39:59,750 --> 00:39:58,140
+Sun and the earth where you know the
+
+1069
+00:40:02,269 --> 00:39:59,760
+radius of the moon is a thousand and
+
+1070
+00:40:03,700 --> 00:40:02,279
+eighty miles and you know if you take
+
+1071
+00:40:06,220 --> 00:40:03,710
+the diameter of the
+
+1072
+00:40:10,270 --> 00:40:06,230
+and times up by a hundred and eight you
+
+1073
+00:40:12,880 --> 00:40:10,280
+get to over 97% accuracy the distance
+
+1074
+00:40:16,900 --> 00:40:12,890
+from the moon to the earth and now if
+
+1075
+00:40:17,620 --> 00:40:16,910
+you take the Sun and you take its
+
+1076
+00:40:20,020 --> 00:40:17,630
+diameter
+
+1077
+00:40:23,650 --> 00:40:20,030
+anytime's it by a hundred and eight you
+
+1078
+00:40:26,560 --> 00:40:23,660
+get 99.5 accuracy the distance from the
+
+1079
+00:40:30,580 --> 00:40:26,570
+earth to the Sun Venus is 108 million
+
+1080
+00:40:32,710 --> 00:40:30,590
+miles from the Sun and you've got this
+
+1081
+00:40:34,510 --> 00:40:32,720
+coincidence that the earth and the moon
+
+1082
+00:40:36,850 --> 00:40:34,520
+you know or sorry the Sun and the moon
+
+1083
+00:40:38,740 --> 00:40:36,860
+are the exact same size in the sky you
+
+1084
+00:40:40,840 --> 00:40:38,750
+know one's 400 times farther away but
+
+1085
+00:40:42,400 --> 00:40:40,850
+this one's four hundred times smaller so
+
+1086
+00:40:43,410 --> 00:40:42,410
+that makes up for all that so it works
+
+1087
+00:40:46,600 --> 00:40:43,420
+out perfectly
+
+1088
+00:40:50,020 --> 00:40:46,610
+yeah it almost seems like you know an
+
+1089
+00:40:51,820 --> 00:40:50,030
+algorithmic thing yeah you know sir
+
+1090
+00:40:56,100 --> 00:40:51,830
+these are the laws for life I've built
+
+1091
+00:40:58,450 --> 00:40:56,110
+that way so that it would be x times y
+
+1092
+00:40:59,920 --> 00:40:58,460
+and so you see like this interesting
+
+1093
+00:41:02,050 --> 00:40:59,930
+mathematical relation now we don't know
+
+1094
+00:41:03,430 --> 00:41:02,060
+we're finding evidence of lots of
+
+1095
+00:41:05,860 --> 00:41:03,440
+exoplanets and we don't know
+
+1096
+00:41:08,980 --> 00:41:05,870
+you know what the moons are on those
+
+1097
+00:41:11,950 --> 00:41:08,990
+planets because they're so far away but
+
+1098
+00:41:14,320 --> 00:41:11,960
+it's possible that you know if this is a
+
+1099
+00:41:16,570 --> 00:41:14,330
+simulated world that there are rules
+
+1100
+00:41:18,790 --> 00:41:16,580
+that they're following as well I mean we
+
+1101
+00:41:20,470 --> 00:41:18,800
+are realizing that they're very common
+
+1102
+00:41:23,200 --> 00:41:20,480
+that there's justice they've called me
+
+1103
+00:41:25,200 --> 00:41:23,210
+you know most stars made I'm having some
+
+1104
+00:41:27,190 --> 00:41:25,210
+planets which even 20 years ago was not
+
+1105
+00:41:29,050 --> 00:41:27,200
+acknowledged even ten years ago they
+
+1106
+00:41:31,060 --> 00:41:29,060
+were just starting to to acknowledge
+
+1107
+00:41:33,220 --> 00:41:31,070
+that but now there's you know something
+
+1108
+00:41:35,170 --> 00:41:33,230
+like in the order of the know I got
+
+1109
+00:41:37,300 --> 00:41:35,180
+trillion planets that they think is the
+
+1110
+00:41:39,370 --> 00:41:37,310
+latest estimate you know given a hundred
+
+1111
+00:41:41,920 --> 00:41:39,380
+billion stars in our galaxy and 100
+
+1112
+00:41:44,440 --> 00:41:41,930
+billion galaxies out there you get to
+
+1113
+00:41:46,840 --> 00:41:44,450
+but but you know there could be very
+
+1114
+00:41:48,880 --> 00:41:46,850
+much these types of rules that are
+
+1115
+00:41:50,860 --> 00:41:48,890
+embedded into the physical world now
+
+1116
+00:41:52,450 --> 00:41:50,870
+there's a physicist there's a string
+
+1117
+00:41:54,460 --> 00:41:52,460
+theorist named Jim Gates and things at
+
+1118
+00:41:56,140 --> 00:41:54,470
+University of Maryland and he says that
+
+1119
+00:42:00,520 --> 00:41:56,150
+he found within the equations of string
+
+1120
+00:42:02,860 --> 00:42:00,530
+theory he found error correction codes
+
+1121
+00:42:05,860 --> 00:42:02,870
+I said why the heck do we have error
+
+1122
+00:42:07,810 --> 00:42:05,870
+correction codes inside physical reality
+
+1123
+00:42:09,760 --> 00:42:07,820
+well look as a computer scientist we
+
+1124
+00:42:12,910 --> 00:42:09,770
+work with error correction codes all the
+
+1125
+00:42:15,220 --> 00:42:12,920
+time they're needed because whenever we
+
+1126
+00:42:17,380 --> 00:42:15,230
+have to compress information down we
+
+1127
+00:42:19,180 --> 00:42:17,390
+have to transmit information right
+
+1128
+00:42:22,720 --> 00:42:19,190
+and so the reason that you can watch
+
+1129
+00:42:25,270 --> 00:42:22,730
+Game of Thrones on your iPad is because
+
+1130
+00:42:26,860 --> 00:42:25,280
+we're not sending all the pixels it
+
+1131
+00:42:28,810 --> 00:42:26,870
+would be too many pixels if you look at
+
+1132
+00:42:31,120 --> 00:42:28,820
+every single frame to send over a
+
+1133
+00:42:33,010 --> 00:42:31,130
+wireless device to your iPad and so we
+
+1134
+00:42:35,230 --> 00:42:33,020
+have to compress those pixels down and
+
+1135
+00:42:39,010 --> 00:42:35,240
+then when it gets to your computer we
+
+1136
+00:42:41,380 --> 00:42:39,020
+have to decompress those pixels and
+
+1137
+00:42:43,210 --> 00:42:41,390
+display them but to make sure we got it
+
+1138
+00:42:46,060 --> 00:42:43,220
+right that's what error correction codes
+
+1139
+00:42:47,410 --> 00:42:46,070
+are for and it was a concept that was
+
+1140
+00:42:50,010 --> 00:42:47,420
+introduced by Claude Shannon used to be
+
+1141
+00:42:52,360 --> 00:42:50,020
+at MIT back in the 1950s in Bell Labs
+
+1142
+00:42:54,280 --> 00:42:52,370
+was that the error correction codes are
+
+1143
+00:42:56,380 --> 00:42:54,290
+needed for transmission of information
+
+1144
+00:42:58,510 --> 00:42:56,390
+and compression of information and now
+
+1145
+00:43:01,750 --> 00:42:58,520
+you know two of the biggest mysteries in
+
+1146
+00:43:02,800 --> 00:43:01,760
+in quantum physics are why is there's
+
+1147
+00:43:04,630 --> 00:43:02,810
+this thing called quantum indeterminacy
+
+1148
+00:43:07,090 --> 00:43:04,640
+which if we have time we can talk about
+
+1149
+00:43:09,400 --> 00:43:07,100
+and the second one is why is there this
+
+1150
+00:43:11,680 --> 00:43:09,410
+thing called quantum entanglement right
+
+1151
+00:43:13,330 --> 00:43:11,690
+which Einstein called spooky action at a
+
+1152
+00:43:15,400 --> 00:43:13,340
+distance it was this idea that two
+
+1153
+00:43:17,530 --> 00:43:15,410
+particles once they're entangled it's
+
+1154
+00:43:18,910 --> 00:43:17,540
+like they have the same value and even
+
+1155
+00:43:21,280 --> 00:43:18,920
+if this one goes a million miles away
+
+1156
+00:43:22,930 --> 00:43:21,290
+and this one's here they have a similar
+
+1157
+00:43:26,680 --> 00:43:22,940
+value so you can figure out the other
+
+1158
+00:43:28,120 --> 00:43:26,690
+value from this value and so you know
+
+1159
+00:43:29,560 --> 00:43:28,130
+when I look at it as a computer
+
+1160
+00:43:32,440 --> 00:43:29,570
+scientist I say well that's probably a
+
+1161
+00:43:34,480 --> 00:43:32,450
+compression technique right in Game of
+
+1162
+00:43:37,360 --> 00:43:34,490
+Thrones you could say all of the white
+
+1163
+00:43:39,580 --> 00:43:37,370
+pixels in the winter scenes that's why
+
+1164
+00:43:41,170 --> 00:43:39,590
+there's fractals they're all compressed
+
+1165
+00:43:43,000 --> 00:43:41,180
+out there right fractal algorithms and
+
+1166
+00:43:44,800 --> 00:43:43,010
+there's compression so they have the
+
+1167
+00:43:46,870 --> 00:43:44,810
+same value it's an optimization
+
+1168
+00:43:49,750 --> 00:43:46,880
+technique and that's why you need error
+
+1169
+00:43:51,250 --> 00:43:49,760
+codes in the universe so it's starting
+
+1170
+00:43:52,600 --> 00:43:51,260
+to tie together even though you know
+
+1171
+00:43:54,940 --> 00:43:52,610
+most mainstream science is still aren't
+
+1172
+00:43:57,730 --> 00:43:54,950
+there yet but I think over time you know
+
+1173
+00:43:59,920 --> 00:43:57,740
+this idea of course that the computation
+
+1174
+00:44:01,840 --> 00:43:59,930
+and the computers that they use are very
+
+1175
+00:44:03,550 --> 00:44:01,850
+different from our computers right but
+
+1176
+00:44:05,950 --> 00:44:03,560
+computation exists independently of
+
+1177
+00:44:09,280 --> 00:44:05,960
+silicon it's not it's similar to how we
+
+1178
+00:44:11,500 --> 00:44:09,290
+say there's no shared rendered universe
+
+1179
+00:44:13,120 --> 00:44:11,510
+in a video game so like if you and I are
+
+1180
+00:44:15,250 --> 00:44:13,130
+both playing World of Warcraft
+
+1181
+00:44:17,530 --> 00:44:15,260
+it's our computer our laptop that's
+
+1182
+00:44:19,210 --> 00:44:17,540
+actually rendering the scene so we
+
+1183
+00:44:21,670 --> 00:44:19,220
+couldn't be rendering slightly different
+
+1184
+00:44:23,260 --> 00:44:21,680
+versions we don't know the only shared
+
+1185
+00:44:27,730 --> 00:44:23,270
+thing in between those two is
+
+1186
+00:44:28,780 --> 00:44:27,740
+information anybody interact yeah even
+
+1187
+00:44:31,340 --> 00:44:28,790
+when you interact who are you
+
+1188
+00:44:34,670 --> 00:44:31,350
+interacting with yeah the avatar
+
+1189
+00:44:36,820 --> 00:44:34,680
+of the other person right which is which
+
+1190
+00:44:39,440 --> 00:44:36,830
+is rendered on your screen now in
+
+1191
+00:44:42,470 --> 00:44:39,450
+videogames the screen is an iPhone or a
+
+1192
+00:44:44,780 --> 00:44:42,480
+laptop but in this physical universe it
+
+1193
+00:44:47,810 --> 00:44:44,790
+could be our consciousness right arm our
+
+1194
+00:44:49,280 --> 00:44:47,820
+consciousness is needed to render and
+
+1195
+00:44:52,070 --> 00:44:49,290
+this brings up the idea that we may all
+
+1196
+00:44:54,680 --> 00:44:52,080
+be rendering slightly different versions
+
+1197
+00:44:56,870 --> 00:44:54,690
+right so do you think that what do you
+
+1198
+00:44:59,620 --> 00:44:56,880
+think that it's a rendered reality or do
+
+1199
+00:45:03,560 --> 00:44:59,630
+you think that we're all sort of
+
+1200
+00:45:08,180 --> 00:45:03,570
+co-creating it well you know III think
+
+1201
+00:45:09,940 --> 00:45:08,190
+that we are all influencing the
+
+1202
+00:45:12,590 --> 00:45:09,950
+rendering which is kind of like
+
+1203
+00:45:15,470 --> 00:45:12,600
+co-creating if you will right that we
+
+1204
+00:45:18,410 --> 00:45:15,480
+are all observing something slightly
+
+1205
+00:45:20,930 --> 00:45:18,420
+different but we can influence the
+
+1206
+00:45:22,460 --> 00:45:20,940
+direction that it takes so there's there
+
+1207
+00:45:24,800 --> 00:45:22,470
+was a really famous experiment in
+
+1208
+00:45:27,170 --> 00:45:24,810
+physics by a Nobel Prize winning
+
+1209
+00:45:28,670 --> 00:45:27,180
+physicist named Eugene Wigner and he
+
+1210
+00:45:31,430 --> 00:45:28,680
+proposed an experiment that said hey if
+
+1211
+00:45:33,710 --> 00:45:31,440
+Wigner in germany or wherever he was
+
+1212
+00:45:36,410 --> 00:45:33,720
+looks at a set of particles and he
+
+1213
+00:45:38,510 --> 00:45:36,420
+observes a particular collapse of the
+
+1214
+00:45:40,820 --> 00:45:38,520
+wave meaning you know the particles are
+
+1215
+00:45:43,160 --> 00:45:40,830
+this way but he doesn't tell his friend
+
+1216
+00:45:45,650 --> 00:45:43,170
+and Wigner's friend looks at the same
+
+1217
+00:45:48,260 --> 00:45:45,660
+particles before he knows what Wigner
+
+1218
+00:45:49,640 --> 00:45:48,270
+saw will he see something different a
+
+1219
+00:45:51,560 --> 00:45:49,650
+different configuration of those
+
+1220
+00:45:53,690 --> 00:45:51,570
+particles this is an experiment they
+
+1221
+00:45:55,700 --> 00:45:53,700
+couldn't do back in the 60s well turns
+
+1222
+00:45:58,780 --> 00:45:55,710
+out just recently I think in England
+
+1223
+00:46:00,980 --> 00:45:58,790
+they did that experiment with like five
+
+1224
+00:46:04,610 --> 00:46:00,990
+entangled particles and they found that
+
+1225
+00:46:05,150 --> 00:46:04,620
+it was possible that Wigner and Wigner's
+
+1226
+00:46:07,670 --> 00:46:05,160
+friend
+
+1227
+00:46:10,880 --> 00:46:07,680
+saw a different configuration of those
+
+1228
+00:46:13,400 --> 00:46:10,890
+same five entangled particles now that's
+
+1229
+00:46:16,610 --> 00:46:13,410
+weird that means that there is actually
+
+1230
+00:46:18,470 --> 00:46:16,620
+no physical reality that's share that's
+
+1231
+00:46:20,600 --> 00:46:18,480
+objective because if two people can look
+
+1232
+00:46:22,220 --> 00:46:20,610
+at particles and see a different respect
+
+1233
+00:46:24,050 --> 00:46:22,230
+it means somehow the consciousness is
+
+1234
+00:46:26,210 --> 00:46:24,060
+influencing that what they call the
+
+1235
+00:46:28,040 --> 00:46:26,220
+collapse of the probability wave to a
+
+1236
+00:46:30,710 --> 00:46:28,050
+single physical reality and so it's
+
+1237
+00:46:32,240 --> 00:46:30,720
+possible we are all rendering on our own
+
+1238
+00:46:34,790 --> 00:46:32,250
+consciousness and then we are making
+
+1239
+00:46:39,380 --> 00:46:34,800
+choices could that just be like a drop
+
+1240
+00:46:41,270 --> 00:46:39,390
+frame that we're okay with though could
+
+1241
+00:46:42,920 --> 00:46:41,280
+it be a drop frame you know like those
+
+1242
+00:46:44,450 --> 00:46:42,930
+those differences in right in rendering
+
+1243
+00:46:45,770 --> 00:46:44,460
+or just like you know cuz
+
+1244
+00:46:48,079 --> 00:46:45,780
+it's kind of like you know where it's
+
+1245
+00:46:51,829 --> 00:46:48,089
+it's just like [\h__\h] it nobody will
+
+1246
+00:46:53,329 --> 00:46:51,839
+notice right well you know in videogames
+
+1247
+00:46:55,760 --> 00:46:53,339
+we have to do this a little bit where we
+
+1248
+00:46:57,349 --> 00:46:55,770
+have to synchronize multiple players who
+
+1249
+00:46:59,270 --> 00:46:57,359
+are sitting on their own computer yeah
+
+1250
+00:47:02,030 --> 00:46:59,280
+and you know if this guy swings his axe
+
+1251
+00:47:04,370 --> 00:47:02,040
+the other guy's character first and the
+
+1252
+00:47:07,670 --> 00:47:04,380
+other guy swings his sword we have to
+
+1253
+00:47:09,380 --> 00:47:07,680
+figure out who did what win but it's
+
+1254
+00:47:11,150 --> 00:47:09,390
+impossible to do because there's no such
+
+1255
+00:47:12,950 --> 00:47:11,160
+thing as simultaneity so we end up
+
+1256
+00:47:15,740 --> 00:47:12,960
+having to drop things and kind of make
+
+1257
+00:47:17,780 --> 00:47:15,750
+inferences and so it's possible that we
+
+1258
+00:47:20,660 --> 00:47:17,790
+are all influencing this collective
+
+1259
+00:47:23,359 --> 00:47:20,670
+reality and that we are having to drop
+
+1260
+00:47:26,089 --> 00:47:23,369
+various pieces of it in order to create
+
+1261
+00:47:27,710 --> 00:47:26,099
+what seems like a shared objective
+
+1262
+00:47:29,329 --> 00:47:27,720
+reality and you know this is something
+
+1263
+00:47:31,400 --> 00:47:29,339
+the the Mystics have been telling us all
+
+1264
+00:47:33,980 --> 00:47:31,410
+along right I mean you know the Buddha
+
+1265
+00:47:37,730 --> 00:47:33,990
+said you know know all things to be like
+
+1266
+00:47:40,099 --> 00:47:37,740
+this a mirage or a dream or a cloud
+
+1267
+00:47:41,839 --> 00:47:40,109
+image like a cloud right and so this
+
+1268
+00:47:43,760 --> 00:47:41,849
+thing that we think of as physical is
+
+1269
+00:47:47,390 --> 00:47:43,770
+only there because we're all observing
+
+1270
+00:47:49,520 --> 00:47:47,400
+it together and Casta NATO talked a lot
+
+1271
+00:47:50,839 --> 00:47:49,530
+about this and in the back in the 70s
+
+1272
+00:47:53,030 --> 00:47:50,849
+now some people say he was just on a
+
+1273
+00:47:56,290 --> 00:47:53,040
+drug trip right but you know the idea
+
+1274
+00:47:58,940 --> 00:47:56,300
+was that the physical universe is only a
+
+1275
+00:48:01,970 --> 00:47:58,950
+consensus reality we called it right
+
+1276
+00:48:04,609 --> 00:48:01,980
+which now physics may be getting to that
+
+1277
+00:48:05,900 --> 00:48:04,619
+point of saying it's a consensus reality
+
+1278
+00:48:07,099 --> 00:48:05,910
+it's that then this is something we do
+
+1279
+00:48:08,990 --> 00:48:07,109
+in computer science is we have to come
+
+1280
+00:48:10,849 --> 00:48:09,000
+up with a consensus between all the
+
+1281
+00:48:12,380 --> 00:48:10,859
+different players of what actually
+
+1282
+00:48:15,530 --> 00:48:12,390
+happened so that we can then transmit
+
+1283
+00:48:17,680 --> 00:48:15,540
+that information back to everybody so so
+
+1284
+00:48:20,480 --> 00:48:17,690
+it's a very interesting aspect of
+
+1285
+00:48:25,730 --> 00:48:20,490
+existence in the physical universe and
+
+1286
+00:48:27,320 --> 00:48:25,740
+that gets back to your well because the
+
+1287
+00:48:29,329 --> 00:48:27,330
+Mystics have been telling us for a long
+
+1288
+00:48:31,490 --> 00:48:29,339
+time is that you can subtly influence it
+
+1289
+00:48:33,440 --> 00:48:31,500
+you know and I think that even the Bible
+
+1290
+00:48:35,270 --> 00:48:33,450
+to a certain extent is trying to tell us
+
+1291
+00:48:37,070 --> 00:48:35,280
+that it's been a little bit co-opted and
+
+1292
+00:48:39,140 --> 00:48:37,080
+maybe a little bit shifted around so
+
+1293
+00:48:40,609 --> 00:48:39,150
+that it you know maybe faith is a little
+
+1294
+00:48:44,180 --> 00:48:40,619
+misplaced and things like that I'm not
+
+1295
+00:48:47,510 --> 00:48:44,190
+gonna comment on that but there seems to
+
+1296
+00:48:50,530 --> 00:48:47,520
+be these people that have said that you
+
+1297
+00:48:54,260 --> 00:48:50,540
+know in manifestation and the secret and
+
+1298
+00:48:55,820 --> 00:48:54,270
+all that sort of stuff and a couple
+
+1299
+00:48:57,950 --> 00:48:55,830
+examples of that are like you know the
+
+1300
+00:48:58,220 --> 00:48:57,960
+fastball you know you know like 20 years
+
+1301
+00:48:58,970 --> 00:48:58,230
+ago
+
+1302
+00:49:00,349 --> 00:48:58,980
+impossible through a
+
+1303
+00:49:02,480 --> 00:49:00,359
+hundred-mile-an-hour fastball you know
+
+1304
+00:49:03,950 --> 00:49:02,490
+now it's like everyone's doing it if you
+
+1305
+00:49:05,540 --> 00:49:03,960
+don't have a couple pitches on your team
+
+1306
+00:49:06,710 --> 00:49:05,550
+that can throw a 100-mile fastball
+
+1307
+00:49:08,599 --> 00:49:06,720
+you're behind the times and something
+
+1308
+00:49:11,270 --> 00:49:08,609
+tells me in ten years it's gonna be 105
+
+1309
+00:49:13,310 --> 00:49:11,280
+and in ten years after that it's gonna
+
+1310
+00:49:14,810 --> 00:49:13,320
+be a hundred and ten and it's not just
+
+1311
+00:49:16,700 --> 00:49:14,820
+from technological breakthroughs it's
+
+1312
+00:49:18,440 --> 00:49:16,710
+know it's throwing a [\h__\h] ball you
+
+1313
+00:49:20,359 --> 00:49:18,450
+know I don't think we're exercising
+
+1314
+00:49:22,580 --> 00:49:20,369
+different I think we've naturally
+
+1315
+00:49:25,190 --> 00:49:22,590
+evolved to throw things like rocks at
+
+1316
+00:49:27,560 --> 00:49:25,200
+prey and stuff like that another thing's
+
+1317
+00:49:29,030 --> 00:49:27,570
+a four-minute mile that no one seemed to
+
+1318
+00:49:30,530 --> 00:49:29,040
+be able to do forever and that's another
+
+1319
+00:49:32,240 --> 00:49:30,540
+thing you know we're getting faster and
+
+1320
+00:49:35,540 --> 00:49:32,250
+faster at running and I wonder if it
+
+1321
+00:49:37,220 --> 00:49:35,550
+isn't simultaneous I won hundreds monkey
+
+1322
+00:49:39,950 --> 00:49:37,230
+things and stuff like that and I just
+
+1323
+00:49:41,660 --> 00:49:39,960
+wonder if it isn't that you know that
+
+1324
+00:49:43,400 --> 00:49:41,670
+this guy decides I'm gonna throw the fog
+
+1325
+00:49:45,560 --> 00:49:43,410
+I'm gonna throw a ball faster than this
+
+1326
+00:49:48,380 --> 00:49:45,570
+guy and he just believes it with every
+
+1327
+00:49:49,790 --> 00:49:48,390
+[\h__\h] ounce of his being until he
+
+1328
+00:49:51,980 --> 00:49:49,800
+throws a ball faster better I mean
+
+1329
+00:49:53,990 --> 00:49:51,990
+that's that's kind of a mundane
+
+1330
+00:49:55,700 --> 00:49:54,000
+explanation for I mean I was just
+
+1331
+00:49:57,550 --> 00:49:55,710
+listening to Scott Adams periscope the
+
+1332
+00:50:00,349 --> 00:49:57,560
+other day where he starts talking about
+
+1333
+00:50:02,480 --> 00:50:00,359
+you know how affirmations and everything
+
+1334
+00:50:04,310 --> 00:50:02,490
+that or actually he's he's taken to the
+
+1335
+00:50:08,750 --> 00:50:04,320
+next level he says this is a simulation
+
+1336
+00:50:11,920 --> 00:50:08,760
+and you yeah and he's like listen I'm
+
+1337
+00:50:15,230 --> 00:50:11,930
+telling you right now I made my life by
+
+1338
+00:50:17,570 --> 00:50:15,240
+by influencing the simulation I can hack
+
+1339
+00:50:20,990 --> 00:50:17,580
+it with little techniques and and and
+
+1340
+00:50:23,300 --> 00:50:21,000
+you can actually affect reality and and
+
+1341
+00:50:25,820 --> 00:50:23,310
+the reason he was a kid he thought he
+
+1342
+00:50:28,070 --> 00:50:25,830
+could become a famous cartoonist yeah
+
+1343
+00:50:32,900 --> 00:50:28,080
+well not on that he's cured himself from
+
+1344
+00:50:34,670 --> 00:50:32,910
+incurable diseases like he had this is a
+
+1345
+00:50:36,170 --> 00:50:34,680
+conditioned vocal I can't remember what
+
+1346
+00:50:39,830 --> 00:50:36,180
+it's called but it was dysphonia
+
+1347
+00:50:41,780 --> 00:50:39,840
+dysphonia and I mean he's like he has
+
+1348
+00:50:43,220 --> 00:50:41,790
+example after example of things he's
+
+1349
+00:50:45,080 --> 00:50:43,230
+beaten with affirmations which are
+
+1350
+00:50:47,450 --> 00:50:45,090
+things I've seen work in my own life to
+
+1351
+00:50:49,310 --> 00:50:47,460
+it to a certain degree and and the thing
+
+1352
+00:50:50,960 --> 00:50:49,320
+that really struck me is he started
+
+1353
+00:50:52,370 --> 00:50:50,970
+talking about some of these authors and
+
+1354
+00:50:54,560 --> 00:50:52,380
+these are this is kind of a rabbit hole
+
+1355
+00:50:56,510 --> 00:50:54,570
+I've been going on down independently
+
+1356
+00:50:58,190 --> 00:50:56,520
+for for the last six or eight months and
+
+1357
+00:51:00,349 --> 00:50:58,200
+it's you know these books like Think and
+
+1358
+00:51:03,940 --> 00:51:00,359
+Grow Rich and Napoleon Hill and things
+
+1359
+00:51:06,170 --> 00:51:03,950
+like of that nature norman vincent peale
+
+1360
+00:51:07,280 --> 00:51:06,180
+power of positive thinking i think it's
+
+1361
+00:51:08,150 --> 00:51:07,290
+called or whatever it is and i mean
+
+1362
+00:51:11,430 --> 00:51:08,160
+these are guys that are straight up
+
+1363
+00:51:15,870 --> 00:51:11,440
+thinking that guy actually used to be
+
+1364
+00:51:17,790 --> 00:51:15,880
+Donald Trump's pastor right but anyway
+
+1365
+00:51:20,609 --> 00:51:17,800
+there's these guys that are saying now
+
+1366
+00:51:22,640 --> 00:51:20,619
+before it was manifestation now I think
+
+1367
+00:51:25,260 --> 00:51:22,650
+Scott Adams is the first person I've
+
+1368
+00:51:28,980 --> 00:51:25,270
+heard take that manifestation to the
+
+1369
+00:51:30,059 --> 00:51:28,990
+simulation level but him doing that just
+
+1370
+00:51:31,800 --> 00:51:30,069
+I don't know for some reason it
+
+1371
+00:51:33,240 --> 00:51:31,810
+instantly started to make a lot of sense
+
+1372
+00:51:36,870 --> 00:51:33,250
+to me because those are two things that
+
+1373
+00:51:38,910 --> 00:51:36,880
+I'm I'm extremely interested in and that
+
+1374
+00:51:42,390 --> 00:51:38,920
+I'm you know the simulation theory and
+
+1375
+00:51:43,710 --> 00:51:42,400
+and and and having some sort of subtle
+
+1376
+00:51:45,569 --> 00:51:43,720
+control of reality and the way you
+
+1377
+00:51:47,910 --> 00:51:45,579
+explain how there's two different
+
+1378
+00:51:50,839 --> 00:51:47,920
+realities so it's like you know I can't
+
+1379
+00:51:53,790 --> 00:51:50,849
+change when you swing your sword maybe
+
+1380
+00:51:55,650 --> 00:51:53,800
+but maybe I can subtly change other
+
+1381
+00:51:58,260 --> 00:51:55,660
+little things that maybe only really
+
+1382
+00:51:59,790 --> 00:51:58,270
+affect my reality and maybe only subtly
+
+1383
+00:52:04,290 --> 00:51:59,800
+affect yours in ways that are
+
+1384
+00:52:05,430 --> 00:52:04,300
+undetectable so it's okay right yeah I
+
+1385
+00:52:08,490 --> 00:52:05,440
+mean I think you know the law of
+
+1386
+00:52:11,940 --> 00:52:08,500
+attraction is interesting and it's
+
+1387
+00:52:13,920 --> 00:52:11,950
+within the simulation context it makes a
+
+1388
+00:52:15,359 --> 00:52:13,930
+little more sense because you know if
+
+1389
+00:52:19,440 --> 00:52:15,369
+you've ever played a game like Minecraft
+
+1390
+00:52:21,780 --> 00:52:19,450
+or Second Life you can create physical
+
+1391
+00:52:23,670 --> 00:52:21,790
+objects right and you can change your
+
+1392
+00:52:25,859 --> 00:52:23,680
+character and you're making those
+
+1393
+00:52:28,650 --> 00:52:25,869
+decisions with your consciousness which
+
+1394
+00:52:30,270 --> 00:52:28,660
+exists outside of the simulation right
+
+1395
+00:52:32,309 --> 00:52:30,280
+and you can say well I'm going to do X Y
+
+1396
+00:52:34,950 --> 00:52:32,319
+Z you know I think in our simulation
+
+1397
+00:52:36,390 --> 00:52:34,960
+it's not quite so easy because I mean
+
+1398
+00:52:38,190 --> 00:52:36,400
+the thing with manifestation and
+
+1399
+00:52:40,500 --> 00:52:38,200
+affirmations is they seem to work
+
+1400
+00:52:42,690 --> 00:52:40,510
+sometimes but you can't say they work
+
+1401
+00:52:44,309 --> 00:52:42,700
+100% of the time either right and so
+
+1402
+00:52:47,970 --> 00:52:44,319
+this is where I think we have a
+
+1403
+00:52:50,010 --> 00:52:47,980
+combination of freewill where we're like
+
+1404
+00:52:52,319 --> 00:52:50,020
+in a video game we can make choices but
+
+1405
+00:52:55,020 --> 00:52:52,329
+we also have a set of quests and
+
+1406
+00:52:57,150 --> 00:52:55,030
+achievements that our character is kind
+
+1407
+00:52:58,890 --> 00:52:57,160
+of have planned out we're free to choose
+
+1408
+00:53:01,680 --> 00:52:58,900
+to do those or not do the hooves along
+
+1409
+00:53:03,120 --> 00:53:01,690
+the way you know like I don't think
+
+1410
+00:53:05,550 --> 00:53:03,130
+affirmations are gonna turn me into you
+
+1411
+00:53:06,599 --> 00:53:05,560
+know seven-foot basketball player as
+
+1412
+00:53:08,130 --> 00:53:06,609
+much as I'd like to you there are
+
+1413
+00:53:10,620 --> 00:53:08,140
+certain choices that we make to our
+
+1414
+00:53:12,510 --> 00:53:10,630
+characters and I'm a computer geek and
+
+1415
+00:53:15,240 --> 00:53:12,520
+you know I'm not really that Lennox
+
+1416
+00:53:17,579 --> 00:53:15,250
+right so but you know there are things
+
+1417
+00:53:19,530 --> 00:53:17,589
+that I feel like I was meant to do and
+
+1418
+00:53:21,270 --> 00:53:19,540
+that are very easy whether it's writing
+
+1419
+00:53:23,819 --> 00:53:21,280
+or computer programming and the things
+
+1420
+00:53:24,480 --> 00:53:23,829
+that that you know are really easy for
+
+1421
+00:53:26,220 --> 00:53:24,490
+me
+
+1422
+00:53:29,430 --> 00:53:26,230
+and so I think you know manifestation
+
+1423
+00:53:32,130 --> 00:53:29,440
+may be also a matter of choosing amongst
+
+1424
+00:53:33,870 --> 00:53:32,140
+these different paths that are available
+
+1425
+00:53:36,660 --> 00:53:33,880
+to us and in quantum physics they talk
+
+1426
+00:53:38,730 --> 00:53:36,670
+about this idea of parallel worlds which
+
+1427
+00:53:40,770 --> 00:53:38,740
+is another interpretation of you know
+
+1428
+00:53:42,630 --> 00:53:40,780
+this idea of superposition which is like
+
+1429
+00:53:45,570 --> 00:53:42,640
+Schrodinger's cat is either dead or
+
+1430
+00:53:47,700 --> 00:53:45,580
+alive well it turns out Schrodinger's
+
+1431
+00:53:49,980 --> 00:53:47,710
+cat is both dead and alive until
+
+1432
+00:53:51,150 --> 00:53:49,990
+somebody is there to observe it and so
+
+1433
+00:53:53,730 --> 00:53:51,160
+there might be these different
+
+1434
+00:53:55,650 --> 00:53:53,740
+possibilities you are cured of a disease
+
+1435
+00:53:57,570 --> 00:53:55,660
+you are not cured of a disease you
+
+1436
+00:53:59,580 --> 00:53:57,580
+become a famous cartoonist you don't
+
+1437
+00:54:01,620 --> 00:53:59,590
+become a famous cartoonist and somehow
+
+1438
+00:54:04,230 --> 00:54:01,630
+this process of manifestation and
+
+1439
+00:54:06,990 --> 00:54:04,240
+affirmations makes your consciously
+
+1440
+00:54:09,480 --> 00:54:07,000
+choose and view what we call the
+
+1441
+00:54:10,770 --> 00:54:09,490
+collapse of the probability wave to that
+
+1442
+00:54:13,830 --> 00:54:10,780
+it's like you're navigating your
+
+1443
+00:54:18,000 --> 00:54:13,840
+personal universe to the world where you
+
+1444
+00:54:19,500 --> 00:54:18,010
+are X versus Y but it somehow has to fit
+
+1445
+00:54:21,210 --> 00:54:19,510
+in with everybody else is actually Y
+
+1446
+00:54:23,580 --> 00:54:21,220
+otherwise we won't be in a consensus
+
+1447
+00:54:25,220 --> 00:54:23,590
+reality anymore it'll start to fracture
+
+1448
+00:54:27,270 --> 00:54:25,230
+now you're get into things like the
+
+1449
+00:54:29,010 --> 00:54:27,280
+Mentos guy I was gonna ask you about
+
+1450
+00:54:30,540 --> 00:54:29,020
+that if you bumped into that along all
+
+1451
+00:54:33,030 --> 00:54:30,550
+this research but I also wanted and you
+
+1452
+00:54:34,950 --> 00:54:33,040
+do start to affect other reality subtly
+
+1453
+00:54:37,530 --> 00:54:34,960
+like having it if Scott Adams did
+
+1454
+00:54:39,960 --> 00:54:37,540
+manifest is you know his fortune I mean
+
+1455
+00:54:43,080 --> 00:54:39,970
+that means anyone else who's benefited
+
+1456
+00:54:45,870 --> 00:54:43,090
+from his path along the way right has
+
+1457
+00:54:48,300 --> 00:54:45,880
+had their reality direct yeah and I mean
+
+1458
+00:54:50,070 --> 00:54:48,310
+I mean that cascades out into everyone's
+
+1459
+00:54:51,540 --> 00:54:50,080
+affecting it you know negatively or
+
+1460
+00:54:53,220 --> 00:54:51,550
+positively on some level you know if
+
+1461
+00:54:55,710 --> 00:54:53,230
+you're just watching TV all night and
+
+1462
+00:54:57,960 --> 00:54:55,720
+crushing Pepsi's and and pizza then and
+
+1463
+00:55:01,470 --> 00:54:57,970
+what you know whatever it is you know
+
+1464
+00:55:03,030 --> 00:55:01,480
+you're just you're an NPC yeah it's kind
+
+1465
+00:55:06,090 --> 00:55:03,040
+of like American Idol everybody's voting
+
+1466
+00:55:09,030 --> 00:55:06,100
+on it right but yeah like suddenly up
+
+1467
+00:55:10,740 --> 00:55:09,040
+voting experiences yeah subtly right I
+
+1468
+00:55:13,680 --> 00:55:10,750
+mean one of there's you talked about
+
+1469
+00:55:15,180 --> 00:55:13,690
+earlier was synchronicity and and you
+
+1470
+00:55:17,640 --> 00:55:15,190
+know I think the interesting thing about
+
+1471
+00:55:20,640 --> 00:55:17,650
+synchronicity is you have something in
+
+1472
+00:55:22,170 --> 00:55:20,650
+your mind that matches something in the
+
+1473
+00:55:24,270 --> 00:55:22,180
+outside world right so that's a
+
+1474
+00:55:26,160 --> 00:55:24,280
+meaningful coincidence and I'm always
+
+1475
+00:55:27,900 --> 00:55:26,170
+wondered about this term meaningful and
+
+1476
+00:55:30,180 --> 00:55:27,910
+you know my last book treasure was all
+
+1477
+00:55:32,670 --> 00:55:30,190
+about how these synchronicities and deja
+
+1478
+00:55:34,349 --> 00:55:32,680
+vu experiences are like Clues on our own
+
+1479
+00:55:36,570 --> 00:55:34,359
+personal treasure hunt or like Indiana
+
+1480
+00:55:37,860 --> 00:55:36,580
+Jones and we're out there trying to find
+
+1481
+00:55:40,320 --> 00:55:37,870
+some treasure
+
+1482
+00:55:41,580 --> 00:55:40,330
+of course you know if Indiana Jones were
+
+1483
+00:55:43,080 --> 00:55:41,590
+just to get the map at the beginning of
+
+1484
+00:55:44,850 --> 00:55:43,090
+the life beginning of the movie and say
+
+1485
+00:55:45,960 --> 00:55:44,860
+here's the X go get the treasure that
+
+1486
+00:55:48,450 --> 00:55:45,970
+wouldn't make for a very interesting
+
+1487
+00:55:50,400 --> 00:55:48,460
+movie right yes to like follow one clue
+
+1488
+00:55:52,350 --> 00:55:50,410
+and then has taken to the next clip and
+
+1489
+00:55:53,610 --> 00:55:52,360
+eventually he gets there in our lives or
+
+1490
+00:55:56,790 --> 00:55:53,620
+kind of like that where we're getting
+
+1491
+00:55:58,860 --> 00:55:56,800
+these subtle clues about things that we
+
+1492
+00:56:01,260 --> 00:55:58,870
+that are some of the probabilities or
+
+1493
+00:56:03,240 --> 00:56:01,270
+possibilities that we might pursue but
+
+1494
+00:56:05,700 --> 00:56:03,250
+it's still up to us to kind of go after
+
+1495
+00:56:08,070 --> 00:56:05,710
+them so I was talking with with Jacques
+
+1496
+00:56:09,930 --> 00:56:08,080
+ballet you know who was involved with
+
+1497
+00:56:10,950 --> 00:56:09,940
+Project Blue Book back in the day and it
+
+1498
+00:56:13,350 --> 00:56:10,960
+studied this and he's a computer
+
+1499
+00:56:15,390 --> 00:56:13,360
+scientist he worked with NASA you know
+
+1500
+00:56:17,340 --> 00:56:15,400
+back in the day and with the ARPANET and
+
+1501
+00:56:20,430 --> 00:56:17,350
+he was saying he thinks the reason
+
+1502
+00:56:23,400 --> 00:56:20,440
+synchronicity exists is because in a
+
+1503
+00:56:26,250 --> 00:56:23,410
+computer when you store information you
+
+1504
+00:56:28,890 --> 00:56:26,260
+retrieve it based on associations right
+
+1505
+00:56:30,630 --> 00:56:28,900
+so you store like an index that says you
+
+1506
+00:56:32,970 --> 00:56:30,640
+know this particular object is related
+
+1507
+00:56:34,350 --> 00:56:32,980
+to that particular object and that's how
+
+1508
+00:56:36,600 --> 00:56:34,360
+you organize it you don't necessarily
+
+1509
+00:56:38,280 --> 00:56:36,610
+organized everything alphabetically you
+
+1510
+00:56:40,290 --> 00:56:38,290
+just have a bunch of information and you
+
+1511
+00:56:42,390 --> 00:56:40,300
+have an index to get there and maybe the
+
+1512
+00:56:44,970 --> 00:56:42,400
+structure of our world is such that when
+
+1513
+00:56:48,270 --> 00:56:44,980
+you're thinking about something that is
+
+1514
+00:56:50,970 --> 00:56:48,280
+like a retrieval operation right it
+
+1515
+00:56:52,770 --> 00:56:50,980
+actually you don't you see an X or an
+
+1516
+00:56:54,450 --> 00:56:52,780
+object that's related to that and so
+
+1517
+00:56:57,330 --> 00:56:54,460
+that's the case where synchronicity and
+
+1518
+00:57:00,810 --> 00:56:57,340
+the law of attraction may actually have
+
+1519
+00:57:02,600 --> 00:57:00,820
+a similar underlying origin in the
+
+1520
+00:57:05,280 --> 00:57:02,610
+structure of the universe and how it
+
+1521
+00:57:06,900 --> 00:57:05,290
+stores events getting back to our idea
+
+1522
+00:57:09,000 --> 00:57:06,910
+of the Akashic records I mean you're
+
+1523
+00:57:11,310 --> 00:57:09,010
+talking about a huge number of Records
+
+1524
+00:57:13,290 --> 00:57:11,320
+and things how would you ever pull those
+
+1525
+00:57:16,350 --> 00:57:13,300
+well you can think about something and
+
+1526
+00:57:17,910 --> 00:57:16,360
+it automatically pulls it yeah and
+
+1527
+00:57:20,390 --> 00:57:17,920
+there's so much information that we
+
+1528
+00:57:22,800 --> 00:57:20,400
+haven't even thought about accessing yet
+
+1529
+00:57:25,020 --> 00:57:22,810
+right how do you access that much
+
+1530
+00:57:27,570 --> 00:57:25,030
+information well you think about a
+
+1531
+00:57:29,340 --> 00:57:27,580
+person or a situation and it comes up
+
+1532
+00:57:31,890 --> 00:57:29,350
+but again I'm a computer scientist so I
+
+1533
+00:57:34,920 --> 00:57:31,900
+would say how does that work like as so
+
+1534
+00:57:37,680 --> 00:57:34,930
+it's almost like meaningfulness is like
+
+1535
+00:57:40,140 --> 00:57:37,690
+an access and you can use just like we
+
+1536
+00:57:41,580 --> 00:57:40,150
+think of you know an alphabet I can say
+
+1537
+00:57:44,730 --> 00:57:41,590
+they use the letter M and look at the
+
+1538
+00:57:46,260 --> 00:57:44,740
+index and find you know or G and look at
+
+1539
+00:57:47,990 --> 00:57:46,270
+the Great America show and find out
+
+1540
+00:57:50,910 --> 00:57:48,000
+where it's stored on the server right
+
+1541
+00:57:51,570 --> 00:57:50,920
+similarly it's like a situation or an
+
+1542
+00:57:55,740 --> 00:57:51,580
+event
+
+1543
+00:57:57,000 --> 00:57:55,750
+is is and consciousness you know what is
+
+1544
+00:57:59,160 --> 00:57:57,010
+that fundamental element of
+
+1545
+00:58:00,570 --> 00:57:59,170
+consciousness yeah it's very hard to say
+
+1546
+00:58:02,070 --> 00:58:00,580
+but it's thinking about something yeah
+
+1547
+00:58:03,570 --> 00:58:02,080
+exactly it's like we talked about with
+
+1548
+00:58:05,190 --> 00:58:03,580
+the residents we had a couple people on
+
+1549
+00:58:06,750 --> 00:58:05,200
+from the residence Academy like that and
+
+1550
+00:58:08,340 --> 00:58:06,760
+the same Herrmann's work and it and it
+
+1551
+00:58:10,230 --> 00:58:08,350
+and it really sort of click with me that
+
+1552
+00:58:12,600 --> 00:58:10,240
+when you have a thought it is it is an
+
+1553
+00:58:14,190 --> 00:58:12,610
+electrical and it's a shape that for
+
+1554
+00:58:15,570 --> 00:58:14,200
+those protons are in those shapes and
+
+1555
+00:58:17,250 --> 00:58:15,580
+it's a it's gonna resonate with
+
+1556
+00:58:18,930 --> 00:58:17,260
+something somewhere else and that's kind
+
+1557
+00:58:20,250 --> 00:58:18,940
+of how that law of attraction thing
+
+1558
+00:58:21,900 --> 00:58:20,260
+works is you're connecting through
+
+1559
+00:58:24,710 --> 00:58:21,910
+entanglement through that resonance yeah
+
+1560
+00:58:27,600 --> 00:58:24,720
+what it was all entangled at one time
+
+1561
+00:58:29,340 --> 00:58:27,610
+yep that's right I think resonance you
+
+1562
+00:58:31,770 --> 00:58:29,350
+know it's a good explanation for that
+
+1563
+00:58:33,390 --> 00:58:31,780
+but we still don't know exactly what
+
+1564
+00:58:39,260 --> 00:58:33,400
+that means right like like okay
+
+1565
+00:58:42,660 --> 00:58:39,270
+resonance how depends on the guy America
+
+1566
+00:58:44,070 --> 00:58:42,670
+EI / episode 241 for anyone has to go
+
+1567
+00:58:46,080 --> 00:58:44,080
+back and check out our Jacque fillet
+
+1568
+00:58:48,030 --> 00:58:46,090
+interview yeah
+
+1569
+00:58:51,270 --> 00:58:48,040
+there's two years ago already yeah
+
+1570
+00:58:52,740 --> 00:58:51,280
+that's crazy and time flies yeah and you
+
+1571
+00:58:56,070 --> 00:58:52,750
+know Jacques has been around longer than
+
+1572
+00:58:57,750 --> 00:58:56,080
+most of us it I need so many different
+
+1573
+00:58:59,220 --> 00:58:57,760
+phenomenon and but he's coming at it
+
+1574
+00:59:01,110 --> 00:58:59,230
+from a scientific point of view and
+
+1575
+00:59:02,880 --> 00:59:01,120
+that's why you know I really really like
+
+1576
+00:59:04,170 --> 00:59:02,890
+talking to him about this there was an
+
+1577
+00:59:05,940 --> 00:59:04,180
+interesting synchronicity that happened
+
+1578
+00:59:08,040 --> 00:59:05,950
+with him that you guys might get a kick
+
+1579
+00:59:09,840 --> 00:59:08,050
+out of so before my book was published
+
+1580
+00:59:12,390 --> 00:59:09,850
+which was on the 20th anniversary of the
+
+1581
+00:59:13,590 --> 00:59:12,400
+matrix like March 31st so about a month
+
+1582
+00:59:14,910 --> 00:59:13,600
+before that you know he had read the
+
+1583
+00:59:17,160 --> 00:59:14,920
+book and he had given me a nice
+
+1584
+00:59:20,190 --> 00:59:17,170
+endorsement nice he was in Big Sur and
+
+1585
+00:59:21,690 --> 00:59:20,200
+he was showing a slot about the
+
+1586
+00:59:24,570 --> 00:59:21,700
+simulation I bought this isn't about my
+
+1587
+00:59:26,820 --> 00:59:24,580
+book I didn't even know this you know I
+
+1588
+00:59:28,440 --> 00:59:26,830
+wasn't there and so he was giving this
+
+1589
+00:59:29,280 --> 00:59:28,450
+presentation and they all decided to
+
+1590
+00:59:31,470 --> 00:59:29,290
+break for lunch
+
+1591
+00:59:33,030 --> 00:59:31,480
+and they went to the cafeteria and who
+
+1592
+00:59:34,650 --> 00:59:33,040
+was and he was talking about the matrix
+
+1593
+00:59:36,720 --> 00:59:34,660
+in the simulation and who was in the
+
+1594
+00:59:39,540 --> 00:59:36,730
+cafeteria but Laurence Fishburne he
+
+1595
+00:59:40,730 --> 00:59:39,550
+played Morpheus you know in the matrix
+
+1596
+00:59:44,250 --> 00:59:40,740
+and so that was a nice little
+
+1597
+00:59:45,900 --> 00:59:44,260
+synchronicity story that I heard about
+
+1598
+00:59:48,210 --> 00:59:45,910
+it from somebody else and then Jacque
+
+1599
+00:59:49,470 --> 00:59:48,220
+tell me about it later as well so it was
+
+1600
+00:59:50,940 --> 00:59:49,480
+pretty cool that's awesome yeah the
+
+1601
+00:59:52,440 --> 00:59:50,950
+thing I that slipped my mind there you
+
+1602
+00:59:56,070 --> 00:59:52,450
+kind of addressed it anyways but it was
+
+1603
+00:59:58,170 --> 00:59:56,080
+that it was you know what makes us think
+
+1604
+00:59:59,940 --> 00:59:58,180
+about a synchro or a simulation over the
+
+1605
+01:00:01,700 --> 00:59:59,950
+last few years is these stories that we
+
+1606
+01:00:04,660 --> 01:00:01,710
+hear of deep synchronicities or
+
+1607
+01:00:07,299 --> 01:00:04,670
+numerical coincidences that are
+
+1608
+01:00:09,579 --> 01:00:07,309
+so deep that they can't just be you know
+
+1609
+01:00:10,930 --> 01:00:09,589
+human they can't just be somebody making
+
+1610
+01:00:13,089 --> 01:00:10,940
+the stuff up you know we have those
+
+1611
+01:00:15,760 --> 01:00:13,099
+things with dates and the processional
+
+1612
+01:00:20,620 --> 01:00:15,770
+that's like this weird this weird sort
+
+1613
+01:00:22,120 --> 01:00:20,630
+of the processional numbers like 72 and
+
+1614
+01:00:23,410 --> 01:00:22,130
+you know there's the breakdown of all
+
+1615
+01:00:25,349 --> 01:00:23,420
+the numbers that are processional
+
+1616
+01:00:28,240 --> 01:00:25,359
+numbers with the precession of the
+
+1617
+01:00:30,490 --> 01:00:28,250
+equinoxes that - but even with dates and
+
+1618
+01:00:32,140 --> 01:00:30,500
+times and yeah oh yeah the processional
+
+1619
+01:00:34,089 --> 01:00:32,150
+numbers that seem to be baked into our
+
+1620
+01:00:35,980 --> 01:00:34,099
+fundamental reality I mean we're talking
+
+1621
+01:00:37,750 --> 01:00:35,990
+a couple shows ago about so if you go to
+
+1622
+01:00:38,980 --> 01:00:37,760
+another system that's experience in a
+
+1623
+01:00:41,650 --> 01:00:38,990
+different procession does it have
+
+1624
+01:00:43,329 --> 01:00:41,660
+different ground rules for reality it's
+
+1625
+01:00:44,859 --> 01:00:43,339
+like literally a different dimension so
+
+1626
+01:00:48,400 --> 01:00:44,869
+every solar system is a different
+
+1627
+01:00:50,349 --> 01:00:48,410
+dimension yeah it's well you know we in
+
+1628
+01:00:52,359 --> 01:00:50,359
+video games we refer to physics engines
+
+1629
+01:00:54,099 --> 01:00:52,369
+and every video game and they have a
+
+1630
+01:00:57,520 --> 01:00:54,109
+different set of rules right some you
+
+1631
+01:00:58,870 --> 01:00:57,530
+can fly some you know things are built a
+
+1632
+01:01:01,480 --> 01:00:58,880
+certain way
+
+1633
+01:01:03,069 --> 01:01:01,490
+getting to the 3d models and the
+
+1634
+01:01:04,390 --> 01:01:03,079
+mathematical constants but but I didn't
+
+1635
+01:01:05,349 --> 01:01:04,400
+want to come back to something you know
+
+1636
+01:01:07,359 --> 01:01:05,359
+we mentioned earlier which was the
+
+1637
+01:01:10,480 --> 01:01:07,369
+Mandela effect yeah and you know this
+
+1638
+01:01:12,069 --> 01:01:10,490
+idea of alternate timelines and so you
+
+1639
+01:01:13,450 --> 01:01:12,079
+know one of the the people that I met
+
+1640
+01:01:15,700 --> 01:01:13,460
+with when doing research for the book
+
+1641
+01:01:19,480 --> 01:01:15,710
+was the science fiction writer philip k
+
+1642
+01:01:21,430 --> 01:01:19,490
+dick his wife Tessa and you know he's
+
+1643
+01:01:23,500 --> 01:01:21,440
+his work is more popular now than ever
+
+1644
+01:01:25,809 --> 01:01:23,510
+and you know with Blade Runner he had
+
+1645
+01:01:27,970 --> 01:01:25,819
+this idea of androids and AI would cost
+
+1646
+01:01:30,339 --> 01:01:27,980
+memories and with the man in the high
+
+1647
+01:01:33,520 --> 01:01:30,349
+castle you know which is now a very
+
+1648
+01:01:35,319 --> 01:01:33,530
+popular show on Amazon he showed us this
+
+1649
+01:01:38,289 --> 01:01:35,329
+alternate reality which is based on his
+
+1650
+01:01:40,150 --> 01:01:38,299
+book in the 60s where Germany and Japan
+
+1651
+01:01:42,339 --> 01:01:40,160
+won world war two so what what Tesla
+
+1652
+01:01:45,609 --> 01:01:42,349
+told me was that he actually believed
+
+1653
+01:01:48,700 --> 01:01:45,619
+that that reality really happened that
+
+1654
+01:01:51,190 --> 01:01:48,710
+the Axis powers won the war and divided
+
+1655
+01:01:53,829 --> 01:01:51,200
+up America amongst him and he remembered
+
+1656
+01:01:55,960 --> 01:01:53,839
+those memories but then he encountered
+
+1657
+01:01:58,120 --> 01:01:55,970
+some beings that he says they were
+
+1658
+01:02:00,039 --> 01:01:58,130
+fiddling with the timeline and they
+
+1659
+01:02:02,920 --> 01:02:00,049
+didn't like where that timeline ended up
+
+1660
+01:02:04,780 --> 01:02:02,930
+so they rewound it and and we ended up
+
+1661
+01:02:07,329 --> 01:02:04,790
+in a timeline where the Allies won world
+
+1662
+01:02:10,150 --> 01:02:07,339
+war two you know and and you know
+
+1663
+01:02:11,589 --> 01:02:10,160
+there's big events like this but you
+
+1664
+01:02:13,180 --> 01:02:11,599
+know he he calles I came over the idea
+
+1665
+01:02:16,809 --> 01:02:13,190
+with little things that would change in
+
+1666
+01:02:18,370 --> 01:02:16,819
+his story the adjustment team which was
+
+1667
+01:02:21,040 --> 01:02:18,380
+made in a movie with Matt Damon
+
+1668
+01:02:23,050 --> 01:02:21,050
+Emily Blunt The Adjustment Bureau was
+
+1669
+01:02:24,880 --> 01:02:23,060
+all about you know they would freeze
+
+1670
+01:02:27,430 --> 01:02:24,890
+there's a team of people who are they
+
+1671
+01:02:28,870 --> 01:02:27,440
+didn't say they would freeze a certain
+
+1672
+01:02:30,970 --> 01:02:28,880
+like office building and they would
+
+1673
+01:02:32,170 --> 01:02:30,980
+change everybody's memories and they
+
+1674
+01:02:34,210 --> 01:02:32,180
+would change something about the world
+
+1675
+01:02:35,740 --> 01:02:34,220
+and adjust it and that this guy got a
+
+1676
+01:02:38,410 --> 01:02:35,750
+peek behind the curtain the main
+
+1677
+01:02:39,850 --> 01:02:38,420
+character in the story in the movie was
+
+1678
+01:02:41,890 --> 01:02:39,860
+a little bit different but he also got a
+
+1679
+01:02:42,940 --> 01:02:41,900
+peek behind the curtains he wasn't
+
+1680
+01:02:45,100 --> 01:02:42,950
+supposed to see that
+
+1681
+01:02:46,990 --> 01:02:45,110
+but he saw how things were changed and
+
+1682
+01:02:48,760 --> 01:02:47,000
+you know and so philip k dick he
+
+1683
+01:02:52,000 --> 01:02:48,770
+actually believed this is actually a
+
+1684
+01:02:53,860 --> 01:02:52,010
+computer-generated reality and sometimes
+
+1685
+01:02:56,410 --> 01:02:53,870
+when we experience feelings of deja vu
+
+1686
+01:02:58,540 --> 01:02:56,420
+or something is weird or memories that
+
+1687
+01:03:00,910 --> 01:02:58,550
+don't quite seem right that that's
+
+1688
+01:03:02,800 --> 01:03:00,920
+because we actually experienced that at
+
+1689
+01:03:05,290 --> 01:03:02,810
+another time line and that it was
+
+1690
+01:03:09,660 --> 01:03:05,300
+adjusted by those who are overseeing the
+
+1691
+01:03:13,300 --> 01:03:09,670
+simulation now who are those you know
+
+1692
+01:03:15,250 --> 01:03:13,310
+believed are the aliens are they future
+
+1693
+01:03:18,300 --> 01:03:15,260
+humans he believed they were actually
+
+1694
+01:03:21,640 --> 01:03:18,310
+future future beings from this planet
+
+1695
+01:03:23,530 --> 01:03:21,650
+who looked like aliens but who actually
+
+1696
+01:03:25,810 --> 01:03:23,540
+were going back and changing the
+
+1697
+01:03:27,460 --> 01:03:25,820
+timeline to change their own future you
+
+1698
+01:03:29,230 --> 01:03:27,470
+know which is another interesting theory
+
+1699
+01:03:31,090 --> 01:03:29,240
+yeah well the right oh there's that deep
+
+1700
+01:03:36,750 --> 01:03:31,100
+Mandela from America that's here slushed
+
+1701
+01:03:39,250 --> 01:03:36,760
+EP 256 for a chat with Tessa dick yes
+
+1702
+01:03:41,080 --> 01:03:39,260
+there's those Mandela's I mean Danny
+
+1703
+01:03:43,300 --> 01:03:41,090
+Danny from clouded games on talking
+
+1704
+01:03:45,250 --> 01:03:43,310
+about the Mandela how people are seeing
+
+1705
+01:03:47,650 --> 01:03:45,260
+it seeing the adjustment happen in the
+
+1706
+01:03:49,300 --> 01:03:47,660
+Mandela as well which I can't quite wrap
+
+1707
+01:03:51,550 --> 01:03:49,310
+my head around but that's interesting
+
+1708
+01:03:53,890 --> 01:03:51,560
+that it's not just a different memory
+
+1709
+01:03:55,510 --> 01:03:53,900
+from past but they're actually noticing
+
+1710
+01:03:57,690 --> 01:03:55,520
+that then coming back to it in the
+
+1711
+01:04:00,790 --> 01:03:57,700
+contemporary time and seeing it flip I
+
+1712
+01:04:09,030 --> 01:04:00,800
+think that's a flip I think yeah are
+
+1713
+01:04:13,210 --> 01:04:11,230
+certainly heard of the effect where you
+
+1714
+01:04:14,650 --> 01:04:13,220
+know I mean some of those things you
+
+1715
+01:04:16,390 --> 01:04:14,660
+talked about scientist and I spend time
+
+1716
+01:04:18,160 --> 01:04:16,400
+a lot with Lord scientists and I spend
+
+1717
+01:04:20,470 --> 01:04:18,170
+time with people that are you know in
+
+1718
+01:04:21,730 --> 01:04:20,480
+kind of these other worlds and you know
+
+1719
+01:04:24,550 --> 01:04:21,740
+some of those things I like the
+
+1720
+01:04:28,000 --> 01:04:24,560
+bernstein bears being spelled you know
+
+1721
+01:04:29,800 --> 01:04:28,010
+be ER en versus ber ed you know they're
+
+1722
+01:04:31,150 --> 01:04:29,810
+seem like honest mistakes but some of
+
+1723
+01:04:32,769 --> 01:04:31,160
+these bigger thing
+
+1724
+01:04:34,870 --> 01:04:32,779
+you know seem like they can't be
+
+1725
+01:04:36,460 --> 01:04:34,880
+explained away and you know it'd be
+
+1726
+01:04:38,680 --> 01:04:36,470
+interesting to see if there are people
+
+1727
+01:04:40,359 --> 01:04:38,690
+who have memories of both like like
+
+1728
+01:04:42,999 --> 01:04:40,369
+philip k dick had memories of both be
+
+1729
+01:04:44,920 --> 01:04:43,009
+the man in the high castle timeline and
+
+1730
+01:04:47,229 --> 01:04:44,930
+our timeline yeah all right other people
+
+1731
+01:04:49,900 --> 01:04:47,239
+who have memories of nelson mandela in
+
+1732
+01:04:51,120 --> 01:04:49,910
+both of those timelines you know and i
+
+1733
+01:04:54,099 --> 01:04:51,130
+think that that could be an interesting
+
+1734
+01:04:56,979 --> 01:04:54,109
+study and could give some interesting
+
+1735
+01:04:59,349 --> 01:04:56,989
+scientific facts you know behind behind
+
+1736
+01:05:01,960 --> 01:04:59,359
+this is in fact i'm still not sure who
+
+1737
+01:05:03,670 --> 01:05:01,970
+was just gonna say for some of us the
+
+1738
+01:05:05,650 --> 01:05:03,680
+perception with Project Paperclip and
+
+1739
+01:05:07,660 --> 01:05:05,660
+all the other Nazi scientists going to
+
+1740
+01:05:18,700 --> 01:05:07,670
+Russia and the stage maybe we did you
+
+1741
+01:05:21,130 --> 01:05:18,710
+know right yeah and then there was the
+
+1742
+01:05:22,450 --> 01:05:21,140
+guy I forget his name but you know he
+
+1743
+01:05:24,219 --> 01:05:22,460
+had a very elaborate story of how the
+
+1744
+01:05:27,190 --> 01:05:24,229
+Nazis actually won World War two but
+
+1745
+01:05:31,210 --> 01:05:27,200
+that let us think we won and so there
+
+1746
+01:05:33,759 --> 01:05:31,220
+was a that's Farrell isn't it Joseph P
+
+1747
+01:05:36,519 --> 01:05:33,769
+Farrell I don't remember it might be
+
+1748
+01:05:40,089 --> 01:05:36,529
+I'll tell you what if you read our buddy
+
+1749
+01:05:42,309 --> 01:05:40,099
+Carl Joseph DeMarcos novel okay that is
+
+1750
+01:05:45,519 --> 01:05:42,319
+a great little twist on the Nazis we're
+
+1751
+01:05:48,099 --> 01:05:45,529
+winning the war and it's got like nine
+
+1752
+01:05:55,420 --> 01:05:48,109
+eleven baked in there and and the Iraq
+
+1753
+01:05:57,519 --> 01:05:55,430
+war an anti shamanism flying around it's
+
+1754
+01:05:58,900 --> 01:05:57,529
+fantastic yeah email you the link when
+
+1755
+01:06:00,729 --> 01:05:58,910
+you email me that info you're talking
+
+1756
+01:06:04,239 --> 01:06:00,739
+about earlier I'll reply with Karl's
+
+1757
+01:06:06,219 --> 01:06:04,249
+book yeah it's a good one it's a good
+
+1758
+01:06:07,690 --> 01:06:06,229
+one so we're all over an hour did you
+
+1759
+01:06:10,209 --> 01:06:07,700
+want to we were gonna we said we might
+
+1760
+01:06:13,420 --> 01:06:10,219
+get back to the I think it's a fancy way
+
+1761
+01:06:14,859 --> 01:06:13,430
+of saying the observer effect right yeah
+
+1762
+01:06:17,950 --> 01:06:14,869
+so we can talk a little bit about that
+
+1763
+01:06:21,249 --> 01:06:17,960
+before we wrap up and you know so so in
+
+1764
+01:06:24,430 --> 01:06:21,259
+in quantum physics you know this idea of
+
+1765
+01:06:26,109 --> 01:06:24,440
+superposition which is used in quantum
+
+1766
+01:06:28,630 --> 01:06:26,119
+bits as well where you can have multiple
+
+1767
+01:06:30,940 --> 01:06:28,640
+possibilities or probabilities all came
+
+1768
+01:06:33,069 --> 01:06:30,950
+from what they had the double slit
+
+1769
+01:06:35,440 --> 01:06:33,079
+experiment which is this idea that if
+
+1770
+01:06:38,709 --> 01:06:35,450
+you shoot particles through slits a and
+
+1771
+01:06:40,599 --> 01:06:38,719
+B if it's a wave it'll show up as an
+
+1772
+01:06:42,339 --> 01:06:40,609
+interference pattern on the opposite
+
+1773
+01:06:44,290 --> 01:06:42,349
+side but if it's a particle each
+
+1774
+01:06:45,730 --> 01:06:44,300
+particle has to go through one or the
+
+1775
+01:06:48,090 --> 01:06:45,740
+they're slits they can't go through both
+
+1776
+01:06:51,070 --> 01:06:48,100
+and they found that it wasn't until
+
+1777
+01:06:53,560 --> 01:06:51,080
+someone actually observed the particle
+
+1778
+01:06:57,040 --> 01:06:53,570
+that it seemed to make a decision about
+
+1779
+01:06:58,480 --> 01:06:57,050
+going from a wave to a specific particle
+
+1780
+01:07:00,520 --> 01:06:58,490
+another way to think about it is you're
+
+1781
+01:07:02,680 --> 01:07:00,530
+in a movie theater and you got to sit in
+
+1782
+01:07:04,810 --> 01:07:02,690
+one of the seats but when the lights are
+
+1783
+01:07:06,700 --> 01:07:04,820
+dark there's a certain probability that
+
+1784
+01:07:08,530 --> 01:07:06,710
+you're in each one of the seats but then
+
+1785
+01:07:10,330 --> 01:07:08,540
+if you shine a light on a specific seat
+
+1786
+01:07:13,000 --> 01:07:10,340
+that's when you figure out if you're
+
+1787
+01:07:14,860 --> 01:07:13,010
+actually in that seat or not and so you
+
+1788
+01:07:17,980 --> 01:07:14,870
+know this is one one of the big
+
+1789
+01:07:19,900 --> 01:07:17,990
+mysteries in quantum physics is how does
+
+1790
+01:07:21,460 --> 01:07:19,910
+this work right and that's what they
+
+1791
+01:07:24,070 --> 01:07:21,470
+call the collapse of the probability
+
+1792
+01:07:27,610 --> 01:07:24,080
+wave and I think an even bigger question
+
+1793
+01:07:30,070 --> 01:07:27,620
+is why does it work that way right and
+
+1794
+01:07:31,330 --> 01:07:30,080
+in some cases they have an experiment
+
+1795
+01:07:33,820 --> 01:07:31,340
+that they called the delayed choice
+
+1796
+01:07:35,440 --> 01:07:33,830
+experiment where the particles go
+
+1797
+01:07:37,660 --> 01:07:35,450
+through one slit or the other and then
+
+1798
+01:07:39,400 --> 01:07:37,670
+it makes another choice down the road
+
+1799
+01:07:40,990 --> 01:07:39,410
+and they found that even if that
+
+1800
+01:07:43,990 --> 01:07:41,000
+particle goes a thousand miles to a
+
+1801
+01:07:46,840 --> 01:07:44,000
+satellite that it's not until it's
+
+1802
+01:07:48,520 --> 01:07:46,850
+observed that it decides whether it went
+
+1803
+01:07:51,370 --> 01:07:48,530
+through slit a or B now that's in the
+
+1804
+01:07:53,710 --> 01:07:51,380
+future so the future is influencing the
+
+1805
+01:07:55,240 --> 01:07:53,720
+past right and every version of the
+
+1806
+01:07:57,880 --> 01:07:55,250
+delayed choice experiment that's been
+
+1807
+01:08:00,160 --> 01:07:57,890
+done you know has actually confirmed
+
+1808
+01:08:01,540 --> 01:08:00,170
+that resultant and so people are
+
+1809
+01:08:03,760 --> 01:08:01,550
+scratching their heads and I think it
+
+1810
+01:08:05,830 --> 01:08:03,770
+was you know Niels Bohr who said you
+
+1811
+01:08:06,880 --> 01:08:05,840
+know if you're not amazed by quantum
+
+1812
+01:08:09,820 --> 01:08:06,890
+physics and you haven't really
+
+1813
+01:08:11,470 --> 01:08:09,830
+understand I understood it and Fineman
+
+1814
+01:08:13,120 --> 01:08:11,480
+himself you know said that you know
+
+1815
+01:08:16,599 --> 01:08:13,130
+there if you think you understand it you
+
+1816
+01:08:17,829 --> 01:08:16,609
+really don't because it's so bizarre now
+
+1817
+01:08:20,110 --> 01:08:17,839
+looking at this from the videogame
+
+1818
+01:08:22,690 --> 01:08:20,120
+perspective it actually makes more sense
+
+1819
+01:08:25,120 --> 01:08:22,700
+if you remember earlier I said that they
+
+1820
+01:08:27,640 --> 01:08:25,130
+could not render a fully 3d world like
+
+1821
+01:08:30,460 --> 01:08:27,650
+World of Warcraft in the 1980s you know
+
+1822
+01:08:32,800 --> 01:08:30,470
+on a Commodore 64 computer they didn't
+
+1823
+01:08:34,720 --> 01:08:32,810
+have enough processing power to have a
+
+1824
+01:08:37,270 --> 01:08:34,730
+fully rendered world and take all those
+
+1825
+01:08:39,820 --> 01:08:37,280
+pixels well it turns out the
+
+1826
+01:08:42,370 --> 01:08:39,830
+optimization technique that was built
+
+1827
+01:08:45,190 --> 01:08:42,380
+was rendered only that which is observed
+
+1828
+01:08:47,230 --> 01:08:45,200
+right so if you can't see behind a wall
+
+1829
+01:08:49,720 --> 01:08:47,240
+you don't have to render those pixels so
+
+1830
+01:08:52,960 --> 01:08:49,730
+only if there's a conscious observer in
+
+1831
+01:08:56,200 --> 01:08:52,970
+video games is it rendered on to your
+
+1832
+01:08:58,150 --> 01:08:56,210
+local computer and that's why we're able
+
+1833
+01:08:59,890 --> 01:08:58,160
+to do MMORPG is like and
+
+1834
+01:09:01,690 --> 01:08:59,900
+3d worlds like League of Legends or
+
+1835
+01:09:04,510 --> 01:09:01,700
+World of Warcraft so that's the same
+
+1836
+01:09:06,970 --> 01:09:04,520
+rule in quantum physics which is render
+
+1837
+01:09:09,130 --> 01:09:06,980
+that only that which is observed that's
+
+1838
+01:09:11,470 --> 01:09:09,140
+why I like this term render the world
+
+1839
+01:09:13,300 --> 01:09:11,480
+rather than physical world especially
+
+1840
+01:09:14,860 --> 01:09:13,310
+now that there's there's evidence that
+
+1841
+01:09:17,530 --> 01:09:14,870
+we may be rendering slightly different
+
+1842
+01:09:19,680 --> 01:09:17,540
+versions of it and so you know quantum
+
+1843
+01:09:22,240 --> 01:09:19,690
+indeterminacy doesn't make sense and
+
+1844
+01:09:24,670 --> 01:09:22,250
+turns out if you view it from the lens
+
+1845
+01:09:26,680 --> 01:09:24,680
+of the simulation hypothesis it makes a
+
+1846
+01:09:29,560 --> 01:09:26,690
+little more sense because it's all about
+
+1847
+01:09:32,470 --> 01:09:29,570
+optimization and that's how this entire
+
+1848
+01:09:35,230 --> 01:09:32,480
+you know very gigantic world right
+
+1849
+01:09:37,960 --> 01:09:35,240
+that's 15 billion light years yeah may
+
+1850
+01:09:39,550 --> 01:09:37,970
+actually be rendered through a set of
+
+1851
+01:09:42,070 --> 01:09:39,560
+rules like this and it may actually
+
+1852
+01:09:44,740 --> 01:09:42,080
+explain the very small and the very big
+
+1853
+01:09:45,850 --> 01:09:44,750
+which is something that you know physics
+
+1854
+01:09:47,740 --> 01:09:45,860
+has not been able to come up with
+
+1855
+01:09:49,450 --> 01:09:47,750
+explanations for well the idea of
+
+1856
+01:09:53,620 --> 01:09:49,460
+fractals is interesting to think about
+
+1857
+01:09:55,240 --> 01:09:53,630
+it as a compression tool I mean right
+
+1858
+01:09:56,680 --> 01:09:55,250
+because algorithmically you don't need
+
+1859
+01:09:58,270 --> 01:09:56,690
+to store all those things that's right
+
+1860
+01:10:01,660 --> 01:09:58,280
+we just need to create a smaller vision
+
+1861
+01:10:03,430 --> 01:10:01,670
+of it that we can expand later yeah
+
+1862
+01:10:07,420 --> 01:10:03,440
+exactly and that gets to so maybe the
+
+1863
+01:10:09,190 --> 01:10:07,430
+Big Bang was just the first like could
+
+1864
+01:10:10,690 --> 01:10:09,200
+be a first step on the computation of an
+
+1865
+01:10:13,180 --> 01:10:10,700
+algorithm like whether it's a fractal
+
+1866
+01:10:15,970 --> 01:10:13,190
+algorithm or another algorithm if you
+
+1867
+01:10:18,340 --> 01:10:15,980
+look at the biological world you know it
+
+1868
+01:10:22,870 --> 01:10:18,350
+works through like if you're gonna clone
+
+1869
+01:10:24,520 --> 01:10:22,880
+a person or an organism it doesn't
+
+1870
+01:10:26,890 --> 01:10:24,530
+happen at once you don't start with the
+
+1871
+01:10:28,630 --> 01:10:26,900
+pig and get a fully grown Pig right you
+
+1872
+01:10:34,180 --> 01:10:28,640
+have to go through the process of the
+
+1873
+01:10:37,150 --> 01:10:34,190
+cells DNA is the information but or a
+
+1874
+01:10:38,860 --> 01:10:37,160
+tree right it just doesn't spark up over
+
+1875
+01:10:41,860 --> 01:10:38,870
+a leaf doesn't spark up you know in an
+
+1876
+01:10:43,630 --> 01:10:41,870
+instant it happens over time and that's
+
+1877
+01:10:45,280 --> 01:10:43,640
+because of these algorithm that's where
+
+1878
+01:10:47,170 --> 01:10:45,290
+there's evidence of computation in
+
+1879
+01:10:49,150 --> 01:10:47,180
+nature you know some people say the
+
+1880
+01:10:50,320 --> 01:10:49,160
+simulation hypothesis in the scientific
+
+1881
+01:10:53,740 --> 01:10:50,330
+world they don't like it because it's
+
+1882
+01:10:56,350 --> 01:10:53,750
+unfalsifiable and by that they mean you
+
+1883
+01:10:58,210 --> 01:10:56,360
+can't prove that it's false and I said
+
+1884
+01:11:00,070 --> 01:10:58,220
+well that doesn't mean that you can't
+
+1885
+01:11:01,990 --> 01:11:00,080
+show there's evidence that it's true
+
+1886
+01:11:03,760 --> 01:11:02,000
+right just because you can't prove it's
+
+1887
+01:11:05,950 --> 01:11:03,770
+false it's like with meteorites there
+
+1888
+01:11:07,540 --> 01:11:05,960
+were many reports of rocks coming from
+
+1889
+01:11:10,060 --> 01:11:07,550
+the sky and scientists didn't believe
+
+1890
+01:11:11,359 --> 01:11:10,070
+them back in the 17th and 1800 you
+
+1891
+01:11:13,070 --> 01:11:11,369
+couldn't prove that that was
+
+1892
+01:11:14,689 --> 01:11:13,080
+true but you could find some evidence
+
+1893
+01:11:17,510 --> 01:11:14,699
+that it was true then they eventually
+
+1894
+01:11:19,609 --> 01:11:17,520
+did and now it's accepted and so I think
+
+1895
+01:11:21,830 --> 01:11:19,619
+that's some of these things fractal
+
+1896
+01:11:24,439 --> 01:11:21,840
+algorithms error correction codes
+
+1897
+01:11:27,290 --> 01:11:24,449
+quantum indeterminacy the delayed choice
+
+1898
+01:11:30,470 --> 01:11:27,300
+experiment quantum entanglement
+
+1899
+01:11:33,320 --> 01:11:30,480
+Wigner and Wigner's friends all of these
+
+1900
+01:11:36,979 --> 01:11:33,330
+are pointing us you know to and quantum
+
+1901
+01:11:39,709 --> 01:11:36,989
+qubits are evidence of information and
+
+1902
+01:11:41,959 --> 01:11:39,719
+computation being the structure of our
+
+1903
+01:11:43,850 --> 01:11:41,969
+physical world which leads us to believe
+
+1904
+01:11:45,709 --> 01:11:43,860
+that it's not a physical world which
+
+1905
+01:11:47,750 --> 01:11:45,719
+means it could be very much a simulated
+
+1906
+01:11:52,430 --> 01:11:47,760
+world when you think of that and so that
+
+1907
+01:11:56,899 --> 01:11:54,800
+I mean that 108 gets you the 108 moon
+
+1908
+01:11:59,359 --> 01:11:56,909
+distances and Sun distances and Brad
+
+1909
+01:12:02,120 --> 01:11:59,369
+just text me some more important is like
+
+1910
+01:12:04,760 --> 01:12:02,130
+earth diameter times 108 is the Sun
+
+1911
+01:12:06,680 --> 01:12:04,770
+diameter and it's also a sacred number
+
+1912
+01:12:08,930 --> 01:12:06,690
+108 s'long been considered a sacred
+
+1913
+01:12:10,280 --> 01:12:08,940
+number and Hinduism and yoga according
+
+1914
+01:12:12,290 --> 01:12:10,290
+to yogic tradition there are a hundred
+
+1915
+01:12:15,830 --> 01:12:12,300
+and eight pathos or sacred sites
+
+1916
+01:12:18,050 --> 01:12:15,840
+throughout India there's a hundred eight
+
+1917
+01:12:21,250 --> 01:12:18,060
+marma points a hundred eight sacred
+
+1918
+01:12:23,240 --> 01:12:21,260
+places of the body underneath chakras
+
+1919
+01:12:26,390 --> 01:12:23,250
+well you know in computer science we
+
+1920
+01:12:28,580 --> 01:12:26,400
+have this idea of seed numbers that are
+
+1921
+01:12:30,169 --> 01:12:28,590
+used to do things like generate random
+
+1922
+01:12:32,270 --> 01:12:30,179
+numbers the computers can't really
+
+1923
+01:12:34,760 --> 01:12:32,280
+generate random numbers so the
+
+1924
+01:12:36,589 --> 01:12:34,770
+programmers have to put in certain seeds
+
+1925
+01:12:38,720 --> 01:12:36,599
+as they call it and then those are used
+
+1926
+01:12:40,520 --> 01:12:38,730
+to generate everything else so it's very
+
+1927
+01:12:41,899 --> 01:12:40,530
+possible that as we uncover some of
+
+1928
+01:12:44,780 --> 01:12:41,909
+these numbers and we see them again and
+
+1929
+01:12:47,000 --> 01:12:44,790
+again whether it's pi or it's this type
+
+1930
+01:12:49,419 --> 01:12:47,010
+of a number that these are seen numbers
+
+1931
+01:12:52,220 --> 01:12:49,429
+that are being fed into our physical
+
+1932
+01:12:54,589 --> 01:12:52,230
+algorithms that generate the physical
+
+1933
+01:12:56,750 --> 01:12:54,599
+world around us and somehow these these
+
+1934
+01:12:58,879 --> 01:12:56,760
+guys have figured it out what those
+
+1935
+01:13:00,350 --> 01:12:58,889
+numbers are just like they were able to
+
+1936
+01:13:02,060 --> 01:13:00,360
+figure out downloadable consciousness
+
+1937
+01:13:04,879 --> 01:13:02,070
+I'm gonna see the life is sacred
+
+1938
+01:13:07,359 --> 01:13:04,889
+geometry there you go
+
+1939
+01:13:10,129 --> 01:13:07,369
+that may be what sacred geometry is yeah
+
+1940
+01:13:13,339 --> 01:13:10,139
+the seed of life but also the seed of a
+
+1941
+01:13:14,720 --> 01:13:13,349
+physical world yeah jeez well I think
+
+1942
+01:13:16,129 --> 01:13:14,730
+that was fantastic
+
+1943
+01:13:18,709 --> 01:13:16,139
+well before we go we got to get you to
+
+1944
+01:13:19,700 --> 01:13:18,719
+talk about your the bit movie Oh or what
+
+1945
+01:13:24,910 --> 01:13:19,710
+was the thing you were talking about
+
+1946
+01:13:28,690 --> 01:13:24,920
+yeah so big movie Oh which is bi t mo VI
+
+1947
+01:13:31,540 --> 01:13:28,700
+it moved out IO is a new website it's
+
+1948
+01:13:33,190 --> 01:13:31,550
+like a YouTube but it's for the
+
+1949
+01:13:34,780 --> 01:13:33,200
+paranormal community and then we have
+
+1950
+01:13:36,400 --> 01:13:34,790
+sci-fi and horror so we have certain
+
+1951
+01:13:38,770 --> 01:13:36,410
+genres that were focused on but more and
+
+1952
+01:13:40,990 --> 01:13:38,780
+more we're seeing censorship on places
+
+1953
+01:13:44,050 --> 01:13:41,000
+like YouTube particularly for some of
+
+1954
+01:13:45,970 --> 01:13:44,060
+this edgy content and you know you're
+
+1955
+01:13:48,120 --> 01:13:45,980
+seeing channels being demonetised and
+
+1956
+01:13:50,380 --> 01:13:48,130
+you're seeing you know lots of
+
+1957
+01:13:52,210 --> 01:13:50,390
+censorship on Facebook elsewhere and so
+
+1958
+01:13:55,030 --> 01:13:52,220
+it's kind of a combination of YouTube
+
+1959
+01:13:57,250 --> 01:13:55,040
+with Netflix with a patreon where you
+
+1960
+01:13:59,980 --> 01:13:57,260
+can support your favorite content
+
+1961
+01:14:01,630 --> 01:13:59,990
+creators and the whole thing is gamified
+
+1962
+01:14:04,420 --> 01:14:01,640
+so it's a freemium model you know I come
+
+1963
+01:14:05,800 --> 01:14:04,430
+out of the gaming world and the idea is
+
+1964
+01:14:07,390 --> 01:14:05,810
+you can have virtual currency you can
+
+1965
+01:14:09,310 --> 01:14:07,400
+watch videos and earn points and then
+
+1966
+01:14:12,250 --> 01:14:09,320
+you can use those points to pay for
+
+1967
+01:14:13,960 --> 01:14:12,260
+movies but also to tip a gift your
+
+1968
+01:14:15,880 --> 01:14:13,970
+favorite content creators and so we got
+
+1969
+01:14:19,840 --> 01:14:15,890
+a lot of folks you know from the UFO
+
+1970
+01:14:21,520 --> 01:14:19,850
+paranormal world go there yeah so we'd
+
+1971
+01:14:23,740 --> 01:14:21,530
+love to see grow America on there oh
+
+1972
+01:14:25,360 --> 01:14:23,750
+yeah for sure that's fantastic we're
+
+1973
+01:14:26,950 --> 01:14:25,370
+waiting for something like that I mean
+
+1974
+01:14:29,800 --> 01:14:26,960
+we are you gonna are you gonna accept
+
+1975
+01:14:35,590 --> 01:14:29,810
+Libra when it comes around yeah so
+
+1976
+01:14:36,400 --> 01:14:35,600
+there's a cryptocurrency there's a
+
+1977
+01:14:38,320 --> 01:14:36,410
+cryptocurrency
+
+1978
+01:14:40,600 --> 01:14:38,330
+you know element to it yeah which means
+
+1979
+01:14:43,270 --> 01:14:40,610
+you can have a distributed currency even
+
+1980
+01:14:44,650 --> 01:14:43,280
+now you pay what ether so you can get
+
+1981
+01:14:47,560 --> 01:14:44,660
+around you know having to pay using
+
+1982
+01:14:49,750 --> 01:14:47,570
+credit cards etc oh that's our site
+
+1983
+01:14:51,720 --> 01:14:49,760
+already so yeah that's great I mean
+
+1984
+01:14:55,120 --> 01:14:51,730
+we've been talking about a way to just
+
+1985
+01:14:56,410 --> 01:14:55,130
+micro payment or tip tip shows and tip
+
+1986
+01:14:58,090 --> 01:14:56,420
+things here you know instead of going
+
+1987
+01:14:59,680 --> 01:14:58,100
+through the traditional you know what
+
+1988
+01:15:02,050 --> 01:14:59,690
+else is happening is PayPal and you know
+
+1989
+01:15:03,460 --> 01:15:02,060
+these problems with patreon as well so
+
+1990
+01:15:05,110 --> 01:15:03,470
+at least that gives people another way
+
+1991
+01:15:07,030 --> 01:15:05,120
+to support their their favorite content
+
+1992
+01:15:09,580 --> 01:15:07,040
+without going through that I can't be
+
+1993
+01:15:13,450 --> 01:15:09,590
+just as a cryptocurrency I know I've
+
+1994
+01:15:15,640 --> 01:15:13,460
+lost it all currency is safe because
+
+1995
+01:15:19,720 --> 01:15:15,650
+I've forgotten the password so Jordan
+
+1996
+01:15:21,190 --> 01:15:19,730
+body The Big Bang Theory episode where
+
+1997
+01:15:23,500 --> 01:15:21,200
+they had mined a bunch of Bitcoin and
+
+1998
+01:15:28,390 --> 01:15:23,510
+they were trying to find that with that
+
+1999
+01:15:31,330 --> 01:15:28,400
+laptop and run bit cliff McAfee's right
+
+2000
+01:15:33,280 --> 01:15:31,340
+I don't know if he's right or not but he
+
+2001
+01:15:38,580 --> 01:15:33,290
+says bitcoins go into a million so I'm
+
+2002
+01:15:41,609 --> 01:15:38,590
+gonna end up having sent some fella
+
+2003
+01:15:43,080 --> 01:15:41,619
+a half a million dollars Wow I thought
+
+2004
+01:15:46,200 --> 01:15:43,090
+there was only a hundred and ten at the
+
+2005
+01:15:49,049 --> 01:15:46,210
+time davin million it was only honor it
+
+2006
+01:15:51,240 --> 01:15:49,059
+was only 110 at the time that's when I
+
+2007
+01:15:52,919 --> 01:15:51,250
+started Bitcoin I used to go to downtown
+
+2008
+01:15:54,299 --> 01:15:52,929
+on view and pull out a hundred dollars
+
+2009
+01:15:56,220 --> 01:15:54,309
+from Bank of America and give it to
+
+2010
+01:15:59,100 --> 01:15:56,230
+somebody they would give me one Bitcoin
+
+2011
+01:16:01,229 --> 01:15:59,110
+on my on my phone so that was back in
+
+2012
+01:16:03,629 --> 01:16:01,239
+2013 but it's been through a lot of ups
+
+2013
+01:16:04,589 --> 01:16:03,639
+and downs since that I try not to think
+
+2014
+01:16:08,939 --> 01:16:04,599
+about it anymore
+
+2015
+01:16:10,680 --> 01:16:08,949
+Ivan III email I sent it to the wrong
+
+2016
+01:16:12,000 --> 01:16:10,690
+address and I emailed but he knows like
+
+2017
+01:16:14,939 --> 01:16:12,010
+dude I accidentally sent you those
+
+2018
+01:16:16,620 --> 01:16:14,949
+bitcoins and he's like no he didn't so
+
+2019
+01:16:19,919 --> 01:16:16,630
+then I said I'm a screenshot of it and I
+
+2020
+01:16:22,140 --> 01:16:19,929
+just blocked me I had the same problem
+
+2021
+01:16:24,080 --> 01:16:22,150
+with PayPal where some guide that I had
+
+2022
+01:16:26,490 --> 01:16:24,090
+paid for Bitcoin claimed I never paid
+
+2023
+01:16:29,129 --> 01:16:26,500
+you know that he had paid me for the
+
+2024
+01:16:30,569 --> 01:16:29,139
+Bitcoin he got PayPal to basically take
+
+2025
+01:16:32,609 --> 01:16:30,579
+back his money but I had already sent
+
+2026
+01:16:34,680 --> 01:16:32,619
+him the Bitcoin and so basically I got
+
+2027
+01:16:36,120 --> 01:16:34,690
+screwed from those you know a couple of
+
+2028
+01:16:37,950 --> 01:16:36,130
+Bitcoin that I that I had sold him at
+
+2029
+01:16:39,299 --> 01:16:37,960
+that point in time so there is you know
+
+2030
+01:16:41,430 --> 01:16:39,309
+some some issues with that
+
+2031
+01:16:43,229 --> 01:16:41,440
+I mean [\h__\h] yeah but it's all your
+
+2032
+01:16:45,390 --> 01:16:43,239
+home fault that's the thing right that's
+
+2033
+01:16:50,100 --> 01:16:45,400
+what Macau he said well he's like you
+
+2034
+01:16:51,209 --> 01:16:50,110
+got to be able to not not you gotta be
+
+2035
+01:16:53,609 --> 01:16:51,219
+able to handle your [\h__\h] he's like
+
+2036
+01:16:56,069 --> 01:16:53,619
+that's the thing about freedom he say
+
+2037
+01:16:58,229 --> 01:16:56,079
+you're responsible for yourself there
+
+2038
+01:17:00,779 --> 01:16:58,239
+there are ways to have cryptocurrency
+
+2039
+01:17:02,399 --> 01:17:00,789
+without having to necessarily have all
+
+2040
+01:17:04,770 --> 01:17:02,409
+the private keys and remember everything
+
+2041
+01:17:07,229 --> 01:17:04,780
+and that's you know within telegram or
+
+2042
+01:17:08,790 --> 01:17:07,239
+discord mmm there's another company I'm
+
+2043
+01:17:11,850 --> 01:17:08,800
+an investor in them so full disclosure
+
+2044
+01:17:13,950 --> 01:17:11,860
+called button wallet and within telegram
+
+2045
+01:17:16,200 --> 01:17:13,960
+you can send cryptocurrency from one guy
+
+2046
+01:17:18,029 --> 01:17:16,210
+to another by using their username and
+
+2047
+01:17:21,000 --> 01:17:18,039
+same with discord eventually they're
+
+2048
+01:17:23,609 --> 01:17:21,010
+gonna be able to do that as well yeah
+
+2049
+01:17:25,589 --> 01:17:23,619
+yeah so so that then you know we think
+
+2050
+01:17:27,060 --> 01:17:25,599
+it'll get better so it's not so hard for
+
+2051
+01:17:29,129 --> 01:17:27,070
+people to use eventually and with mid
+
+2052
+01:17:30,899 --> 01:17:29,139
+movie oh that's the idea is that you
+
+2053
+01:17:33,029 --> 01:17:30,909
+know we're sort of against censorship
+
+2054
+01:17:35,040 --> 01:17:33,039
+and sends too much centralized control
+
+2055
+01:17:37,229 --> 01:17:35,050
+and so we wanted a cryptocurrency way to
+
+2056
+01:17:38,430 --> 01:17:37,239
+do micro payments but you can also still
+
+2057
+01:17:40,410 --> 01:17:38,440
+just use your credit card which is what
+
+2058
+01:17:42,720 --> 01:17:40,420
+most people are using now yeah but you
+
+2059
+01:17:45,240 --> 01:17:42,730
+can buy the movie bits and you can pay a
+
+2060
+01:17:46,890 --> 01:17:45,250
+contact rating given by 49 cents or you
+
+2061
+01:17:49,350 --> 01:17:46,900
+can buy a virtual gift which is worth
+
+2062
+01:17:51,479 --> 01:17:49,360
+$10 you know you can you you can use
+
+2063
+01:17:52,439 --> 01:17:51,489
+that to tip that your favorite creators
+
+2064
+01:17:54,180 --> 01:17:52,449
+and support your
+
+2065
+01:17:56,310 --> 01:17:54,190
+that was him that's so did you say
+
+2066
+01:17:59,160 --> 01:17:56,320
+you're part of discord as well yep
+
+2067
+01:18:02,220 --> 01:17:59,170
+I was an early investor in discord I
+
+2068
+01:18:03,990 --> 01:18:02,230
+know the founder Jason Citroen back you
+
+2069
+01:18:06,870 --> 01:18:04,000
+know when he was just a game company so
+
+2070
+01:18:08,790 --> 01:18:06,880
+we've got a night remember oh there you
+
+2071
+01:18:10,500 --> 01:18:08,800
+go yeah so just tell your buddies there
+
+2072
+01:18:12,570 --> 01:18:10,510
+to let the grime Erica server B we're
+
+2073
+01:18:14,610 --> 01:18:12,580
+good people there's some sketchy [\h__\h] in
+
+2074
+01:18:21,600 --> 01:18:14,620
+there once in a while but overall or
+
+2075
+01:18:23,580 --> 01:18:21,610
+pretty well behaved I mean we got an in
+
+2076
+01:18:25,709 --> 01:18:23,590
+at zoom now - shameless is working at
+
+2077
+01:18:28,770 --> 01:18:25,719
+zoom so he's working on compañera guys
+
+2078
+01:18:30,390 --> 01:18:28,780
+any other is infiltrating any other
+
+2079
+01:18:32,910 --> 01:18:30,400
+links we should simulate or anything
+
+2080
+01:18:33,570 --> 01:18:32,920
+like that for your put your website in
+
+2081
+01:18:35,550 --> 01:18:33,580
+their Twitter
+
+2082
+01:18:38,640 --> 01:18:35,560
+put his Twitter yes my website is you
+
+2083
+01:18:39,810 --> 01:18:38,650
+know Zen entrepreneur calm and people
+
+2084
+01:18:42,419 --> 01:18:39,820
+can learn more about the book there or
+
+2085
+01:18:43,470 --> 01:18:42,429
+they can get it on Amazon or you know at
+
+2086
+01:18:45,990 --> 01:18:43,480
+their local bookstore I'm a big
+
+2087
+01:18:47,640 --> 01:18:46,000
+supporter of local bookstores so you
+
+2088
+01:18:50,790 --> 01:18:47,650
+know go to your local Barnes & Noble and
+
+2089
+01:18:53,040 --> 01:18:50,800
+go over it there as well thanks right
+
+2090
+01:18:54,689 --> 01:18:53,050
+well if you want to join the chats rizz
+
+2091
+01:18:55,979 --> 01:18:54,699
+it's Graham Erica dot say slash chats
+
+2092
+01:18:58,709 --> 01:18:55,989
+we'd love to have you will give you a
+
+2093
+01:19:01,439 --> 01:18:58,719
+special color and everything sure and
+
+2094
+01:19:03,000 --> 01:19:01,449
+and come back anytime honestly this has
+
+2095
+01:19:05,610 --> 01:19:03,010
+been a blast yeah it's been really fun
+
+2096
+01:19:07,320 --> 01:19:05,620
+thanks yes a lot of fun thanks for
+
+2097
+01:19:09,560 --> 01:19:07,330
+having a look forward to being on again
+
+2098
+01:19:15,150 --> 01:19:09,570
+sometime awesome enjoy the rest your day
+
+2099
+01:19:18,570 --> 01:19:15,160
+okay yep bye bye and that was a chat
+
+2100
+01:19:21,000 --> 01:19:18,580
+with rizz ones were burger would you
+
+2101
+01:19:25,800 --> 01:19:21,010
+think buddy great yeah it's one of my
+
+2102
+01:19:27,419 --> 01:19:25,810
+favorites one of my favorites Dunlop
+
+2103
+01:19:28,890 --> 01:19:27,429
+sometimes when you read a book it's hard
+
+2104
+01:19:31,080 --> 01:19:28,900
+to know what what the conversations
+
+2105
+01:19:33,510 --> 01:19:31,090
+gonna be like you know the book solido
+
+2106
+01:19:35,370 --> 01:19:33,520
+but this was this was very entertaining
+
+2107
+01:19:37,050 --> 01:19:35,380
+and interesting more stuff kind of
+
+2108
+01:19:39,620 --> 01:19:37,060
+clicked with me and yeah it was good I
+
+2109
+01:19:42,270 --> 01:19:39,630
+like I can tell when stuff's clicking
+
+2110
+01:19:43,890 --> 01:19:42,280
+good I can see it click I can almost
+
+2111
+01:19:48,990 --> 01:19:43,900
+hear it sometimes I want to get him to
+
+2112
+01:19:52,290 --> 01:19:49,000
+try my sisters are you oh I'm sure it's
+
+2113
+01:19:54,810 --> 01:19:52,300
+a possibility so tells me that good
+
+2114
+01:19:56,970 --> 01:19:54,820
+because it's really immersive to be
+
+2115
+01:19:59,250 --> 01:19:56,980
+welcome Erica is we just end up being
+
+2116
+01:20:01,650 --> 01:19:59,260
+friends is all I guess so I'm sure we'll
+
+2117
+01:20:04,089 --> 01:20:01,660
+be able to well join his platform we'll
+
+2118
+01:20:06,490 --> 01:20:04,099
+get him to check out your sister's games
+
+2119
+01:20:08,379 --> 01:20:06,500
+and we'll have him on the show again I
+
+2120
+01:20:10,359 --> 01:20:08,389
+was fantastic I wasn't sure what to
+
+2121
+01:20:12,370 --> 01:20:10,369
+expect with the MIT you know you don't
+
+2122
+01:20:14,260 --> 01:20:12,380
+really know I didn't read the book so
+
+2123
+01:20:16,060 --> 01:20:14,270
+you know I go into these things blind
+
+2124
+01:20:19,330 --> 01:20:16,070
+but [\h__\h] you know some people you just
+
+2125
+01:20:21,430 --> 01:20:19,340
+have a great time oh yeah I forgot or I
+
+2126
+01:20:23,770 --> 01:20:21,440
+didn't realize how much he was into the
+
+2127
+01:20:26,709 --> 01:20:23,780
+stuff we are too I guess he talked about
+
+2128
+01:20:30,010 --> 01:20:26,719
+that we've had on and UFOs and NDEs and
+
+2129
+01:20:32,649 --> 01:20:30,020
+paranormal chats loved it we got 30 40
+
+2130
+01:20:34,300 --> 01:20:32,659
+bucks and super chats right YouTube
+
+2131
+01:20:36,939 --> 01:20:34,310
+descriptions are good to go for another
+
+2132
+01:20:39,490 --> 01:20:36,949
+couple months buddy
+
+2133
+01:20:42,370 --> 01:20:39,500
+seriously though super chats do help it
+
+2134
+01:20:44,760 --> 01:20:42,380
+helps us it gives us incentive for going
+
+2135
+01:20:48,010 --> 01:20:44,770
+live because we really don't have one
+
+2136
+01:20:52,120 --> 01:20:48,020
+it's just a lot more pressure a lot more
+
+2137
+01:20:54,520 --> 01:20:52,130
+work we know you guys are watching us we
+
+2138
+01:20:56,319 --> 01:20:54,530
+don't want to be live but then we see a
+
+2139
+01:20:57,910 --> 01:20:56,329
+super check comes through and it cheers
+
+2140
+01:20:59,620 --> 01:20:57,920
+us up and it makes it kind of worth it
+
+2141
+01:21:01,359 --> 01:20:59,630
+so you get the super chat that helps
+
+2142
+01:21:03,310 --> 01:21:01,369
+with the live thing of course Grammy
+
+2143
+01:21:06,609 --> 01:21:03,320
+record CA slash support which what helps
+
+2144
+01:21:09,310 --> 01:21:06,619
+us keep uncensored and makes us
+
+2145
+01:21:12,339 --> 01:21:09,320
+unaffected by YouTube D monetization z'
+
+2146
+01:21:13,990 --> 01:21:12,349
+and things like that so as long as you
+
+2147
+01:21:15,819 --> 01:21:14,000
+guys continue to pay us which you which
+
+2148
+01:21:17,169 --> 01:21:15,829
+at least one out of a hundred of you do
+
+2149
+01:21:19,030 --> 01:21:17,179
+we're trying to get that number up to
+
+2150
+01:21:20,560 --> 01:21:19,040
+two out of a hundred it's at least did
+
+2151
+01:21:22,959 --> 01:21:20,570
+it break that one percent I think we're
+
+2152
+01:21:25,780 --> 01:21:22,969
+at about 1% if I add up all the
+
+2153
+01:21:28,089 --> 01:21:25,790
+platforms were closing in on 1% I think
+
+2154
+01:21:29,260 --> 01:21:28,099
+we've got I mean we use you know you
+
+2155
+01:21:31,030 --> 01:21:29,270
+know what I'll do you know at work we're
+
+2156
+01:21:33,459 --> 01:21:31,040
+closing in on almost 500 supporters
+
+2157
+01:21:35,770 --> 01:21:33,469
+that's which I think across the board is
+
+2158
+01:21:39,030 --> 01:21:35,780
+probably around 1% yeah that's good so
+
+2159
+01:21:41,319 --> 01:21:39,040
+there you go let's go for two ah
+
+2160
+01:21:43,229 --> 01:21:41,329
+let's go for two percent I mean we've
+
+2161
+01:21:45,700 --> 01:21:43,239
+done the thing we've doubled our value
+
+2162
+01:21:47,709 --> 01:21:45,710
+now we're asking you guys to double your
+
+2163
+01:21:51,040 --> 01:21:47,719
+value grandmary could not see a slash
+
+2164
+01:21:53,410 --> 01:21:51,050
+support I'll tell you what sign up for
+
+2165
+01:21:55,990 --> 01:21:53,420
+we're trying to get to 200 patrons by
+
+2166
+01:21:57,609 --> 01:21:56,000
+the end of July but if you want to do
+
+2167
+01:21:59,140 --> 01:21:57,619
+PayPal or something like that instead
+
+2168
+01:22:00,850 --> 01:21:59,150
+I'll count those too you know we just
+
+2169
+01:22:02,740 --> 01:22:00,860
+want more support we want why did you
+
+2170
+01:22:05,710 --> 01:22:02,750
+make it patrons to beginner because it
+
+2171
+01:22:08,900 --> 01:22:05,720
+was easier to count
+
+2172
+01:22:10,280 --> 01:22:08,910
+full disclosure just gives you an actual
+
+2173
+01:22:13,310 --> 01:22:10,290
+number easier
+
+2174
+01:22:14,960 --> 01:22:13,320
+yeah but PayPal actually takes a less
+
+2175
+01:22:17,210 --> 01:22:14,970
+percentage but I mean we're just going
+
+2176
+01:22:18,620 --> 01:22:17,220
+for more supporters so honestly you know
+
+2177
+01:22:20,630 --> 01:22:18,630
+we're trying this thing out we're seeing
+
+2178
+01:22:22,700 --> 01:22:20,640
+if the extra work well well we can get
+
+2179
+01:22:24,590 --> 01:22:22,710
+you know a few of the ninety-nine out of
+
+2180
+01:22:27,350 --> 01:22:24,600
+a hundred of you that won't support the
+
+2181
+01:22:29,240 --> 01:22:27,360
+show to say hey I will support the show
+
+2182
+01:22:30,830 --> 01:22:29,250
+for a couple bucks a month and and if
+
+2183
+01:22:32,360 --> 01:22:30,840
+enough you do that then we'll feel a
+
+2184
+01:22:33,800 --> 01:22:32,370
+little more appreciated it looks like a
+
+2185
+01:22:36,500 --> 01:22:33,810
+worth our time to spend twice as much
+
+2186
+01:22:39,170 --> 01:22:36,510
+time in the studio recording content
+
+2187
+01:22:40,640 --> 01:22:39,180
+because it's it's uh it's fun we don't
+
+2188
+01:22:43,160 --> 01:22:40,650
+mind doing it it is a lot of work it
+
+2189
+01:22:46,430 --> 01:22:43,170
+takes a set of our family lives and
+
+2190
+01:22:48,230 --> 01:22:46,440
+everything else and and we're trying to
+
+2191
+01:22:49,580 --> 01:22:48,240
+take this thing to the next level and we
+
+2192
+01:22:51,890 --> 01:22:49,590
+honestly we can't do that without
+
+2193
+01:22:53,810 --> 01:22:51,900
+support we're kind of teetering between
+
+2194
+01:22:55,430 --> 01:22:53,820
+two worlds here so Graham Erica dot CSR
+
+2195
+01:22:58,010 --> 01:22:55,440
+support help us
+
+2196
+01:23:00,320 --> 01:22:58,020
+dip into one dimension anything else
+
+2197
+01:23:04,540 --> 01:23:00,330
+that's it said all right guys thanks for
+
+2198
+01:23:11,570 --> 01:23:10,010
+live people store thanks for joining us
+
+2199
+01:23:15,080 --> 01:23:11,580
+that would have been fun live he's a
+
+2200
+01:23:16,820 --> 01:23:15,090
+great speaker how articulate he was like
+
+2201
+01:23:20,060 --> 01:23:16,830
+I just I didn't expect it to be that
+
+2202
+01:23:27,110 --> 01:23:20,070
+awesome yeah I was a given I thoroughly
+
+2203
+01:23:28,490 --> 01:23:27,120
+enjoyed that that was a good chat
+
+2204
+01:23:30,230 --> 01:23:28,500
+there's like I say I wasn't I wasn't
+
+2205
+01:23:34,970 --> 01:23:30,240
+sure what to expect with Riz but he can
+
+2206
+01:23:37,820 --> 01:23:34,980
+come back any time fun chat he's having
+
+2207
+01:23:38,930 --> 01:23:37,830
+fun analyze get people laughing and a
+
+2208
+01:23:40,700 --> 01:23:38,940
+bunch of people in a live chat again
+
+2209
+01:23:42,590 --> 01:23:40,710
+thanks for coming guys tell your friends
+
+2210
+01:23:44,149 --> 01:23:42,600
+I guess we'll be back in probably like
+
+2211
+01:23:45,979 --> 01:23:44,159
+half an hour
+
+2212
+01:23:47,689 --> 01:23:45,989
+for what intros and stuff might as well
+
+2213
+01:23:50,000 --> 01:23:47,699
+do two intro see I don't know exactly
+
+2214
+01:23:52,879 --> 01:23:50,010
+what I'm gonna be but soon we got about
+
+2215
+01:23:54,739 --> 01:23:52,889
+three hours in the void tonight at 10
+
+2216
+01:23:56,149 --> 01:23:54,749
+p.m. so three hours for now when are we
+
+2217
+01:23:59,000 --> 01:23:56,159
+gonna livestream that maybe we should
+
+2218
+01:24:01,009 --> 01:23:59,010
+yeah so what we will probably be life -
+
+2219
+01:24:02,959 --> 01:24:01,019
+like [\h__\h] for another like five hours
+
+2220
+01:24:05,719 --> 01:24:02,969
+but we're gonna take like a half an hour
+
+2221
+01:24:07,489 --> 01:24:05,729
+an hour break so hit the bell so you get
+
+2222
+01:24:09,589 --> 01:24:07,499
+the alert because we'll be back
+
+2223
+01:24:12,259 --> 01:24:09,599
+sometimes between a half an hour and an
+
+2224
+01:24:16,279 --> 01:24:12,269
+hour we're gonna take some time and do a
