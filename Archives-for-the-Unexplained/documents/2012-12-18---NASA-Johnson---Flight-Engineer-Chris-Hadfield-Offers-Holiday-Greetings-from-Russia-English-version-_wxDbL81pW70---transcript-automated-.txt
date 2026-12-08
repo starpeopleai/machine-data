@@ -1,15 +1,23 @@
-{"schema": "ufo-files-archive-ocr/v1", "engine": "source-text-extraction/v4", "engine_mode": "embedded-text", "source_file": "Archives-for-the-Unexplained/documents/2012-12-18---NASA-Johnson---Flight-Engineer-Chris-Hadfield-Offers-Holiday-Greetings-from-Russia-English-version-_wxDbL81pW70---transcript-automated-.pdf", "source_sha256": "435761068a9a7e4e888eda7e032038c7888742d4e603323a86478328bad9cdfc", "source_bytes": 74455, "source_mtime": 1790779612, "source_mtime_ns": 1790779612454252478, "source_ctime_ns": 1790779612493725804, "source_hash_basis": "archived-file", "created_utc": "2026-10-26T21:32:54.289832+00:00"}
+{"collection": "UFO Files Data Archive", "created_utc": "2026-12-08T16:25:38Z", "dpi": 600, "engine": "mac-m3-imagemagick-tesseract-vision-ocr", "engine_mode": "ocr", "lang": "eng", "pages": 2, "preprocessing": "imagemagick target 600dpi (oversized page boxes bounded to 40 megapixels and 9000 pixels per edge): plain gray/auto-orient plus deskew/normalize/contrast/threshold variants; scored Apple Vision OCR and tesseract psm candidates", "schema": "ufo-files-archive-ocr/v1", "source_bytes": 74455, "source_ctime_ns": 1796686782619589456, "source_file": "Archives-for-the-Unexplained/documents/2012-12-18---NASA-Johnson---Flight-Engineer-Chris-Hadfield-Offers-Holiday-Greetings-from-Russia-English-version-_wxDbL81pW70---transcript-automated-.pdf", "source_mtime_ns": 1796686781861062048, "source_rel": "Archives-for-the-Unexplained/documents/2012-12-18---NASA-Johnson---Flight-Engineer-Chris-Hadfield-Offers-Holiday-Greetings-from-Russia-English-version-_wxDbL81pW70---transcript-automated-.pdf", "source_sha256": "435761068a9a7e4e888eda7e032038c7888742d4e603323a86478328bad9cdfc"}
 
-1
+===== PAGE 1 =====
+{"alpha_words": 0, "chars": 1, "method": "ocr", "note": "low-confidence/possibly image-only page", "page": 1, "variant": "plain-vision"}
+
+
+===== PAGE 2 =====
+{"alpha_words": 39, "chars": 466, "method": "ocr", "page": 2, "variant": "plain-psm3"}
+{
 00:00:00,826 --> 00:00:02,226
 Hi! I'm Chris Hadfield,
 
 2
+
 00:00:02,226 --> 00:00:05,226
 astronaut with the Canadian
 Space Agency and flight engineer
 
 3
+
 00:00:05,226 --> 00:00:07,846
 on the International Space
 Station Expedition 34,
@@ -17,6 +25,7 @@ Station Expedition 34,
 4
 00:00:08,376 --> 00:00:10,686
 wishing everyone the
+
 merriest of holidays
 
 5
@@ -24,6 +33,7 @@ merriest of holidays
 and a Happy New Year.Hello!
 
 6
+
 00:00:11,566 --> 00:00:19,786
 This is Tom Marshburn, astronaut
 from NASA, flight engineer
