@@ -1,7 +1,7 @@
 {
-  "created_at": "2026-09-04T10:01:38Z",
-  "input_segments": 311,
-  "kept_segments": 311,
+  "created_at": "2026-12-08T00:02:19Z",
+  "input_segments": 292,
+  "kept_segments": 290,
   "removed_repeated_filler_segments": 0,
   "long_gaps": [
     {
@@ -15,64 +15,84 @@
       "duration_ms": 31780
     },
     {
-      "start": 258240,
-      "end": 287960,
-      "duration_ms": 29720
+      "start": 349180,
+      "end": 379360,
+      "duration_ms": 30180
     },
     {
-      "start": 329780,
-      "end": 358900,
-      "duration_ms": 29120
+      "start": 452240,
+      "end": 482240,
+      "duration_ms": 30000
     },
     {
-      "start": 501980,
-      "end": 519160,
-      "duration_ms": 17180
+      "start": 501320,
+      "end": 519300,
+      "duration_ms": 17980
     },
     {
-      "start": 550680,
-      "end": 616760,
-      "duration_ms": 66080
+      "start": 550780,
+      "end": 580780,
+      "duration_ms": 30000
+    },
+    {
+      "start": 787620,
+      "end": 799740,
+      "duration_ms": 12120
     },
     {
       "start": 966360,
-      "end": 1027980,
-      "duration_ms": 61620
+      "end": 1027960,
+      "duration_ms": 61600
     },
     {
       "start": 1051880,
-      "end": 1083120,
-      "duration_ms": 31240
+      "end": 1083080,
+      "duration_ms": 31200
     },
     {
-      "start": 1435120,
-      "end": 1447680,
-      "duration_ms": 12560
+      "start": 1279340,
+      "end": 1310340,
+      "duration_ms": 31000
     },
     {
-      "start": 1454780,
-      "end": 1484820,
-      "duration_ms": 30040
+      "start": 1319420,
+      "end": 1335000,
+      "duration_ms": 15580
     },
     {
-      "start": 1507400,
-      "end": 1518940,
-      "duration_ms": 11540
+      "start": 1356200,
+      "end": 1386200,
+      "duration_ms": 30000
     },
     {
-      "start": 1520860,
-      "end": 1550460,
-      "duration_ms": 29600
+      "start": 1413680,
+      "end": 1425020,
+      "duration_ms": 11340
     },
     {
-      "start": 1572520,
-      "end": 1587760,
-      "duration_ms": 15240
+      "start": 1521080,
+      "end": 1556080,
+      "duration_ms": 35000
     },
     {
-      "start": 1725580,
-      "end": 1762100,
-      "duration_ms": 36520
+      "start": 1556360,
+      "end": 1588120,
+      "duration_ms": 31760
+    },
+    {
+      "start": 1643140,
+      "end": 1661700,
+      "duration_ms": 18560
+    },
+    {
+      "start": 1665880,
+      "end": 1712420,
+      "duration_ms": 46540
+    },
+    {
+      "start": 1740500,
+      "end": 1772540,
+      "duration_ms": 32040
     },
     {
       "start": 1832200,
@@ -80,5 +100,18 @@
       "duration_ms": 53040
     }
   ],
-  "removed_repeated_filler": []
+  "removed_repeated_filler": [],
+  "removed_empty_segments": 2,
+  "empty_segments": [
+    {
+      "line_number": 246,
+      "start": 1517960,
+      "end": 1517960
+    },
+    {
+      "line_number": 250,
+      "start": 1520040,
+      "end": 1520040
+    }
+  ]
 }

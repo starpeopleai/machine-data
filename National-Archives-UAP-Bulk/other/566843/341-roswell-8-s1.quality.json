@@ -1,18 +1,33 @@
 {
-  "created_at": "2026-09-04T09:24:29Z",
-  "input_segments": 389,
-  "kept_segments": 389,
+  "created_at": "2026-12-08T00:18:38Z",
+  "input_segments": 381,
+  "kept_segments": 381,
   "removed_repeated_filler_segments": 0,
   "long_gaps": [
     {
-      "start": 147360,
-      "end": 161880,
-      "duration_ms": 14520
+      "start": 51460,
+      "end": 62320,
+      "duration_ms": 10860
     },
     {
-      "start": 224160,
-      "end": 254780,
-      "duration_ms": 30620
+      "start": 70120,
+      "end": 82240,
+      "duration_ms": 12120
+    },
+    {
+      "start": 224200,
+      "end": 254040,
+      "duration_ms": 29840
+    },
+    {
+      "start": 338180,
+      "end": 351780,
+      "duration_ms": 13600
+    },
+    {
+      "start": 354480,
+      "end": 370020,
+      "duration_ms": 15540
     },
     {
       "start": 821680,
@@ -25,5 +40,7 @@
       "duration_ms": 12200
     }
   ],
-  "removed_repeated_filler": []
+  "removed_repeated_filler": [],
+  "removed_empty_segments": 0,
+  "empty_segments": []
 }

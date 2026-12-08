@@ -1,7 +1,7 @@
 {
-  "created_at": "2026-09-04T09:53:23Z",
-  "input_segments": 255,
-  "kept_segments": 255,
+  "created_at": "2026-12-07T23:52:53Z",
+  "input_segments": 247,
+  "kept_segments": 246,
   "removed_repeated_filler_segments": 0,
   "long_gaps": [
     {
@@ -25,24 +25,14 @@
       "duration_ms": 72400
     },
     {
-      "start": 354300,
-      "end": 384940,
-      "duration_ms": 30640
+      "start": 303300,
+      "end": 391880,
+      "duration_ms": 88580
     },
     {
-      "start": 406880,
-      "end": 445480,
-      "duration_ms": 38600
-    },
-    {
-      "start": 456620,
-      "end": 487480,
-      "duration_ms": 30860
-    },
-    {
-      "start": 514300,
+      "start": 436840,
       "end": 553700,
-      "duration_ms": 39400
+      "duration_ms": 116860
     },
     {
       "start": 561680,
@@ -86,34 +76,52 @@
     },
     {
       "start": 1354880,
-      "end": 1422880,
-      "duration_ms": 68000
+      "end": 1389900,
+      "duration_ms": 35020
     },
     {
-      "start": 1502800,
-      "end": 1539320,
-      "duration_ms": 36520
+      "start": 1418020,
+      "end": 1451040,
+      "duration_ms": 33020
     },
     {
-      "start": 1551000,
-      "end": 1576740,
-      "duration_ms": 25740
+      "start": 1508680,
+      "end": 1539900,
+      "duration_ms": 31220
     },
     {
-      "start": 1632120,
-      "end": 1751200,
-      "duration_ms": 119080
+      "start": 1565120,
+      "end": 1576920,
+      "duration_ms": 11800
     },
     {
-      "start": 1811360,
-      "end": 1841360,
+      "start": 1626060,
+      "end": 1656060,
       "duration_ms": 30000
     },
     {
-      "start": 1857380,
-      "end": 1890720,
-      "duration_ms": 33340
+      "start": 1677720,
+      "end": 1751100,
+      "duration_ms": 73380
+    },
+    {
+      "start": 1808440,
+      "end": 1838740,
+      "duration_ms": 30300
+    },
+    {
+      "start": 1847260,
+      "end": 1868440,
+      "duration_ms": 21180
     }
   ],
-  "removed_repeated_filler": []
+  "removed_repeated_filler": [],
+  "removed_empty_segments": 1,
+  "empty_segments": [
+    {
+      "line_number": 216,
+      "start": 1762840,
+      "end": 1762840
+    }
+  ]
 }
