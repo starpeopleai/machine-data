@@ -1,8 +1,16 @@
 {
-  "created_at": "2026-09-05T22:49:56Z",
-  "input_segments": 609,
-  "kept_segments": 609,
+  "created_at": "2026-12-08T00:48:49Z",
+  "input_segments": 596,
+  "kept_segments": 595,
   "removed_repeated_filler_segments": 0,
   "long_gaps": [],
-  "removed_repeated_filler": []
+  "removed_repeated_filler": [],
+  "removed_empty_segments": 1,
+  "empty_segments": [
+    {
+      "line_number": 32,
+      "start": 245480,
+      "end": 245480
+    }
+  ]
 }

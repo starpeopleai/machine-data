@@ -1,0 +1,65 @@
+{"schema": "ufo-files-archive-ocr/v1", "engine": "source-text-extraction/v4", "engine_mode": "plain-text", "source_file": "Archives-for-the-Unexplained/documents/2012-04-10---NASA-Jet-Propulsion-Laboratory---Robotic-Arm-Target-Practice_-qU0NWI0F5g---transcript-automated-.txt", "source_sha256": "6da6f5dab9bd9382efa737a06f410e3023e3e6621e4f5e86ca87fd43a5560104", "source_bytes": 1588, "source_mtime": 1796686335, "source_mtime_ns": 1796686335958172203, "source_ctime_ns": 1796686337129701797, "source_hash_basis": "archived-file", "created_utc": "2026-12-08T00:55:46.875881+00:00"}
+
+1
+00:00:00,000 --> 00:00:04,000
+(Sound effect)
+
+2
+00:00:04,000 --> 00:00:11,000
+Hi I'm Matt Robinson, the MSL lead robotic arm systems engineer and this is your Curiosity Update.
+
+3
+00:00:11,000 --> 00:00:19,000
+I'm standing here in the MSL test bed and behind me is the MSL test rover.
+
+4
+00:00:19,000 --> 00:00:23,000
+This test rover is a near copy of Curiosity.
+
+5
+00:00:23,000 --> 00:00:29,000
+End to end accuracy is how well we can, using our vision system, select a target
+
+6
+00:00:29,000 --> 00:00:33,000
+and then position the arm at the target that we selected.
+
+7
+00:00:33,000 --> 00:00:38,000
+We use our cameras mounted to the body of the vehicle and also
+
+8
+00:00:38,000 --> 00:00:43,000
+cameras mounted to the mast to take pictures of our workspace.
+
+9
+00:00:43,000 --> 00:00:47,000
+Our images come down and we process them.
+
+10
+00:00:47,000 --> 00:00:50,000
+Using these pictures we can build a 3D terrain model of the surface.
+
+11
+00:00:50,000 --> 00:00:54,000
+Once we have that 3D terrain model we can pick out a target.
+
+12
+00:00:54,000 --> 00:00:58,000
+Today you notice we have a number of rocks here with little targets on.
+
+13
+00:00:58,000 --> 00:01:03,000
+We'll select one of those targets and then we sequence the robotic arm
+
+14
+00:01:03,000 --> 00:01:06,000
+commands to position the arm at the target.
+
+15
+00:01:06,000 --> 00:01:11,000
+Once we're satisfied we send the sequence to Curiosity.
+
+16
+00:01:11,000 --> 00:01:15,000
+During the months from launch to landing we can perform a number of tests,

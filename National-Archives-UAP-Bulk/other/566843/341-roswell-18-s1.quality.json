@@ -1,39 +1,42 @@
 {
-  "created_at": "2026-09-04T07:53:15Z",
-  "input_segments": 65,
-  "kept_segments": 65,
+  "created_at": "2026-12-08T00:31:02Z",
+  "input_segments": 45,
+  "kept_segments": 44,
   "removed_repeated_filler_segments": 0,
   "long_gaps": [
     {
-      "start": 248580,
-      "end": 282600,
-      "duration_ms": 34020
+      "start": 367300,
+      "end": 509300,
+      "duration_ms": 142000
     },
     {
-      "start": 395260,
-      "end": 576640,
-      "duration_ms": 181380
+      "start": 535520,
+      "end": 576440,
+      "duration_ms": 40920
     },
     {
       "start": 578220,
-      "end": 615440,
-      "duration_ms": 37220
+      "end": 613420,
+      "duration_ms": 35200
     },
     {
       "start": 616220,
-      "end": 632860,
-      "duration_ms": 16640
+      "end": 671740,
+      "duration_ms": 55520
     },
     {
-      "start": 634900,
-      "end": 665460,
-      "duration_ms": 30560
-    },
-    {
-      "start": 666840,
-      "end": 684900,
-      "duration_ms": 18060
+      "start": 673120,
+      "end": 685520,
+      "duration_ms": 12400
     }
   ],
-  "removed_repeated_filler": []
+  "removed_repeated_filler": [],
+  "removed_empty_segments": 1,
+  "empty_segments": [
+    {
+      "line_number": 40,
+      "start": 530100,
+      "end": 530100
+    }
+  ]
 }

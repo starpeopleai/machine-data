@@ -1,23 +1,18 @@
 {
-  "created_at": "2026-09-05T23:53:54Z",
-  "input_segments": 565,
-  "kept_segments": 565,
+  "created_at": "2026-12-08T01:22:45Z",
+  "input_segments": 537,
+  "kept_segments": 537,
   "removed_repeated_filler_segments": 0,
   "long_gaps": [
     {
-      "start": 1172040,
-      "end": 1182060,
-      "duration_ms": 10020
-    },
-    {
-      "start": 1610960,
+      "start": 1610940,
       "end": 1625520,
-      "duration_ms": 14560
+      "duration_ms": 14580
     },
     {
       "start": 1995680,
-      "end": 2005880,
-      "duration_ms": 10200
+      "end": 2005860,
+      "duration_ms": 10180
     },
     {
       "start": 2119140,
@@ -30,10 +25,12 @@
       "duration_ms": 12380
     },
     {
-      "start": 2191640,
+      "start": 2191660,
       "end": 2203480,
-      "duration_ms": 11840
+      "duration_ms": 11820
     }
   ],
-  "removed_repeated_filler": []
+  "removed_repeated_filler": [],
+  "removed_empty_segments": 0,
+  "empty_segments": []
 }
