@@ -1,0 +1,649 @@
+{"schema": "ufo-files-archive-ocr/v1", "engine": "source-text-extraction/v4", "engine_mode": "plain-text", "source_file": "Archives-for-the-Unexplained/documents/2012-03-27---NASA-Johnson---ISS-Update-High-Rate-Communications-System_1aTiyV5rEVQ---transcript-automated-.txt", "source_sha256": "12a181b0fabc8b1c7a142828863d66b02207c79ee02dd60b3d8287148ea40d2a", "source_bytes": 13779, "source_mtime": 1796686306, "source_mtime_ns": 1796686306719364997, "source_ctime_ns": 1796686307251888899, "source_hash_basis": "archived-file", "created_utc": "2026-12-08T00:55:45.775399+00:00"}
+
+1
+00:00:01,236 --> 00:00:02,566
+[Pat Ryan] Today we're going to learn more
+
+2
+00:00:02,566 --> 00:00:05,736
+about the High Rate Communication
+System from Diego Serna.
+
+3
+00:00:05,936 --> 00:00:09,846
+He is one of the CATO officers here in the
+International Space Station Flight Control Room.
+
+4
+00:00:10,346 --> 00:00:13,626
+Diego, we'll get you to start
+by telling me what a CATO is.
+
+5
+00:00:13,866 --> 00:00:16,946
+What parts of the station's
+system are you responsible?
+
+6
+00:00:17,456 --> 00:00:17,746
+[Diego Serna] Yes.
+
+7
+00:00:18,616 --> 00:00:24,806
+We basically manage and troubleshoot all
+the onboard ISS communication systems.
+
+8
+00:00:25,276 --> 00:00:31,126
+Basically, the systems are the audio and
+video system, which basically distribute audio
+
+9
+00:00:31,126 --> 00:00:32,986
+and video throughout the space station.
+
+10
+00:00:34,296 --> 00:00:39,826
+We also manage the S-band system which is our
+primary form of communication with the crew.
+
+11
+00:00:40,306 --> 00:00:45,046
+We use the, the two space-to-ground
+voice loops, as well as command
+
+12
+00:00:45,046 --> 00:00:46,596
+and telemetry through that system.
+
+13
+00:00:47,736 --> 00:00:54,996
+We do also manage the Ultra-High Frequency
+System which is used for a command link
+
+14
+00:00:54,996 --> 00:00:59,146
+between the station and the
+crew during a spacewalk.
+
+15
+00:00:59,856 --> 00:01:04,606
+And the last subsystem that we carry is the
+Ku-Band subsystem, which is basically the one
+
+16
+00:01:04,606 --> 00:01:08,976
+that we use to downlink all the video
+and all the payload experimental data
+
+17
+00:01:09,566 --> 00:01:16,556
+which basically is a subsystem that
+will get the greater bulk of the updates
+
+18
+00:01:16,556 --> 00:01:19,356
+with this new High Rate Communication
+System updates.
+
+19
+00:01:19,356 --> 00:01:19,456
+[Pat] Okay.
+
+20
+00:01:19,456 --> 00:01:22,376
+So, you know, that's an awful
+lot of different systems
+
+21
+00:01:22,376 --> 00:01:26,276
+but the High Rate Communication System
+upgrade is in just a portion of that right?
+
+22
+00:01:26,276 --> 00:01:27,456
+What is it going to add?
+
+23
+00:01:28,336 --> 00:01:34,486
+[Diego] Well, basically like I said, the
+Ku-band system will be the primary system
+
+24
+00:01:34,486 --> 00:01:35,206
+that gets upgraded.
+
+25
+00:01:35,206 --> 00:01:40,666
+But for the most part as the upgrades go
+we will basically be adding two additional
+
+26
+00:01:40,666 --> 00:01:42,976
+space-to-ground voice so
+we can talk to the crew.
+
+27
+00:01:43,416 --> 00:01:44,216
+We currently have two.
+
+28
+00:01:44,216 --> 00:01:44,896
+We will go to four.
+
+29
+00:01:45,476 --> 00:01:49,806
+We will add two more video channels to
+downlink all the video that we have.
+
+30
+00:01:49,846 --> 00:01:50,626
+Currently, we have four.
+
+31
+00:01:50,626 --> 00:01:52,576
+We will go up to six.
+
+32
+00:01:52,926 --> 00:02:02,416
+We will also have the capability to downlink
+up to 64 different experiments at one time.
+
+33
+00:02:02,416 --> 00:02:04,096
+Currently, we only can do eight.
+
+34
+00:02:04,866 --> 00:02:10,326
+One of the major changes, though, is the
+fact that we will double our downlink rates
+
+35
+00:02:10,326 --> 00:02:14,316
+from 150 megabits per second
+to 300 megabits per second.
+
+36
+00:02:14,316 --> 00:02:17,306
+So things will be downloaded a lot quicker.
+
+37
+00:02:17,506 --> 00:02:19,696
+Our uplink file capability will go
+
+38
+00:02:19,696 --> 00:02:24,586
+from 6 megabits per second to
+up to 25 megabits per second.
+
+39
+00:02:24,586 --> 00:02:31,286
+[Pat] So it's not just the additional channels,
+but it's also a pretty big increase in the speed
+
+40
+00:02:31,416 --> 00:02:33,076
+that everything's going to be communicated?
+
+41
+00:02:33,076 --> 00:02:34,176
+[Diego] And that is correct.
+
+42
+00:02:34,176 --> 00:02:40,396
+We will definitely do all this downlink
+and uplink rather quicker than we do today.
+
+43
+00:02:40,976 --> 00:02:46,116
+[Pat] Is this a result of technology
+or hardware that wasn't available
+
+44
+00:02:46,116 --> 00:02:48,386
+when the space station was built?
+
+45
+00:02:48,806 --> 00:02:50,316
+[Diego] Well, partly it is.
+
+46
+00:02:50,316 --> 00:02:52,736
+Most of the HRCS technology is new.
+
+47
+00:02:53,036 --> 00:03:00,536
+But we do have to make this technology work with
+the onboard technology, if you want to say that.
+
+48
+00:03:00,586 --> 00:03:07,776
+For example, we will still be floating video,
+but we will be using the latest video encoder
+
+49
+00:03:07,776 --> 00:03:13,266
+so that we can get better
+quality at a lower bandwidth rate.
+
+50
+00:03:13,266 --> 00:03:17,176
+If you want to talk about
+technology that is brand new
+
+51
+00:03:17,176 --> 00:03:21,956
+to space station we could have
+currently all our video recording
+
+52
+00:03:21,956 --> 00:03:25,696
+and all our payload experiment
+data has to happen in tapes.
+
+53
+00:03:26,106 --> 00:03:29,796
+Well, when the HRCS goes up there we
+will be able to do all this storage,
+
+54
+00:03:29,796 --> 00:03:35,256
+all this recording using the mass memory
+recording, so basically solid-state.
+
+55
+00:03:36,456 --> 00:03:40,386
+[Pat] We're looking right
+now at the live video coming
+
+56
+00:03:40,386 --> 00:03:43,696
+down as the crew members
+are laying cable, as I said.
+
+57
+00:03:43,916 --> 00:03:48,696
+Can you give us a sense, I know you're not
+looking at it, but what cables are they laying?
+
+58
+00:03:48,696 --> 00:03:52,046
+Is this the transmitted or to
+connect up different modules?
+
+59
+00:03:52,496 --> 00:03:57,756
+[Diego] Well, this is a starting point
+to what we're going to basically set
+
+60
+00:03:57,756 --> 00:04:00,316
+up the cables for the arrival of the HRCS.
+
+61
+00:04:00,316 --> 00:04:04,526
+We call it the Ku-comm unit.
+
+62
+00:04:04,576 --> 00:04:09,606
+Basically, the ORU that has
+eight functionalities and so on.
+
+63
+00:04:09,836 --> 00:04:13,946
+And so were laying up that part, that
+work right now to put the cables in there
+
+64
+00:04:13,946 --> 00:04:20,736
+so that we'll be ready for it, for the Ku-comm
+unit to, once it gets onboard, to be installed.
+
+65
+00:04:21,336 --> 00:04:25,816
+[Pat] With the addition of extra channels
+how do you anticipate that they are used?
+
+66
+00:04:25,816 --> 00:04:30,426
+What's the design for how this extra, these
+extra routes of communication will be used.
+
+67
+00:04:30,636 --> 00:04:35,996
+[Diego] Well, we'll try to keep our ops
+concepts rather simple at the very beginning.
+
+68
+00:04:35,996 --> 00:04:43,066
+But for example, the audio channels will be,
+will be set as a alternate voice channels
+
+69
+00:04:43,066 --> 00:04:46,116
+to the primary current ones
+that we have on S-band.
+
+70
+00:04:46,686 --> 00:04:51,426
+We will try to use them as a, you know, if we
+have overflow of conversations we can always go
+
+71
+00:04:51,426 --> 00:04:54,716
+to them, do private medicals on those.
+
+72
+00:04:54,896 --> 00:05:01,026
+Things that we are not critical right
+now will be used as a, as an alternate.
+
+73
+00:05:01,986 --> 00:05:06,366
+[Pat] Was this system then going to be
+in use throughout the space station?
+
+74
+00:05:06,366 --> 00:05:08,776
+Or will it be primarily in the U.S. segment?
+
+75
+00:05:09,246 --> 00:05:14,176
+[Diego] Well, the HRCS is going to
+interface with our current onboard equipment.
+
+76
+00:05:14,756 --> 00:05:22,686
+So the benefits will go through the whole space
+station and including benefits that will carry
+
+77
+00:05:22,686 --> 00:05:26,876
+on through different ground
+stations or international partners.
+
+78
+00:05:27,206 --> 00:05:33,136
+[Pat] So they'll, this extra high, extra
+communication and the high rate will be not just
+
+79
+00:05:33,136 --> 00:05:35,216
+with Houston, but with all
+of the control centers.
+
+80
+00:05:35,216 --> 00:05:35,946
+[Diego] That's affirmative.
+
+81
+00:05:36,176 --> 00:05:41,606
+Specifically, our international
+partners, our folks in Marshall,
+
+82
+00:05:41,606 --> 00:05:47,006
+which run most of the payload data, they
+will be able to perform more experiments now
+
+83
+00:05:47,006 --> 00:05:52,506
+that we have cleared up this, this bottleneck
+that we had for eight channels up to 64.
+
+84
+00:05:52,796 --> 00:05:57,146
+[Pat] That's a part that I really wasn't
+familiar with and that's quite an expansion of,
+
+85
+00:05:57,146 --> 00:06:00,096
+have they been asking for that extra capability?
+
+86
+00:06:00,636 --> 00:06:01,416
+[Diego] Well, I think we...
+
+87
+00:06:01,416 --> 00:06:02,606
+[Pat] Crying for it?
+
+88
+00:06:02,606 --> 00:06:06,376
+[Diego] Well, I think we've known
+for a while now that there has been,
+
+89
+00:06:06,376 --> 00:06:08,726
+there is a limit in channels
+that we currently have.
+
+90
+00:06:09,516 --> 00:06:13,336
+We've basically been somewhat
+at a max for a while now.
+
+91
+00:06:13,336 --> 00:06:19,926
+So I think the HRCS comes at a time that
+I'm, it's going to be at a perfect time
+
+92
+00:06:19,926 --> 00:06:23,506
+where we can now expand and
+start doing more experiments
+
+93
+00:06:23,556 --> 00:06:27,826
+as the station evolves into
+that type of space station.
+
+94
+00:06:28,146 --> 00:06:31,946
+[Pat] And a station with more labs and more
+crew members that are doing more science.
+
+95
+00:06:32,136 --> 00:06:32,616
+[Diego] That's correct.
+
+96
+00:06:33,016 --> 00:06:36,246
+[Pat] Is all of the hardware onboard
+just waiting to be installed now?
+
+97
+00:06:36,686 --> 00:06:42,216
+[Diego] Well, there's several units that are
+critical in the path of the HRCS activation.
+
+98
+00:06:43,216 --> 00:06:47,376
+Currently, we have automatic payload switch.
+
+99
+00:06:47,376 --> 00:06:53,626
+Which is an ORU unit that's fully installed,
+has been upgraded and it's currently working
+
+100
+00:06:53,626 --> 00:06:57,176
+with the crew operated equipment,
+the legacy equipment.
+
+101
+00:06:57,976 --> 00:07:02,646
+We are still waiting for the Ku-comm
+unit which has the bulk of the updates
+
+102
+00:07:02,646 --> 00:07:04,836
+to get up there and get installed.
+
+103
+00:07:06,366 --> 00:07:10,026
+Probably next couple of months
+it will be onboard.
+
+104
+00:07:10,496 --> 00:07:14,186
+[Pat] And when do you foresee the
+system being installed and ready
+
+105
+00:07:14,186 --> 00:07:16,176
+to flip the switch and be operational?
+
+106
+00:07:16,956 --> 00:07:19,236
+[Diego] Well, currently our timeline is
+
+107
+00:07:19,236 --> 00:07:24,826
+to have the HRCS fully operational
+by late October this year.
+
+108
+00:07:25,636 --> 00:07:25,906
+[Pat] Okay.
+
+109
+00:07:26,676 --> 00:07:31,586
+There, the other thing that occurred to me
+is that as you listen to the communications
+
+110
+00:07:31,586 --> 00:07:34,086
+between the station and the ground.
+
+111
+00:07:34,366 --> 00:07:37,676
+You here, sometimes are people talking at
+the same time on the multiple channels.
+
+112
+00:07:38,426 --> 00:07:41,526
+Already, with just two if you're
+going to add space-to-ground channels,
+
+113
+00:07:41,526 --> 00:07:45,046
+you're going to add extra video channels,
+are there going to be new protocols
+
+114
+00:07:45,046 --> 00:07:49,876
+for how that's used so all the new capabilities
+aren't stepping on top of each other?
+
+115
+00:07:50,606 --> 00:07:53,666
+[Diego] Well, we do know there's going
+to be, there's always a learning curve
+
+116
+00:07:53,816 --> 00:07:56,316
+and when we have new technology
+and new things to use for.
+
+117
+00:07:56,806 --> 00:08:02,816
+But currently I believe our ops concept which
+is to maintain our current, for example,
+
+118
+00:08:02,816 --> 00:08:09,706
+onboard audio channels as primary channels
+and using the additional ones as alternate,
+
+119
+00:08:09,936 --> 00:08:15,856
+to feed any of our full conversations to
+it probably will ease on the transition.
+
+120
+00:08:17,056 --> 00:08:17,396
+[Pat] Okay.
+
+121
+00:08:17,746 --> 00:08:21,096
+We started by saying that you
+work at the CATO console here.
+
+122
+00:08:21,326 --> 00:08:24,596
+I bet a lot of people are
+wondering where CATO's come from.
+
+123
+00:08:24,706 --> 00:08:28,256
+Tell me about your own education,
+your professional background.
+
+124
+00:08:28,256 --> 00:08:31,236
+How does one end up in the
+spot like you're in now.
+
+125
+00:08:31,296 --> 00:08:35,916
+[Diego] Well, I mean, I got, I received
+my degree from, a Bachelor of Science
+
+126
+00:08:35,916 --> 00:08:39,046
+in Electrical Engineering from the
+University of Texas in San Antonio.
+
+127
+00:08:39,876 --> 00:08:43,496
+I've been a CATO for about, and a
+flight control for about 13 years.
+
+128
+00:08:44,046 --> 00:08:46,666
+And, you know, I believe I ended up as a CATO
+
+129
+00:08:47,106 --> 00:08:54,306
+to the fact I had some radio frequency
+communications background and I'm assuming
+
+130
+00:08:54,486 --> 00:08:57,746
+that was part of the reasoning I became a CATO.
+
+131
+00:08:57,926 --> 00:09:00,736
+[Pat] Have you been at NASA
+ever since you finished college?
+
+132
+00:09:01,166 --> 00:09:01,506
+[Diego] Yes.
+
+133
+00:09:01,506 --> 00:09:02,966
+Right out of college, 13 years.
+
+134
+00:09:03,606 --> 00:09:07,026
+[Pat] It's, I take it you're enjoying yourself.
+
+135
+00:09:07,476 --> 00:09:08,866
+[Diego] I do a lot, everyday.
+
+136
+00:09:09,336 --> 00:09:13,186
+[Pat] Diego I appreciate you taking the
+time to let us know about the system today.
+
+137
+00:09:13,406 --> 00:09:14,076
+Thank you very much.
+
+138
+00:09:14,406 --> 00:09:18,016
+Diego Serna is one of the
+Communications in Tracking Officers here
