@@ -1,0 +1,49 @@
+{
+  "schema": "multilingual-paired/v7",
+  "source_rel": "Japan-Diet-Proceedings-UFO/documents/120804889X02220220427.xml",
+  "source": {
+    "bytes": 648997,
+    "country": "JP",
+    "direct_file_url": "https://kokkai.ndl.go.jp/api/meeting?issueID=120804889X02220220427&recordPacking=xml",
+    "error": "",
+    "excerpt_indices": [
+      217,
+      218,
+      219,
+      220
+    ],
+    "identifier": "japan-diet-proceedings:120804889X02220220427",
+    "institution": "National Diet Library",
+    "landing_page_url": "https://kokkai.ndl.go.jp/txt/120804889X02220220427/217",
+    "media_type": "application/xml",
+    "original_language": "ja",
+    "relative_path": "documents/120804889X02220220427.xml",
+    "retrieval": {},
+    "retry": {},
+    "rights_url": "https://kokkai.ndl.go.jp/api.html",
+    "sha256": "04068e85e639897bbfa86ce3e7323777deae0409d2709ab20a9cfcf5416b520d",
+    "source_name": "National Diet UFO/UAP proceedings",
+    "status": "downloaded",
+    "title": "2022-04-27 国会会議録（UFO・UAP関連質疑）"
+  },
+  "extraction": {
+    "schema": "ufo-files-archive-ocr/v1",
+    "engine": "source-text-extraction/v4",
+    "engine_mode": "diet-meeting-excerpt",
+    "source_file": "Japan-Diet-Proceedings-UFO/documents/120804889X02220220427.xml",
+    "source_sha256": "04068e85e639897bbfa86ce3e7323777deae0409d2709ab20a9cfcf5416b520d",
+    "source_bytes": 648997,
+    "source_mtime": 1796971593,
+    "source_mtime_ns": 1796971593447335414,
+    "source_ctime_ns": 1796971593513177023,
+    "source_hash_basis": "download-manifest",
+    "created_utc": "2026-12-11T06:47:40.213143+00:00"
+  },
+  "ocr_sha256": "de9d64322c9b03a845c37a7c44f84ae65f0e56cd92cd51a36df32ca2b1cbc150",
+  "source_sha256": "04068e85e639897bbfa86ce3e7323777deae0409d2709ab20a9cfcf5416b520d",
+  "version": "multilingual-paired/ja-excerpts-v3",
+  "model": "mlx-community/aya-expanse-8b-4bit",
+  "revision": "3a7cee37dd4ab4ed76642f61f6253da4748e63ba",
+  "generated_at": "2026-12-11T07:38:01Z",
+  "prompt_sha256": "308197fa5d356dd6f8422cd173eb27a7e7c048353d58f10f6548b9de470f84a9"
+}

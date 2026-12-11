@@ -1,0 +1,51 @@
+{
+  "schema": "multilingual-paired/v7",
+  "source_rel": "Japan-Diet-Proceedings-UFO/documents/121103815X01120230425.xml",
+  "source": {
+    "bytes": 236048,
+    "country": "JP",
+    "direct_file_url": "https://kokkai.ndl.go.jp/api/meeting?issueID=121103815X01120230425&recordPacking=xml",
+    "error": "",
+    "excerpt_indices": [
+      34,
+      35,
+      36,
+      37,
+      38,
+      39
+    ],
+    "identifier": "japan-diet-proceedings:121103815X01120230425",
+    "institution": "National Diet Library",
+    "landing_page_url": "https://kokkai.ndl.go.jp/txt/121103815X01120230425/34",
+    "media_type": "application/xml",
+    "original_language": "ja",
+    "relative_path": "documents/121103815X01120230425.xml",
+    "retrieval": {},
+    "retry": {},
+    "rights_url": "https://kokkai.ndl.go.jp/api.html",
+    "sha256": "785981c6231f951d183c90914bc4e00b3483609fd2998fe635329af31ef2bedb",
+    "source_name": "National Diet UFO/UAP proceedings",
+    "status": "downloaded",
+    "title": "2023-04-25 国会会議録（UFO・UAP関連質疑）"
+  },
+  "extraction": {
+    "schema": "ufo-files-archive-ocr/v1",
+    "engine": "source-text-extraction/v4",
+    "engine_mode": "diet-meeting-excerpt",
+    "source_file": "Japan-Diet-Proceedings-UFO/documents/121103815X01120230425.xml",
+    "source_sha256": "785981c6231f951d183c90914bc4e00b3483609fd2998fe635329af31ef2bedb",
+    "source_bytes": 236048,
+    "source_mtime": 1796971607,
+    "source_mtime_ns": 1796971607927965701,
+    "source_ctime_ns": 1796971607951288623,
+    "source_hash_basis": "download-manifest",
+    "created_utc": "2026-12-11T06:47:40.283421+00:00"
+  },
+  "ocr_sha256": "19d9967e80a38f276ead5061e6c8a4bd22318929b858287fea1daf1909cd0c2f",
+  "source_sha256": "785981c6231f951d183c90914bc4e00b3483609fd2998fe635329af31ef2bedb",
+  "version": "multilingual-paired/ja-excerpts-v3",
+  "model": "mlx-community/aya-expanse-8b-4bit",
+  "revision": "3a7cee37dd4ab4ed76642f61f6253da4748e63ba",
+  "generated_at": "2026-12-11T07:45:18Z",
+  "prompt_sha256": "308197fa5d356dd6f8422cd173eb27a7e7c048353d58f10f6548b9de470f84a9"
+}
