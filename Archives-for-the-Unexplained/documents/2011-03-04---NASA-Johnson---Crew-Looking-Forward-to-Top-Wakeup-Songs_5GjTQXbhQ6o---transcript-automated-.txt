@@ -1,45 +1,40 @@
-{"schema": "ufo-files-archive-ocr/v1", "engine": "source-text-extraction/v4", "engine_mode": "embedded-text", "source_file": "Archives-for-the-Unexplained/documents/2011-03-04---NASA-Johnson---Crew-Looking-Forward-to-Top-Wakeup-Songs_5GjTQXbhQ6o---transcript-automated-.pdf", "source_sha256": "593c89b398e64f5d089f64f5e8129ff85d22422ce49acdf620beaa08e7305d3f", "source_bytes": 29117, "source_mtime": 1790772151, "source_mtime_ns": 1790772151429230552, "source_ctime_ns": 1790772151454592113, "source_hash_basis": "archived-file", "created_utc": "2026-10-26T21:03:16.971996+00:00"}
+{"collection": "UFO Files Data Archive", "created_utc": "2026-12-09T07:36:51Z", "dpi": 600, "engine": "mac-m3-imagemagick-tesseract-vision-ocr", "engine_mode": "ocr", "lang": "eng", "pages": 2, "preprocessing": "imagemagick target 600dpi (oversized page boxes bounded to 40 megapixels and 9000 pixels per edge): plain gray/auto-orient plus deskew/normalize/contrast/threshold variants; scored Apple Vision OCR and tesseract psm candidates", "schema": "ufo-files-archive-ocr/v1", "source_bytes": 29117, "source_ctime_ns": 1796685715562309798, "source_file": "Archives-for-the-Unexplained/documents/2011-03-04---NASA-Johnson---Crew-Looking-Forward-to-Top-Wakeup-Songs_5GjTQXbhQ6o---transcript-automated-.pdf", "source_mtime_ns": 1796685714945836139, "source_rel": "Archives-for-the-Unexplained/documents/2011-03-04---NASA-Johnson---Crew-Looking-Forward-to-Top-Wakeup-Songs_5GjTQXbhQ6o---transcript-automated-.pdf", "source_sha256": "593c89b398e64f5d089f64f5e8129ff85d22422ce49acdf620beaa08e7305d3f"}
 
+===== PAGE 1 =====
+{"alpha_words": 0, "chars": 1, "method": "ocr", "note": "low-confidence/possibly image-only page", "page": 1, "variant": "plain-vision"}
+
+
+===== PAGE 2 =====
+{"alpha_words": 72, "chars": 745, "method": "ocr", "page": 2, "variant": "plain-vision"}
 1
-00:00:03,909 --> 00:00:02,310
+00:00:03,909 > 00:00:02,310
 hi i'm steve lindsey uh commander of the
-
 2
-00:00:05,749 --> 00:00:03,919
+00:00:05,749 > 00:00:03,919
 space shuttle discovery onboard the
-
-3
-00:00:07,110 --> 00:00:05,759
+00:00:07,110 > 00:00:05,759
 international space station
-
 4
-00:00:08,870 --> 00:00:07,120
+00:00:08,870 > 00:00:07,120
 i would like to thank all of you that
-
 5
-00:00:11,509 --> 00:00:08,880
+00:00:11,509 -> 00:00:08,880
 are participating in the space shuttle
-
 6
-00:00:14,070 --> 00:00:11,519
+00:00:14,070 > 00:00:11,519
 program's top 40 song contest more than
-
 7
-00:00:15,990 --> 00:00:14,080
+00:00:15,990 > 00:00:14,080
 two and a half million votes were cast
-
 8
-00:00:17,830 --> 00:00:16,000
+00:00:17,830 > 00:00:16,000
 in on behalf on this and we really look
-
 9
-00:00:20,550 --> 00:00:17,840
+00:00:20,550 -> 00:00:17,840
 forward to hearing the top two
-
 10
-00:00:22,390 --> 00:00:20,560
+00:00:22,390 > 00:00:20,560
 selections on our last two days in space
-
 11
-00:00:24,150 --> 00:00:22,400
+00:00:24,150 > 00:00:22,400
 thanks again for your participation and

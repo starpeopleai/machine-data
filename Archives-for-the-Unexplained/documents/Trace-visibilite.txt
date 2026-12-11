@@ -1,11 +1,12 @@
-{"schema": "ufo-files-archive-ocr/v1", "engine": "source-text-extraction/v4", "engine_mode": "embedded-text", "source_file": "Archives-for-the-Unexplained/documents/Trace-visibilite.pdf", "source_sha256": "2f77305230ea504f17ab47fa74393d5e0bdfdd594155a36b16684d07433a35b6", "source_bytes": 274397, "source_mtime": 1790181089, "source_mtime_ns": 1790181089814503664, "source_ctime_ns": 1790181089822818902, "source_hash_basis": "archived-file", "created_utc": "2026-10-27T04:55:02.957744+00:00"}
+{"collection": "UFO Files Data Archive", "created_utc": "2026-12-09T03:17:10Z", "dpi": 600, "engine": "mac-m3-imagemagick-tesseract-vision-ocr", "engine_mode": "ocr", "lang": "eng", "pages": 1, "preprocessing": "imagemagick target 600dpi (oversized page boxes bounded to 40 megapixels and 9000 pixels per edge): plain gray/auto-orient plus deskew/normalize/contrast/threshold variants; scored Apple Vision OCR and tesseract psm candidates", "schema": "ufo-files-archive-ocr/v1", "source_bytes": 274397, "source_ctime_ns": 1796766553439813265, "source_file": "Archives-for-the-Unexplained/documents/Trace-visibilite.pdf", "source_mtime_ns": 1796766551842645431, "source_rel": "Archives-for-the-Unexplained/documents/Trace-visibilite.pdf", "source_sha256": "2f77305230ea504f17ab47fa74393d5e0bdfdd594155a36b16684d07433a35b6"}
 
+===== PAGE 1 =====
+{"alpha_words": 77, "chars": 459, "method": "ocr", "page": 1, "variant": "plain-vision"}
+Altitude minimum sur chaque passage
 Légende :
 En gris, on a la trace au sol dans la période demandée (ici de 3h à 3h10) et en vert quand
-l’objet devient visible.
-
-Le contour violet est la visibilité à l’altitude max de recherche, ici 600km d’où l’écart entre
+l'objet devient visible.
+Le contour violet est la visibilité à l'altitude max de recherche, ici 600km d'où l'écart entre
 ce contour et le moment où la trace des STARLINK devient verte.
-
 Les étiquettes satellites sont placées au début du segment gris et au début du segment
-vert, c’est pour cela qu’elle apparait en double.
+vert, c'est pour cela qu'elle apparait en double.

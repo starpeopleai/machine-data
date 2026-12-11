@@ -1,0 +1,6949 @@
+{"schema": "ufo-files-archive-ocr/v1", "engine": "source-text-extraction/v4", "engine_mode": "plain-text", "source_file": "Archives-for-the-Unexplained/documents/2018-12-19---The-Grimerica-Show---Grimerica-talks-internet-with-Jack-Rhysider_rF19NJY9X9Y---transcript-automated-.txt", "source_sha256": "182c37c1b75a382d75258237d03cc7b1f2d847e41defe8d2053a129f2387d783", "source_bytes": 134211, "source_mtime": 1796680652, "source_mtime_ns": 1796680652024138180, "source_ctime_ns": 1796680652031369081, "source_hash_basis": "archived-file", "created_utc": "2026-12-09T12:56:08.064418+00:00"}
+
+1
+00:00:04,940 --> 00:00:02,389
+all right we've got Jack reciter with us
+
+2
+00:00:07,099 --> 00:00:04,950
+here tonight he's the host of the
+
+3
+00:00:08,690 --> 00:00:07,109
+darknet Diaries which is applied cast
+
+4
+00:00:11,330 --> 00:00:08,700
+covering true stories from the dark side
+
+5
+00:00:13,490 --> 00:00:11,340
+of the internet this is it's a crazy
+
+6
+00:00:15,530 --> 00:00:13,500
+podcast stories about hackers defenders
+
+7
+00:00:18,320 --> 00:00:15,540
+threats malware botnets breaches and
+
+8
+00:00:19,970 --> 00:00:18,330
+privacy he's he's from a security
+
+9
+00:00:22,849 --> 00:00:19,980
+background working in an Operations
+
+10
+00:00:24,259 --> 00:00:22,859
+Center and yeah it's a fascinating
+
+11
+00:00:25,220 --> 00:00:24,269
+podcast and it's good to have you here
+
+12
+00:00:27,380 --> 00:00:25,230
+thanks for joining us
+
+13
+00:00:29,450 --> 00:00:27,390
+hey guys thanks for having me excited to
+
+14
+00:00:32,240 --> 00:00:29,460
+be here yes well it's a it's a great
+
+15
+00:00:35,209 --> 00:00:32,250
+show and well produced and man there is
+
+16
+00:00:36,590 --> 00:00:35,219
+some interesting stories in there we
+
+17
+00:00:38,750 --> 00:00:36,600
+should probably dig into a few of them
+
+18
+00:00:41,030 --> 00:00:38,760
+for sure like super fascinating I mean
+
+19
+00:00:42,889 --> 00:00:41,040
+we both love the research and how deep
+
+20
+00:00:46,279 --> 00:00:42,899
+you get you get with with some of these
+
+21
+00:00:48,049 --> 00:00:46,289
+stories so when you put in way more work
+
+22
+00:00:50,690 --> 00:00:48,059
+than we do for sure I commend you for
+
+23
+00:00:53,029 --> 00:00:50,700
+that I was actually the first episode I
+
+24
+00:00:55,850 --> 00:00:53,039
+listened to I just was the Apple podcast
+
+25
+00:00:57,560 --> 00:00:55,860
+one and I just couldn't believe how I
+
+26
+00:00:59,240 --> 00:00:57,570
+just you know started getting deeper and
+
+27
+00:01:01,220 --> 00:00:59,250
+deeper and deeper and deeper and then
+
+28
+00:01:04,670 --> 00:01:01,230
+your talk calling up people and [\h__\h]
+
+29
+00:01:07,340 --> 00:01:04,680
+Bangladesh and it just you know how did
+
+30
+00:01:09,859 --> 00:01:07,350
+how did that all like was that your plan
+
+31
+00:01:13,039 --> 00:01:09,869
+from the get-go how do how did that sort
+
+32
+00:01:16,340 --> 00:01:13,049
+of model come together yeah so in that
+
+33
+00:01:18,440 --> 00:01:16,350
+episode I that I was finding out some
+
+34
+00:01:19,789 --> 00:01:18,450
+people were gaming the charts on Apple
+
+35
+00:01:21,530 --> 00:01:19,799
+podcasts and I wanted to get to the
+
+36
+00:01:22,789 --> 00:01:21,540
+bottom of it who's who's gaming it how
+
+37
+00:01:24,289 --> 00:01:22,799
+are they game in it what's the story
+
+38
+00:01:25,670 --> 00:01:24,299
+behind there somebody's hacking
+
+39
+00:01:29,539 --> 00:01:25,680
+something here and I just wanted to
+
+40
+00:01:30,649 --> 00:01:29,549
+figure it out so I ended up you know
+
+41
+00:01:31,670 --> 00:01:30,659
+finding some of these people who are
+
+42
+00:01:33,679 --> 00:01:31,680
+doing it and calling them on the phone
+
+43
+00:01:36,289 --> 00:01:33,689
+and kind of interviewing them for the
+
+44
+00:01:38,560 --> 00:01:36,299
+show yeah it didn't start out with that
+
+45
+00:01:40,940 --> 00:01:38,570
+it just kind of started out with
+
+46
+00:01:44,060 --> 00:01:40,950
+understanding the tactic so that I could
+
+47
+00:01:45,740 --> 00:01:44,070
+know you know as a podcaster myself what
+
+48
+00:01:47,539 --> 00:01:45,750
+what it takes to climb the charts just
+
+49
+00:01:49,700 --> 00:01:47,549
+so I know you know what to aim for and
+
+50
+00:01:51,260 --> 00:01:49,710
+then as I just started learning more I
+
+51
+00:01:52,789 --> 00:01:51,270
+just thought you know what nobody's
+
+52
+00:01:55,100 --> 00:01:52,799
+covering this why don't I why don't I
+
+53
+00:01:56,870 --> 00:01:55,110
+turn this into a show and and cover it
+
+54
+00:01:58,340 --> 00:01:56,880
+and sure enough it just kept me it I
+
+55
+00:02:00,740 --> 00:01:58,350
+just kept going deeper and deeper and
+
+56
+00:02:02,270 --> 00:02:00,750
+it's one of those things where I thought
+
+57
+00:02:04,160 --> 00:02:02,280
+people were messing with me at some
+
+58
+00:02:07,039 --> 00:02:04,170
+point just because of what I was looking
+
+59
+00:02:09,229 --> 00:02:07,049
+for I was actually finding and like it's
+
+60
+00:02:11,390 --> 00:02:09,239
+just the things that I came across was
+
+61
+00:02:12,949 --> 00:02:11,400
+insane yeah that's that's right because
+
+62
+00:02:13,400 --> 00:02:12,959
+that's such an ambiguous thing yeah
+
+63
+00:02:15,980 --> 00:02:13,410
+nobody
+
+64
+00:02:17,900 --> 00:02:15,990
+seems to know how the iTunes algorithms
+
+65
+00:02:19,490 --> 00:02:17,910
+work and how people you know how people
+
+66
+00:02:21,230 --> 00:02:19,500
+get up there and you've just dug right
+
+67
+00:02:22,760 --> 00:02:21,240
+into it and you got to the bottom of it
+
+68
+00:02:24,230 --> 00:02:22,770
+and and you learned a lot about other
+
+69
+00:02:25,520 --> 00:02:24,240
+stuff along the way you know you talked
+
+70
+00:02:27,980 --> 00:02:25,530
+about the New York Times bestseller
+
+71
+00:02:29,360 --> 00:02:27,990
+stuff and and yeah that was a get that
+
+72
+00:02:32,480 --> 00:02:29,370
+was a really good episode I mean did you
+
+73
+00:02:34,430 --> 00:02:32,490
+do you always you couldn't you've been
+
+74
+00:02:36,050 --> 00:02:34,440
+deep on a lot of them and so did you
+
+75
+00:02:37,580 --> 00:02:36,060
+plan on doing that like when you started
+
+76
+00:02:39,380 --> 00:02:37,590
+the Dark Knight Diaries like being able
+
+77
+00:02:42,860 --> 00:02:39,390
+to dig so deep into a lot of these
+
+78
+00:02:45,080 --> 00:02:42,870
+things um so that was the first time I
+
+79
+00:02:47,870 --> 00:02:45,090
+ever did any investigative journalism
+
+80
+00:02:49,760 --> 00:02:47,880
+stuff like trying to trying to uncover
+
+81
+00:02:52,160 --> 00:02:49,770
+news that nobody's uncovered before
+
+82
+00:02:53,780 --> 00:02:52,170
+right all the other episodes have just
+
+83
+00:02:55,820 --> 00:02:53,790
+really been covering something that's
+
+84
+00:02:56,930 --> 00:02:55,830
+been well-documented in the news or
+
+85
+00:02:59,210 --> 00:02:56,940
+somebody's personal story and they're
+
+86
+00:03:02,240 --> 00:02:59,220
+telling me that so this was new to me
+
+87
+00:03:04,820 --> 00:03:02,250
+but this when I listen to podcast myself
+
+88
+00:03:06,890 --> 00:03:04,830
+I think investigative journalism some
+
+89
+00:03:09,290 --> 00:03:06,900
+ones are like some of my favorites yeah
+
+90
+00:03:10,910 --> 00:03:09,300
+you feel like you're a long you're long
+
+91
+00:03:13,250 --> 00:03:10,920
+on the ride with the person who's doing
+
+92
+00:03:14,300 --> 00:03:13,260
+the show so I've always wanted to do
+
+93
+00:03:16,280 --> 00:03:14,310
+that I just didn't think I'd ever
+
+94
+00:03:17,750 --> 00:03:16,290
+actually get into it because at the same
+
+95
+00:03:20,750 --> 00:03:17,760
+time I'm kind of ruffling some feathers
+
+96
+00:03:22,190 --> 00:03:20,760
+too I'm I'm bringing to light stuff that
+
+97
+00:03:24,350 --> 00:03:22,200
+people don't want to you know to be
+
+98
+00:03:26,720 --> 00:03:24,360
+brought to light and stuff so this to me
+
+99
+00:03:28,550 --> 00:03:26,730
+was kind of an easy way to try that to
+
+100
+00:03:29,900 --> 00:03:28,560
+see if I could uncover this without like
+
+101
+00:03:32,180 --> 00:03:29,910
+really causing any people a lot of
+
+102
+00:03:33,500 --> 00:03:32,190
+stress because it turned out to be a
+
+103
+00:03:35,240 --> 00:03:33,510
+bunch of people in Bangladesh you were
+
+104
+00:03:37,100 --> 00:03:35,250
+doing this and it just seems like
+
+105
+00:03:38,890 --> 00:03:37,110
+they're just doing it for a quick buck I
+
+106
+00:03:40,940 --> 00:03:38,900
+don't think there's like a big
+
+107
+00:03:42,560 --> 00:03:40,950
+mastermind operative behind the whole
+
+108
+00:03:44,540 --> 00:03:42,570
+thing anymore I just think it it's just
+
+109
+00:03:46,630 --> 00:03:44,550
+kind of going on there so yeah it was
+
+110
+00:03:49,400 --> 00:03:46,640
+kind of like it seemed like somebody
+
+111
+00:03:55,190 --> 00:03:49,410
+smartly figured out by playing around
+
+112
+00:03:57,560 --> 00:03:55,200
+with it like how to maximize the the
+
+113
+00:04:00,740 --> 00:03:57,570
+response to the algorithm you know in in
+
+114
+00:04:03,260 --> 00:04:00,750
+a daily or a weekly kind of thing and
+
+115
+00:04:05,000 --> 00:04:03,270
+you and you and you found so it just
+
+116
+00:04:06,680 --> 00:04:05,010
+seemed like he spread spread it to other
+
+117
+00:04:08,780 --> 00:04:06,690
+people kind of some people started
+
+118
+00:04:10,160 --> 00:04:08,790
+working on and charging forward and
+
+119
+00:04:12,890 --> 00:04:10,170
+fiber like it didn't seem like it was
+
+120
+00:04:14,660 --> 00:04:12,900
+too big of a conspiracy but it got and
+
+121
+00:04:19,670 --> 00:04:14,670
+you know it a lot of people started
+
+122
+00:04:21,080 --> 00:04:19,680
+using it yeah they sure did um and so I
+
+123
+00:04:21,950 --> 00:04:21,090
+think to break it down what I learned
+
+124
+00:04:23,450 --> 00:04:21,960
+was it
+
+125
+00:04:25,520 --> 00:04:23,460
+it just takes number of new subscribers
+
+126
+00:04:26,580 --> 00:04:25,530
+a day to climb the ranks and Apple
+
+127
+00:04:29,580 --> 00:04:26,590
+podcast site
+
+128
+00:04:31,650 --> 00:04:29,590
+and after publishing this I had a bunch
+
+129
+00:04:34,050 --> 00:04:31,660
+of other people tell me how they either
+
+130
+00:04:36,300 --> 00:04:34,060
+work that yeah a bunch of people tell me
+
+131
+00:04:39,180 --> 00:04:36,310
+they actually work on gaming other
+
+132
+00:04:42,450 --> 00:04:39,190
+charts so people have been paid to game
+
+133
+00:04:44,879 --> 00:04:42,460
+the Amazon charts for the best selling
+
+134
+00:04:49,710 --> 00:04:44,889
+items or the steam charts for best
+
+135
+00:04:55,940 --> 00:04:49,720
+selling games and you know the other
+
+136
+00:04:59,730 --> 00:04:55,950
+Android apps charts led the was it the
+
+137
+00:05:02,640 --> 00:04:59,740
+there's some travel sites you know for
+
+138
+00:05:04,590 --> 00:05:02,650
+like a velocity or some yeah those kind
+
+139
+00:05:06,390 --> 00:05:04,600
+of things Yelp it's all game a ball and
+
+140
+00:05:08,820 --> 00:05:06,400
+so this is kind of what I tried to do is
+
+141
+00:05:10,920 --> 00:05:08,830
+put this you know bug in some people's
+
+142
+00:05:12,360 --> 00:05:10,930
+ears like hey stop trusting all these
+
+143
+00:05:14,430 --> 00:05:12,370
+charts that you that we kind of rely on
+
+144
+00:05:19,200 --> 00:05:14,440
+to make our purchases a lot of them are
+
+145
+00:05:21,600 --> 00:05:19,210
+hackable it's it's not sort of the
+
+146
+00:05:23,010 --> 00:05:21,610
+premise of the podcast is hacking I
+
+147
+00:05:24,360 --> 00:05:23,020
+suppose alright if you had two picks or
+
+148
+00:05:29,340 --> 00:05:24,370
+your central premise that's sort of
+
+149
+00:05:32,120 --> 00:05:29,350
+hacking different sort of systems
+
+150
+00:05:37,560 --> 00:05:32,130
+whether they be the iTunes Store or the
+
+151
+00:05:38,370 --> 00:05:37,570
+IRS or the gaming network or PBX or yeah
+
+152
+00:05:40,230 --> 00:05:38,380
+absolutely
+
+153
+00:05:42,630 --> 00:05:40,240
+so I you know that's my background I was
+
+154
+00:05:45,690 --> 00:05:42,640
+a security engineer trying to keep my
+
+155
+00:05:48,570 --> 00:05:45,700
+clients safe from from hackers basically
+
+156
+00:05:50,520 --> 00:05:48,580
+for ten years and you know some of the
+
+157
+00:05:51,360 --> 00:05:50,530
+times in those situations was just such
+
+158
+00:05:54,390 --> 00:05:51,370
+high drama
+
+159
+00:05:55,800 --> 00:05:54,400
+or I was like holy cow like president is
+
+160
+00:05:58,140 --> 00:05:55,810
+gonna address this on tonight's news
+
+161
+00:06:00,659 --> 00:05:58,150
+like that kind of level of high drama so
+
+162
+00:06:01,770 --> 00:06:00,669
+I'm like this is so intense and all that
+
+163
+00:06:03,360 --> 00:06:01,780
+you know all these years I've just been
+
+164
+00:06:05,100 --> 00:06:03,370
+like I can't believe I work in this kind
+
+165
+00:06:07,080 --> 00:06:05,110
+of thing where it be it you know it's
+
+166
+00:06:09,960 --> 00:06:07,090
+become so political and it becomes like
+
+167
+00:06:11,430 --> 00:06:09,970
+a weapon of you know cyber weapons and
+
+168
+00:06:14,129 --> 00:06:11,440
+all these things so I just think it's
+
+169
+00:06:16,080 --> 00:06:14,139
+perfect for force great storytelling on
+
+170
+00:06:18,450 --> 00:06:16,090
+a radio show and yeah each one of them
+
+171
+00:06:20,040 --> 00:06:18,460
+is some sort of either I interviewed the
+
+172
+00:06:22,290 --> 00:06:20,050
+hacker or the person who's been hacked
+
+173
+00:06:24,480 --> 00:06:22,300
+or I cover some high-level hack that's
+
+174
+00:06:24,870 --> 00:06:24,490
+been in the news which is your favorite
+
+175
+00:06:26,460 --> 00:06:24,880
+so far
+
+176
+00:06:28,230 --> 00:06:26,470
+well before we get into that I want to
+
+177
+00:06:30,419 --> 00:06:28,240
+get into a little bit more
+
+178
+00:06:31,889 --> 00:06:30,429
+before we get into the each episode or
+
+179
+00:06:34,379 --> 00:06:31,899
+not each one but a couple of my
+
+180
+00:06:36,209 --> 00:06:34,389
+favorites um what what is your feeling
+
+181
+00:06:39,179 --> 00:06:36,219
+because listening to listening to this
+
+182
+00:06:40,919 --> 00:06:39,189
+and realizing how gain of a lot of this
+
+183
+00:06:43,409 --> 00:06:40,929
+stuff is especially charts and stuff
+
+184
+00:06:44,760 --> 00:06:43,419
+that people's follow it it's in a way
+
+185
+00:06:46,499 --> 00:06:44,770
+it's enlightening but in a way it's kind
+
+186
+00:06:48,299 --> 00:06:46,509
+of disappointing too it's like we're
+
+187
+00:06:49,980 --> 00:06:48,309
+living in this world where there's so
+
+188
+00:06:52,559 --> 00:06:49,990
+much on the computer and there's so much
+
+189
+00:06:54,449 --> 00:06:52,569
+that we see and and so much of the
+
+190
+00:06:57,419 --> 00:06:54,459
+information is manipulated like do you
+
+191
+00:06:59,639 --> 00:06:57,429
+ever get a sense of not dread or doom
+
+192
+00:07:02,189 --> 00:06:59,649
+but do you know what I mean like how
+
+193
+00:07:03,359 --> 00:07:02,199
+does investigating listen you're coming
+
+194
+00:07:07,469 --> 00:07:03,369
+up with all this how does it make you
+
+195
+00:07:11,309 --> 00:07:07,479
+feel yeah I think I think from my sake I
+
+196
+00:07:13,199 --> 00:07:11,319
+can protect myself for what I need I
+
+197
+00:07:14,399 --> 00:07:13,209
+think there's some things I have no
+
+198
+00:07:17,639 --> 00:07:14,409
+control over like when we had the
+
+199
+00:07:19,290 --> 00:07:17,649
+Equifax breach like well I didn't really
+
+200
+00:07:21,089 --> 00:07:19,300
+give you guys my information and here
+
+201
+00:07:22,439 --> 00:07:21,099
+you go you lost it on me I don't even
+
+202
+00:07:23,820 --> 00:07:22,449
+know what to do about this like so
+
+203
+00:07:25,379 --> 00:07:23,830
+there's some stuff you can't even avoid
+
+204
+00:07:27,449 --> 00:07:25,389
+even if you take all the precautions
+
+205
+00:07:29,609 --> 00:07:27,459
+yeah but a lot of my listeners do hit
+
+206
+00:07:31,769 --> 00:07:29,619
+this level of dread and fear and just
+
+207
+00:07:34,439 --> 00:07:31,779
+like they shut off their their cameras
+
+208
+00:07:35,850 --> 00:07:34,449
+on their you know their laptops and and
+
+209
+00:07:37,850 --> 00:07:35,860
+and kind of go in that corner of the
+
+210
+00:07:40,049 --> 00:07:37,860
+room where has no Wi-Fi and just kind of
+
+211
+00:07:42,929 --> 00:07:40,059
+you know decompress there for a while
+
+212
+00:07:45,629 --> 00:07:42,939
+because it is scary to see how
+
+213
+00:07:47,819 --> 00:07:45,639
+vulnerable we are on these systems and I
+
+214
+00:07:48,989 --> 00:07:47,829
+think some I'm thinking I'm hearing a
+
+215
+00:07:50,749 --> 00:07:48,999
+lot of people like really getting
+
+216
+00:07:53,040 --> 00:07:50,759
+concerned about this I'm thinking about
+
+217
+00:07:55,379 --> 00:07:53,050
+kind of helping out helping out in that
+
+218
+00:07:56,879 --> 00:07:55,389
+way in making some sort of like I don't
+
+219
+00:07:58,919 --> 00:07:56,889
+know a cheat sheet or something on how
+
+220
+00:08:01,489 --> 00:07:58,929
+to protect yourself because I think what
+
+221
+00:08:03,569 --> 00:08:01,499
+you should do is is not really be
+
+222
+00:08:05,159 --> 00:08:03,579
+worried about being faster than the bear
+
+223
+00:08:06,749 --> 00:08:05,169
+but being faster than your friend who's
+
+224
+00:08:08,730 --> 00:08:06,759
+also running from the bear
+
+225
+00:08:11,219 --> 00:08:08,740
+you know these hackers will take the
+
+226
+00:08:13,559 --> 00:08:11,229
+easy easy targets and if you're a little
+
+227
+00:08:14,999 --> 00:08:13,569
+bit harder to get into then then the
+
+228
+00:08:16,290 --> 00:08:15,009
+neighbor then they're gonna skip you and
+
+229
+00:08:18,749 --> 00:08:16,300
+go the neighbor you know a lot of times
+
+230
+00:08:21,299 --> 00:08:18,759
+it's its slope I don't know low-quality
+
+231
+00:08:23,999 --> 00:08:21,309
+hackers just trying to do as big of a
+
+232
+00:08:26,579 --> 00:08:24,009
+hack they can and not really focusing on
+
+233
+00:08:28,739 --> 00:08:26,589
+you particularly but yeah that's a good
+
+234
+00:08:32,040 --> 00:08:28,749
+that's a good point for me it was more
+
+235
+00:08:33,779 --> 00:08:32,050
+about like if if somebody like a
+
+236
+00:08:35,309 --> 00:08:33,789
+higher-level hacker wants to get you
+
+237
+00:08:36,779 --> 00:08:35,319
+they can just get it like there's no
+
+238
+00:08:39,120 --> 00:08:36,789
+[\h__\h] protection like that's what
+
+239
+00:08:40,829 --> 00:08:39,130
+that's what makes me feel like like it's
+
+240
+00:08:41,580 --> 00:08:40,839
+not about getting gamed by a low-level
+
+241
+00:08:45,420 --> 00:08:41,590
+like
+
+242
+00:08:47,850 --> 00:08:45,430
+somebody wants to do something to you
+
+243
+00:08:49,769 --> 00:08:47,860
+they think is most low-level hacking
+
+244
+00:08:52,580 --> 00:08:49,779
+like BOTS and [\h__\h] these days is it like
+
+245
+00:08:55,920 --> 00:08:52,590
+algorithmic or how does like that work
+
+246
+00:08:59,370 --> 00:08:55,930
+yeah there's um there's places you might
+
+247
+00:09:01,800 --> 00:08:59,380
+go just off the top my head like an app
+
+248
+00:09:04,530 --> 00:09:01,810
+you might download in the in the you
+
+249
+00:09:06,690 --> 00:09:04,540
+know the phone's app store or a website
+
+250
+00:09:09,720 --> 00:09:06,700
+you might visit frequently might get
+
+251
+00:09:12,030 --> 00:09:09,730
+infected with something and now you know
+
+252
+00:09:14,970 --> 00:09:12,040
+you got 100,000 people who went there or
+
+253
+00:09:16,500 --> 00:09:14,980
+downloaded that thing and now you've you
+
+254
+00:09:19,470 --> 00:09:16,510
+know you've possibly infected that many
+
+255
+00:09:21,690 --> 00:09:19,480
+people so that's kind of like a watering
+
+256
+00:09:24,420 --> 00:09:21,700
+hole attacks things you go to things you
+
+257
+00:09:26,870 --> 00:09:24,430
+need things you want you to access get
+
+258
+00:09:31,110 --> 00:09:26,880
+infected and then you can get infected
+
+259
+00:09:34,170 --> 00:09:31,120
+you know I think the two big just safety
+
+260
+00:09:36,210 --> 00:09:34,180
+precautions there is to never reuse
+
+261
+00:09:37,530 --> 00:09:36,220
+passwords I use a different password on
+
+262
+00:09:40,140 --> 00:09:37,540
+every website you go to and everything
+
+263
+00:09:42,090 --> 00:09:40,150
+you use and always keep your software
+
+264
+00:09:43,350 --> 00:09:42,100
+up-to-date because I think the the
+
+265
+00:09:46,860 --> 00:09:43,360
+latest stuff is gonna cover the latest
+
+266
+00:09:49,380 --> 00:09:46,870
+patches and well I don't want to you
+
+267
+00:09:52,800 --> 00:09:49,390
+know use high technology you know high
+
+268
+00:09:54,990 --> 00:09:52,810
+high tech stuff to hack you if you don't
+
+269
+00:09:56,730 --> 00:09:55,000
+really you know like a head of state or
+
+270
+00:09:58,079 --> 00:09:56,740
+somebody important to hack into they'll
+
+271
+00:10:01,980 --> 00:09:58,089
+just go into the next person so don't
+
+272
+00:10:04,890 --> 00:10:01,990
+leave don't leave all your passwords in
+
+273
+00:10:07,320 --> 00:10:04,900
+a Word document named passwords like the
+
+274
+00:10:09,960 --> 00:10:07,330
+principal and one of your stories yeah
+
+275
+00:10:11,460 --> 00:10:09,970
+that did happen in that was definitely a
+
+276
+00:10:13,740 --> 00:10:11,470
+lesson learned for the principal on that
+
+277
+00:10:15,990 --> 00:10:13,750
+one I had a couple people [\h__\h] at me
+
+278
+00:10:17,730 --> 00:10:16,000
+for having all the same passwords I so
+
+279
+00:10:19,260 --> 00:10:17,740
+now they're all different especially
+
+280
+00:10:20,760 --> 00:10:19,270
+like across all the grab America like
+
+281
+00:10:23,220 --> 00:10:20,770
+infrastructure they were all just the
+
+282
+00:10:25,980 --> 00:10:23,230
+same one I'm just like oh my god you
+
+283
+00:10:29,040 --> 00:10:25,990
+idiot and didn't tell me and you don't
+
+284
+00:10:31,650 --> 00:10:29,050
+need to know them I don't know I can't
+
+285
+00:10:32,970 --> 00:10:31,660
+just tell you them it's it's so a thing
+
+286
+00:10:34,320 --> 00:10:32,980
+so it's gonna be like we're gonna get a
+
+287
+00:10:35,670 --> 00:10:34,330
+letter in the mail that has the
+
+288
+00:10:38,790 --> 00:10:35,680
+encryption key and that's when we'll get
+
+289
+00:10:42,150 --> 00:10:38,800
+the final passwords I like it
+
+290
+00:10:43,710 --> 00:10:42,160
+see see Jack likes it the harder the
+
+291
+00:10:45,060 --> 00:10:43,720
+better yeah
+
+292
+00:10:46,769 --> 00:10:45,070
+again you know I hadn't even thought
+
+293
+00:10:48,780 --> 00:10:46,779
+about stuff like that but you know it
+
+294
+00:10:50,520 --> 00:10:48,790
+makes seems to make more and more sense
+
+295
+00:10:52,230 --> 00:10:50,530
+as they've tricked us into carrying
+
+296
+00:10:54,060 --> 00:10:52,240
+these surveillance [\h__\h] devices
+
+297
+00:10:55,090 --> 00:10:54,070
+around all over the place do you carry a
+
+298
+00:10:58,450 --> 00:10:55,100
+smartphone and stuff
+
+299
+00:10:59,920 --> 00:10:58,460
+that or do you like oh yeah yeah are you
+
+300
+00:11:02,680 --> 00:10:59,930
+like cuz I could go either way or you
+
+301
+00:11:04,060 --> 00:11:02,690
+like all in on the tech like or as a
+
+302
+00:11:05,470 --> 00:11:04,070
+security engineer I could see how it
+
+303
+00:11:06,820 --> 00:11:05,480
+could go either way right you might be
+
+304
+00:11:08,740 --> 00:11:06,830
+scared of everything and off the grid
+
+305
+00:11:10,570 --> 00:11:08,750
+like Adam Curry does it with a flip
+
+306
+00:11:12,220 --> 00:11:10,580
+phone or you could just be like all in
+
+307
+00:11:13,860 --> 00:11:12,230
+tech guy whatever comes out you know
+
+308
+00:11:19,630 --> 00:11:13,870
+let's check it out
+
+309
+00:11:22,210 --> 00:11:19,640
+yeah I mean I I try to I try to not
+
+310
+00:11:23,830 --> 00:11:22,220
+download stuff I don't know or you know
+
+311
+00:11:26,710 --> 00:11:23,840
+recognize so I'll keep it to a minimum
+
+312
+00:11:30,030 --> 00:11:26,720
+you know level of apps and use
+
+313
+00:11:31,240 --> 00:11:30,040
+two-factor authentication wherever I can
+
+314
+00:11:34,660 --> 00:11:31,250
+yeah
+
+315
+00:11:37,060 --> 00:11:34,670
+guy I've got all that interesting do you
+
+316
+00:11:38,830 --> 00:11:37,070
+think is so here's when I get all the
+
+317
+00:11:42,760 --> 00:11:38,840
+time is what what do you think is more
+
+318
+00:11:46,030 --> 00:11:42,770
+secure Apple or Android for the phones
+
+319
+00:11:50,260 --> 00:11:46,040
+yeah well I think I think the phones
+
+320
+00:11:53,560 --> 00:11:50,270
+that are made by the by the so Apple
+
+321
+00:11:56,470 --> 00:11:53,570
+makes the iPhone or and Google makes the
+
+322
+00:11:58,540 --> 00:11:56,480
+Android right so if you can buy phones
+
+323
+00:12:01,570 --> 00:11:58,550
+made by these guys I think you're
+
+324
+00:12:04,060 --> 00:12:01,580
+probably safer then say a Samsung which
+
+325
+00:12:06,490 --> 00:12:04,070
+is not making Android they have to
+
+326
+00:12:11,200 --> 00:12:06,500
+license Android and so now they have to
+
+327
+00:12:13,000 --> 00:12:11,210
+rely on Google it's you update give them
+
+328
+00:12:14,710 --> 00:12:13,010
+an update and then they can push it down
+
+329
+00:12:16,800 --> 00:12:14,720
+to you so updates to like a Samsung
+
+330
+00:12:20,410 --> 00:12:16,810
+phone are gonna be much slower than
+
+331
+00:12:23,650 --> 00:12:20,420
+updates to you know a pixel Google pixel
+
+332
+00:12:26,940 --> 00:12:23,660
+so getting it directly from the vendor I
+
+333
+00:12:28,870 --> 00:12:26,950
+think is going to be the top choice but
+
+334
+00:12:31,420 --> 00:12:28,880
+historically the iPhone has been a
+
+335
+00:12:35,319 --> 00:12:31,430
+little bit more secure yeah and there
+
+336
+00:12:37,359 --> 00:12:35,329
+you have it so okay
+
+337
+00:12:39,249 --> 00:12:37,369
+get into it now what's obviously you're
+
+338
+00:12:40,539 --> 00:12:39,259
+a huge fan of hacking the shows we've
+
+339
+00:12:42,879 --> 00:12:40,549
+already had a couple people say in the
+
+340
+00:12:44,829 --> 00:12:42,889
+chapters we I mentioned a couple weeks
+
+341
+00:12:46,720 --> 00:12:44,839
+ago or week ago in our little chat room
+
+342
+00:12:48,579 --> 00:12:46,730
+that or a perpetual discord chat that we
+
+343
+00:12:50,169 --> 00:12:48,589
+were gonna have you on and I've had
+
+344
+00:12:51,369 --> 00:12:50,179
+three or four people told me already
+
+345
+00:12:54,429 --> 00:12:51,379
+that they've gotten to check out the
+
+346
+00:12:55,689 --> 00:12:54,439
+show and just immediately hooked so it's
+
+347
+00:12:57,460 --> 00:12:55,699
+you know it's no obviously it's not just
+
+348
+00:13:00,220 --> 00:12:57,470
+Graham and I are into that storytelling
+
+349
+00:13:02,049 --> 00:13:00,230
+style so we're just you know what's your
+
+350
+00:13:04,210 --> 00:13:02,059
+what's your favorite episodes like II
+
+351
+00:13:05,769 --> 00:13:04,220
+the first one was it was the PDX or
+
+352
+00:13:07,720 --> 00:13:05,779
+whatever one is that sort of what got
+
+353
+00:13:12,869 --> 00:13:07,730
+you started or did you have the idea for
+
+354
+00:13:15,970 --> 00:13:12,879
+the podcast ahead of time and then
+
+355
+00:13:18,039 --> 00:13:15,980
+conferences and and I hear people share
+
+356
+00:13:20,979 --> 00:13:18,049
+these kind of stories at the bar at the
+
+357
+00:13:22,299 --> 00:13:20,989
+hacker conferences and I'm like nobody's
+
+358
+00:13:24,009 --> 00:13:22,309
+like sharing these publicly why do I
+
+359
+00:13:27,039 --> 00:13:24,019
+have to be drunk at a bar to hear this
+
+360
+00:13:29,439 --> 00:13:27,049
+so amazing and so I thought let's see if
+
+361
+00:13:31,150 --> 00:13:29,449
+I can you know tap on enough shoulders
+
+362
+00:13:32,559 --> 00:13:31,160
+and get someone to start talking and it
+
+363
+00:13:37,509 --> 00:13:32,569
+took a while before people did start
+
+364
+00:13:39,129 --> 00:13:37,519
+talking I think my favorite one was one
+
+365
+00:13:41,280 --> 00:13:39,139
+where I interviewed a nation-state actor
+
+366
+00:13:44,079 --> 00:13:41,290
+and I believe I had I didn't get
+
+367
+00:13:47,470 --> 00:13:44,089
+explicit but I believe he's uh he's from
+
+368
+00:13:49,179 --> 00:13:47,480
+the NSA and he didn't want me to use his
+
+369
+00:13:51,069 --> 00:13:49,189
+real name or voice or anything so I had
+
+370
+00:13:53,139 --> 00:13:51,079
+to use a voice actor on that one but
+
+371
+00:13:58,059 --> 00:13:53,149
+when I was when I was talking to them oh
+
+372
+00:14:00,280 --> 00:13:58,069
+my gosh like like the big citement of
+
+373
+00:14:03,729 --> 00:14:00,290
+making a show where I'm hearing like a
+
+374
+00:14:05,590 --> 00:14:03,739
+like a screwed up incident that the NSA
+
+375
+00:14:07,689 --> 00:14:05,600
+did on a hack that they were doing one
+
+376
+00:14:09,549 --> 00:14:07,699
+day like I just got so excited like off
+
+377
+00:14:11,799 --> 00:14:09,559
+the wall like oh my gosh I can't believe
+
+378
+00:14:13,179 --> 00:14:11,809
+this person sharing this with me even
+
+379
+00:14:15,159 --> 00:14:13,189
+even though I can't use her name and
+
+380
+00:14:18,100 --> 00:14:15,169
+everything it's such a juicy great story
+
+381
+00:14:20,169 --> 00:14:18,110
+and I loved it and that feeling of just
+
+382
+00:14:22,179 --> 00:14:20,179
+having someone open up to you and tell
+
+383
+00:14:24,009 --> 00:14:22,189
+you something so so personal I don't
+
+384
+00:14:25,710 --> 00:14:24,019
+know if I'll ever be able to do that
+
+385
+00:14:28,449 --> 00:14:25,720
+because that was just unbelievable
+
+386
+00:14:31,059 --> 00:14:28,459
+can you give us sort of can you give a
+
+387
+00:14:35,289 --> 00:14:31,069
+server a rundown now after yeah so that
+
+388
+00:14:37,600 --> 00:14:35,299
+was episode 10 and basically the the NSA
+
+389
+00:14:39,850 --> 00:14:37,610
+was trying to get some information out
+
+390
+00:14:43,929 --> 00:14:39,860
+of a foreign government agency I think
+
+391
+00:14:49,129 --> 00:14:43,939
+it was like I don't know Ministry of
+
+392
+00:14:51,499 --> 00:14:49,139
+something in another government and the
+
+393
+00:14:53,329 --> 00:14:51,509
+they got in they scouted out the whole
+
+394
+00:14:55,369 --> 00:14:53,339
+thing they figured out what attack they
+
+395
+00:14:57,379 --> 00:14:55,379
+were gonna plan and then they put their
+
+396
+00:14:59,989 --> 00:14:57,389
+together a virus to get in there and
+
+397
+00:15:02,660 --> 00:14:59,999
+they they put the virus on it but the
+
+398
+00:15:04,819 --> 00:15:02,670
+machine got updated and so the virus
+
+399
+00:15:06,439 --> 00:15:04,829
+shouldn't have worked but it still got
+
+400
+00:15:09,949 --> 00:15:06,449
+installed and it caused the machine to
+
+401
+00:15:11,119 --> 00:15:09,959
+crash a lot and this person they were
+
+402
+00:15:12,919 --> 00:15:11,129
+able to watch it because they were in
+
+403
+00:15:14,150 --> 00:15:12,929
+that machine in this foreign embassy
+
+404
+00:15:15,739 --> 00:15:14,160
+right so they're able to watch this
+
+405
+00:15:17,389 --> 00:15:15,749
+person's machine like as if they're on
+
+406
+00:15:18,829 --> 00:15:17,399
+it and this person is just
+
+407
+00:15:20,840 --> 00:15:18,839
+troubleshooting troubleshooting and
+
+408
+00:15:22,129 --> 00:15:20,850
+googling all the you know the problems
+
+409
+00:15:23,150 --> 00:15:22,139
+and trying to figure out what's wrong
+
+410
+00:15:24,829 --> 00:15:23,160
+with their machine why does it keep
+
+411
+00:15:26,599 --> 00:15:24,839
+crashing and all this stuff and they
+
+412
+00:15:28,069 --> 00:15:26,609
+brought it to like helpdesk and tech
+
+413
+00:15:29,629 --> 00:15:28,079
+support and they're watching like every
+
+414
+00:15:31,489 --> 00:15:29,639
+email and they're watching what tuck
+
+415
+00:15:33,859 --> 00:15:31,499
+supports doing and they're just like I
+
+416
+00:15:36,259 --> 00:15:33,869
+hope they don't discover this
+
+417
+00:15:37,849 --> 00:15:36,269
+undiscovered virus because if they find
+
+418
+00:15:39,650 --> 00:15:37,859
+out that we have act their system this
+
+419
+00:15:41,299 --> 00:15:39,660
+is a real big problem like this is gonna
+
+420
+00:15:42,979 --> 00:15:41,309
+go right up to the president like we're
+
+421
+00:15:45,859 --> 00:15:42,989
+gonna have a Situation Room you know
+
+422
+00:15:49,039 --> 00:15:45,869
+thing on our hands and so they
+
+423
+00:15:50,569 --> 00:15:49,049
+eventually the the embassy just reason
+
+424
+00:15:53,449 --> 00:15:50,579
+stalled the whole operating system which
+
+425
+00:15:55,729 --> 00:15:53,459
+well you know save the day I suppose but
+
+426
+00:15:57,409 --> 00:15:55,739
+there was one of those really intense
+
+427
+00:15:59,119 --> 00:15:57,419
+situations for like a week where they're
+
+428
+00:16:00,829 --> 00:15:59,129
+just like what its gonna happen here we
+
+429
+00:16:02,059 --> 00:16:00,839
+just watch and pray because you don't
+
+430
+00:16:03,259 --> 00:16:02,069
+want to mess up anything more at this
+
+431
+00:16:04,549 --> 00:16:03,269
+point you don't want to try to undo it
+
+432
+00:16:06,769 --> 00:16:04,559
+because you might crash it more and all
+
+433
+00:16:08,269 --> 00:16:06,779
+these things so it was just really crazy
+
+434
+00:16:09,919 --> 00:16:08,279
+and because those guys that story just
+
+435
+00:16:11,840 --> 00:16:09,929
+blew my mind like you get off the phone
+
+436
+00:16:13,579 --> 00:16:11,850
+call with them and you're like oh my
+
+437
+00:16:15,559 --> 00:16:13,589
+gosh I can't believe I just cut this
+
+438
+00:16:17,989 --> 00:16:15,569
+story and it was like my first big scoop
+
+439
+00:16:21,309 --> 00:16:17,999
+kind of thing nice that's awesome
+
+440
+00:16:24,049 --> 00:16:21,319
+one of my favorites was the bayonet I
+
+441
+00:16:27,409 --> 00:16:24,059
+would be winning all of it and and you
+
+442
+00:16:28,699 --> 00:16:27,419
+know Silk Road the the guy in the Silk
+
+443
+00:16:30,499 --> 00:16:28,709
+Road didn't a new one alpha
+
+444
+00:16:33,319 --> 00:16:30,509
+what's it what was it call again hey
+
+445
+00:16:35,090 --> 00:16:33,329
+yeah alpha Bay and and the takedown of
+
+446
+00:16:37,369 --> 00:16:35,100
+that I mean and you went to all the
+
+447
+00:16:39,919 --> 00:16:37,379
+details and all the little things in how
+
+448
+00:16:41,299 --> 00:16:39,929
+the German German cops and the Dutch I
+
+449
+00:16:42,979 --> 00:16:41,309
+think was the Dutch and the Germans got
+
+450
+00:16:45,559 --> 00:16:42,989
+together and cooperate on it with maybe
+
+451
+00:16:50,359 --> 00:16:45,569
+the FBI involved as well to take down
+
+452
+00:16:52,729 --> 00:16:50,369
+the guy and not just alpha Bay but they
+
+453
+00:16:54,889 --> 00:16:52,739
+also took down Hansa so two different
+
+454
+00:16:57,529 --> 00:16:54,899
+dark markets that are only on on tour
+
+455
+00:17:02,869 --> 00:16:57,539
+you know these are these are selling
+
+456
+00:17:04,970 --> 00:17:02,879
+drug to drug marketplaces and they
+
+457
+00:17:06,529 --> 00:17:04,980
+you know it's war on drugs I mean it UN
+
+458
+00:17:08,779 --> 00:17:06,539
+has a war on drugs so the whole the
+
+459
+00:17:11,509 --> 00:17:08,789
+whole world government agencies are like
+
+460
+00:17:12,919 --> 00:17:11,519
+trying to crack down on this and so they
+
+461
+00:17:14,509 --> 00:17:12,929
+collaborated like six different
+
+462
+00:17:17,600 --> 00:17:14,519
+governments collaborated to take down
+
+463
+00:17:19,579 --> 00:17:17,610
+these these places and we're able to in
+
+464
+00:17:22,069 --> 00:17:19,589
+together take down two different more
+
+465
+00:17:24,439 --> 00:17:22,079
+tark markets at once and yeah the story
+
+466
+00:17:26,149 --> 00:17:24,449
+is just so so illuminating and you do
+
+467
+00:17:28,580 --> 00:17:26,159
+you think ok I heard about Silk Road
+
+468
+00:17:30,019 --> 00:17:28,590
+that's cool but this is kind of like you
+
+469
+00:17:31,310 --> 00:17:30,029
+know what happened after Silk Road you
+
+470
+00:17:32,810 --> 00:17:31,320
+didn't even hear that much and I think
+
+471
+00:17:34,850 --> 00:17:32,820
+this one is just as exciting with story
+
+472
+00:17:37,460 --> 00:17:34,860
+that's what I was wondering and I mean
+
+473
+00:17:39,169 --> 00:17:37,470
+you heard I mean the the takedown was
+
+474
+00:17:41,090 --> 00:17:39,179
+even since Trump's been in office and of
+
+475
+00:17:43,820 --> 00:17:41,100
+course you wouldn't hear about it with
+
+476
+00:17:45,169 --> 00:17:43,830
+him in office that's just some yeah you
+
+477
+00:17:48,110 --> 00:17:45,179
+know some good news it wouldn't be
+
+478
+00:17:50,180 --> 00:17:48,120
+shared looks the mainstream networks for
+
+479
+00:17:52,909 --> 00:17:50,190
+sure but I'm what what made me think
+
+480
+00:17:55,220 --> 00:17:52,919
+about what's going on here with that
+
+481
+00:17:57,200 --> 00:17:55,230
+story and and I might be wrong on this
+
+482
+00:17:58,669 --> 00:17:57,210
+but at the way you described the guy
+
+483
+00:18:00,860 --> 00:17:58,679
+that they took down from Alpha Bay I
+
+484
+00:18:02,720 --> 00:18:00,870
+mean he didn't seem like your your
+
+485
+00:18:04,220 --> 00:18:02,730
+average chemical or criminal like he
+
+486
+00:18:07,399 --> 00:18:04,230
+didn't even seem like he was the type
+
+487
+00:18:08,869 --> 00:18:07,409
+that you know maybe I don't know any man
+
+488
+00:18:11,330 --> 00:18:08,879
+I want to see he's not a criminal but
+
+489
+00:18:13,100 --> 00:18:11,340
+but um and that other hacker a guy in
+
+490
+00:18:15,320 --> 00:18:13,110
+the in the high school like some of
+
+491
+00:18:17,210 --> 00:18:15,330
+these guys don't seem like like they got
+
+492
+00:18:21,919 --> 00:18:17,220
+caught they got busted for these crimes
+
+493
+00:18:24,310 --> 00:18:21,929
+but I feel like it's um you know these
+
+494
+00:18:26,869 --> 00:18:24,320
+guys getting involved that aren't really
+
+495
+00:18:29,299 --> 00:18:26,879
+inherently bad guys you know they're
+
+496
+00:18:30,889 --> 00:18:29,309
+just getting involved in all this stuff
+
+497
+00:18:32,600 --> 00:18:30,899
+and they kind of get sucked in is that
+
+498
+00:18:35,360 --> 00:18:32,610
+something you're seeing in the trend
+
+499
+00:18:38,389 --> 00:18:35,370
+that way I think one of the kind of the
+
+500
+00:18:41,869 --> 00:18:38,399
+hidden points of the show I try to tap
+
+501
+00:18:44,060 --> 00:18:41,879
+into all the time is to bust stereotypes
+
+502
+00:18:45,110 --> 00:18:44,070
+of who a hacker is yeah like you're
+
+503
+00:18:47,899 --> 00:18:45,120
+saying there's this kid in high school
+
+504
+00:18:52,039 --> 00:18:47,909
+that got caught hacking well he was he
+
+505
+00:18:54,590 --> 00:18:52,049
+did his entire hack from a tablet in his
+
+506
+00:18:56,659 --> 00:18:54,600
+third period class in school right it's
+
+507
+00:18:58,970 --> 00:18:56,669
+not with a hoodie it's not in a basement
+
+508
+00:19:01,039 --> 00:18:58,980
+it's not a tack um supercomputer it's on
+
+509
+00:19:03,230 --> 00:19:01,049
+the school's Wi-Fi in a tablet during
+
+510
+00:19:04,789 --> 00:19:03,240
+class and so like if you think about a
+
+511
+00:19:06,830 --> 00:19:04,799
+hacker that's how I want you to think
+
+512
+00:19:08,720 --> 00:19:06,840
+now there's like the kids in the class
+
+513
+00:19:11,990 --> 00:19:08,730
+or the person behind you in the in the
+
+514
+00:19:13,970 --> 00:19:12,000
+in the you know the airport or or rather
+
+515
+00:19:15,649 --> 00:19:13,980
+at a coffee shop like these are these
+
+516
+00:19:16,770 --> 00:19:15,659
+are all locations of where a hack could
+
+517
+00:19:18,900 --> 00:19:16,780
+take place
+
+518
+00:19:21,060 --> 00:19:18,910
+anywhere and by anyone like people who
+
+519
+00:19:22,410 --> 00:19:21,070
+don't look like it and act that though
+
+520
+00:19:24,390 --> 00:19:22,420
+yeah all these people just don't look
+
+521
+00:19:27,000 --> 00:19:24,400
+like it they don't you would never
+
+522
+00:19:28,860 --> 00:19:27,010
+expect it and and I don't know that one
+
+523
+00:19:30,660 --> 00:19:28,870
+was really weird because I don't his
+
+524
+00:19:32,640 --> 00:19:30,670
+wife seemed like such a nice person
+
+525
+00:19:34,230 --> 00:19:32,650
+and I'm guess I'm reading into the story
+
+526
+00:19:35,760 --> 00:19:34,240
+you know I don't know you know I never
+
+527
+00:19:38,040 --> 00:19:35,770
+saw any interviews with her anything but
+
+528
+00:19:40,710 --> 00:19:38,050
+I don't even know if she believed or you
+
+529
+00:19:46,170 --> 00:19:40,720
+know knew that that it was actually one
+
+530
+00:19:48,240 --> 00:19:46,180
+of the kingpins of the big market but I
+
+531
+00:19:49,860 --> 00:19:48,250
+feel like he stumbled across a real good
+
+532
+00:19:51,510 --> 00:19:49,870
+opportunity you know and he's like oh I
+
+533
+00:19:53,790 --> 00:19:51,520
+can't let this slide and then all of a
+
+534
+00:19:55,380 --> 00:19:53,800
+sudden alpha B's like ten times bigger
+
+535
+00:19:57,720 --> 00:19:55,390
+than the Silk Road he's got all this
+
+536
+00:20:00,780 --> 00:19:57,730
+money and he's living in the across the
+
+537
+00:20:02,550 --> 00:20:00,790
+world and you know it's just oh they're
+
+538
+00:20:04,950 --> 00:20:02,560
+great stories and I mean that Katie just
+
+539
+00:20:07,050 --> 00:20:04,960
+gets the kid gets sucked in
+
+540
+00:20:08,700 --> 00:20:07,060
+he's you know he's hacked his way in and
+
+541
+00:20:12,540 --> 00:20:08,710
+then and then you really did a good job
+
+542
+00:20:13,950 --> 00:20:12,550
+at that's showing like or actually he
+
+543
+00:20:16,380 --> 00:20:13,960
+was being interviewed he was talking
+
+544
+00:20:18,320 --> 00:20:16,390
+about it right yeah so I mean yeah these
+
+545
+00:20:21,000 --> 00:20:18,330
+guys on themselves I mean he's
+
+546
+00:20:22,590 --> 00:20:21,010
+expressing like his reluctance to go
+
+547
+00:20:24,150 --> 00:20:22,600
+further but you know he's just getting
+
+548
+00:20:25,890 --> 00:20:24,160
+sucked in he's it can't help it right
+
+549
+00:20:28,410 --> 00:20:25,900
+you're in you're in the [\h__\h]
+
+550
+00:20:31,970 --> 00:20:28,420
+principal's computer you know and you're
+
+551
+00:20:36,870 --> 00:20:31,980
+in his Twitter account and do you stop
+
+552
+00:20:38,370 --> 00:20:36,880
+yeah he's like Twitter account it's
+
+553
+00:20:39,750 --> 00:20:38,380
+ridiculous I mean I just wish he would
+
+554
+00:20:41,460 --> 00:20:39,760
+have got a little more creative and said
+
+555
+00:20:43,860 --> 00:20:41,470
+just saying [\h__\h] this [\h__\h] that he could
+
+556
+00:20:45,720 --> 00:20:43,870
+have kind of I don't know well just
+
+557
+00:20:47,250 --> 00:20:45,730
+think of the power that that wields in
+
+558
+00:20:48,990 --> 00:20:47,260
+today's world like when we were down at
+
+559
+00:20:51,030 --> 00:20:49,000
+the Peterson event the other night maybe
+
+560
+00:20:52,770 --> 00:20:51,040
+remember Rubin made the comment because
+
+561
+00:20:55,260 --> 00:20:52,780
+he had the computer he had Peterson's
+
+562
+00:20:56,820 --> 00:20:55,270
+computer and he had to pull the
+
+563
+00:20:58,950 --> 00:20:56,830
+questions up from it he's like oh he's
+
+564
+00:21:01,500 --> 00:20:58,960
+logged into Twitter and it's just like
+
+565
+00:21:05,280 --> 00:21:01,510
+you know like taking control of us
+
+566
+00:21:07,170 --> 00:21:05,290
+someone someone who's public or public
+
+567
+00:21:09,030 --> 00:21:07,180
+figures Twitter account for a couple
+
+568
+00:21:12,360 --> 00:21:09,040
+minutes can put [\h__\h] things into a
+
+569
+00:21:14,310 --> 00:21:12,370
+tailspin fast man like he I mean just go
+
+570
+00:21:16,650 --> 00:21:14,320
+throw some hate speech on there and holy
+
+571
+00:21:20,610 --> 00:21:16,660
+[\h__\h] just watch it all come crumbling
+
+572
+00:21:22,230 --> 00:21:20,620
+down yeah it's it's we're really in a
+
+573
+00:21:24,390 --> 00:21:22,240
+fragile world sometimes are there any
+
+574
+00:21:27,030 --> 00:21:24,400
+examples of social media hacking like
+
+575
+00:21:29,100 --> 00:21:27,040
+that backfiring cuz you don't see a lot
+
+576
+00:21:30,030 --> 00:21:29,110
+of it the only time I see is like my
+
+577
+00:21:33,960 --> 00:21:30,040
+account got hacked
+
+578
+00:21:35,730 --> 00:21:33,970
+usually from somebody not famous I don't
+
+579
+00:21:38,700 --> 00:21:35,740
+remember the exact details but there was
+
+580
+00:21:41,610 --> 00:21:38,710
+one politician that had like a blog post
+
+581
+00:21:42,720 --> 00:21:41,620
+from years and years ago and it was it
+
+582
+00:21:45,570 --> 00:21:42,730
+was a little racist
+
+583
+00:21:47,520 --> 00:21:45,580
+and some people were pulling us up
+
+584
+00:21:49,230 --> 00:21:47,530
+saying oh how terrible is this you know
+
+585
+00:21:51,540 --> 00:21:49,240
+I have such like racist blog posts and
+
+586
+00:21:53,040 --> 00:21:51,550
+stuff and she was like oh I did not
+
+587
+00:21:55,020 --> 00:21:53,050
+write that I got hacked somebody hacked
+
+588
+00:21:57,030 --> 00:21:55,030
+my blog and they put that on there and
+
+589
+00:21:58,590 --> 00:21:57,040
+that was a story and that's what
+
+590
+00:21:59,400 --> 00:21:58,600
+everyone bought like okay you didn't do
+
+591
+00:22:00,840 --> 00:21:59,410
+it fair enough
+
+592
+00:22:02,790 --> 00:22:00,850
+and then like a few months later
+
+593
+00:22:04,380 --> 00:22:02,800
+somebody actually pulled up like proof
+
+594
+00:22:06,300 --> 00:22:04,390
+that she did write it that many years
+
+595
+00:22:08,730 --> 00:22:06,310
+ago because she like commented on it
+
+596
+00:22:10,200 --> 00:22:08,740
+somewhere else and she did not get
+
+597
+00:22:13,080 --> 00:22:10,210
+hacked she did write it but she was just
+
+598
+00:22:15,990 --> 00:22:13,090
+using the hack as like an excuse to like
+
+599
+00:22:17,610 --> 00:22:16,000
+whoops I am screwed but I'll try to
+
+600
+00:22:19,740 --> 00:22:17,620
+raise the budget saying I didn't do it
+
+601
+00:22:21,300 --> 00:22:19,750
+but hey what's what's your feeling about
+
+602
+00:22:23,070 --> 00:22:21,310
+that people going back now that we do
+
+603
+00:22:25,650 --> 00:22:23,080
+have a profile that's decades long
+
+604
+00:22:27,450 --> 00:22:25,660
+sometimes now on the internet and people
+
+605
+00:22:29,610 --> 00:22:27,460
+are going back and finding all this [\h__\h]
+
+606
+00:22:32,280 --> 00:22:29,620
+on people I mean where does this lead us
+
+607
+00:22:35,310 --> 00:22:32,290
+as a society like I feel like nothing
+
+608
+00:22:36,480 --> 00:22:35,320
+will be secret or sacred eventually
+
+609
+00:22:39,600 --> 00:22:36,490
+everything will just be will just be all
+
+610
+00:22:41,520 --> 00:22:39,610
+open books yeah it's weird you know
+
+611
+00:22:44,700 --> 00:22:41,530
+growing up without like somebody
+
+612
+00:22:46,800 --> 00:22:44,710
+videotaping you beating up that kid you
+
+613
+00:22:47,940 --> 00:22:46,810
+know you just say yeah yeah I didn't
+
+614
+00:22:49,760 --> 00:22:47,950
+actually beat him up or something now
+
+615
+00:22:52,830 --> 00:22:49,770
+it's like everyone films and eaten up
+
+616
+00:22:55,680 --> 00:22:52,840
+good I didn't realize oh man that's
+
+617
+00:22:57,750 --> 00:22:55,690
+that's the nightly news now and it's so
+
+618
+00:22:59,640 --> 00:22:57,760
+easy yeah it's it's weird having our
+
+619
+00:23:01,670 --> 00:22:59,650
+lives documented in a whole new way and
+
+620
+00:23:03,750 --> 00:23:01,680
+I'm still getting used to it I think
+
+621
+00:23:05,400 --> 00:23:03,760
+something I'm gonna start doing is just
+
+622
+00:23:07,200 --> 00:23:05,410
+deleting like all my old social media
+
+623
+00:23:09,180 --> 00:23:07,210
+posts like anything over 30 days old
+
+624
+00:23:11,520 --> 00:23:09,190
+delete it because why do I need like
+
+625
+00:23:15,360 --> 00:23:11,530
+Twitter tweets from like 6 years ago out
+
+626
+00:23:17,910 --> 00:23:15,370
+there I don't so I don't want especially
+
+627
+00:23:20,670 --> 00:23:17,920
+as hate speech gets redefined oh yeah
+
+628
+00:23:23,190 --> 00:23:20,680
+that's it oh yeah you said [\h__\h]
+
+629
+00:23:24,390 --> 00:23:23,200
+[\h__\h] that's it string them up up so
+
+630
+00:23:26,550 --> 00:23:24,400
+again I think this is what are you
+
+631
+00:23:27,540 --> 00:23:26,560
+calling in yeah no but that's a big one
+
+632
+00:23:29,850 --> 00:23:27,550
+here right now because they're just
+
+633
+00:23:31,230 --> 00:23:29,860
+they're Rio they're renaming all the
+
+634
+00:23:33,840 --> 00:23:31,240
+[\h__\h] Hockey League we have a hockey
+
+635
+00:23:36,099 --> 00:23:33,850
+league a league division to division
+
+636
+00:23:41,059 --> 00:23:36,109
+called [\h__\h] so that's
+
+637
+00:23:46,369 --> 00:23:41,069
+it's a coast-to-coast so sorry to
+
+638
+00:23:48,229 --> 00:23:46,379
+interrupt you there do you think there's
+
+639
+00:23:50,389 --> 00:23:48,239
+a real threat like after looking into
+
+640
+00:23:52,039 --> 00:23:50,399
+all this and being in security and and
+
+641
+00:23:54,019 --> 00:23:52,049
+do you realize like is this really I
+
+642
+00:23:57,169 --> 00:23:54,029
+mean this is sort of the new war zone I
+
+643
+00:23:59,749 --> 00:23:57,179
+mean is the threats must be fairly real
+
+644
+00:24:02,649 --> 00:23:59,759
+from foreign actors everywhere I mean
+
+645
+00:24:05,149 --> 00:24:02,659
+how how bad is it
+
+646
+00:24:08,809 --> 00:24:05,159
+it's it's just as bad as you can imagine
+
+647
+00:24:10,759 --> 00:24:08,819
+I think the the government the US
+
+648
+00:24:12,829 --> 00:24:10,769
+government has never claimed to do like
+
+649
+00:24:16,069 --> 00:24:12,839
+an attack cyberattack they never
+
+650
+00:24:19,849 --> 00:24:16,079
+admitted to any of them and and there's
+
+651
+00:24:21,949 --> 00:24:19,859
+proof that they have so this is this is
+
+652
+00:24:23,180 --> 00:24:21,959
+kind of weird that they don't we don't
+
+653
+00:24:25,759 --> 00:24:23,190
+even talk like the government doesn't
+
+654
+00:24:27,439 --> 00:24:25,769
+even talk about what its capabilities
+
+655
+00:24:29,359 --> 00:24:27,449
+are you can talk about oh yeah we all we
+
+656
+00:24:30,649 --> 00:24:29,369
+have these bunker busters and these
+
+657
+00:24:32,649 --> 00:24:30,659
+nuclear weapons but we're not going to
+
+658
+00:24:34,879 --> 00:24:32,659
+tell you what cyber weapons we have and
+
+659
+00:24:36,949 --> 00:24:34,889
+you know one of the tricky situations
+
+660
+00:24:41,689 --> 00:24:36,959
+was was because any can't hack elections
+
+661
+00:24:45,139 --> 00:24:41,699
+and blame it on Russia yeah the there
+
+662
+00:24:47,899 --> 00:24:45,149
+was like a chemical chemical weapons
+
+663
+00:24:49,399 --> 00:24:47,909
+treaty that took like 20 years to get
+
+664
+00:24:50,959 --> 00:24:49,409
+written it took forever like nobody
+
+665
+00:24:52,189 --> 00:24:50,969
+could agree on what a chemical weapon is
+
+666
+00:24:53,389 --> 00:24:52,199
+or when you should use chemical weapons
+
+667
+00:24:55,879 --> 00:24:53,399
+and all these things it was a really
+
+668
+00:24:57,409 --> 00:24:55,889
+sticky situation but eventually you know
+
+669
+00:24:58,849 --> 00:24:57,419
+you know leaders started talking about
+
+670
+00:25:01,430 --> 00:24:58,859
+what what's acceptable and what's not
+
+671
+00:25:03,309 --> 00:25:01,440
+acceptable and I think it's gonna take I
+
+672
+00:25:06,499 --> 00:25:03,319
+mean we're in this first generation of
+
+673
+00:25:08,899 --> 00:25:06,509
+kind of computers though and it takes
+
+674
+00:25:11,329 --> 00:25:08,909
+like the first generation abuses the
+
+675
+00:25:12,739 --> 00:25:11,339
+crap out of it like like when is it
+
+676
+00:25:14,389 --> 00:25:12,749
+sorry to interrupt but how [\h__\h] up is
+
+677
+00:25:17,329 --> 00:25:14,399
+it that the first generation gets deep
+
+678
+00:25:20,449 --> 00:25:17,339
+fake and stuff like that like where does
+
+679
+00:25:21,949 --> 00:25:20,459
+that spits end up and you know area
+
+680
+00:25:23,539 --> 00:25:21,959
+that's really scary I don't think we're
+
+681
+00:25:25,879 --> 00:25:23,549
+ready for that at all like it's gonna
+
+682
+00:25:27,409 --> 00:25:25,889
+it's gonna get worse and worse and worse
+
+683
+00:25:30,919 --> 00:25:27,419
+like we're not we're not able to call
+
+684
+00:25:32,509 --> 00:25:30,929
+out like unequivocally this is a fact or
+
+685
+00:25:33,799 --> 00:25:32,519
+not and then all we've got this
+
+686
+00:25:37,890 --> 00:25:33,809
+introducing it to just make more
+
+687
+00:25:39,210 --> 00:25:37,900
+problems for us you start
+
+688
+00:25:41,130 --> 00:25:39,220
+because I never thought about that we
+
+689
+00:25:43,020 --> 00:25:41,140
+are still in the first generation of
+
+690
+00:25:45,480 --> 00:25:43,030
+computers and stuff though now we can
+
+691
+00:25:48,660 --> 00:25:45,490
+make fake videos with people we can make
+
+692
+00:25:50,490 --> 00:25:48,670
+Nicolas Cage in every movie I was
+
+693
+00:25:52,920 --> 00:25:50,500
+thinking like when when you introduce
+
+694
+00:25:54,870 --> 00:25:52,930
+like alcohol to a society the first
+
+695
+00:25:57,180 --> 00:25:54,880
+generation abuses the crap out of it and
+
+696
+00:25:59,490 --> 00:25:57,190
+it gets banned and it's like no boys you
+
+697
+00:26:01,080 --> 00:25:59,500
+guys don't get this anymore and then we
+
+698
+00:26:02,820 --> 00:26:01,090
+have to like learn and pass it on from
+
+699
+00:26:04,380 --> 00:26:02,830
+you know downs generation generation to
+
+700
+00:26:06,630 --> 00:26:04,390
+say okay look this is how to properly
+
+701
+00:26:08,010 --> 00:26:06,640
+use alcohol we're gonna bring it back
+
+702
+00:26:10,350 --> 00:26:08,020
+we're gonna we're gonna we're gonna
+
+703
+00:26:12,900 --> 00:26:10,360
+remember you know not to get so crazy
+
+704
+00:26:15,180 --> 00:26:12,910
+with it and I think you know some stuff
+
+705
+00:26:16,370 --> 00:26:15,190
+is it's gonna get crazy with the
+
+706
+00:26:19,620 --> 00:26:16,380
+Internet where it's going we're gonna
+
+707
+00:26:22,260 --> 00:26:19,630
+I'm guessing that more stuff's gonna get
+
+708
+00:26:24,390 --> 00:26:22,270
+shut down you know because you're gonna
+
+709
+00:26:25,830 --> 00:26:24,400
+say oh because child porn is on the
+
+710
+00:26:27,900 --> 00:26:25,840
+internet we're not going to allow you to
+
+711
+00:26:28,980 --> 00:26:27,910
+get outside the US on the Internet or
+
+712
+00:26:30,450 --> 00:26:28,990
+something like that and there was gonna
+
+713
+00:26:33,000 --> 00:26:30,460
+be more and more regulations on there
+
+714
+00:26:34,920 --> 00:26:33,010
+before we all kind of just say hey we're
+
+715
+00:26:37,530 --> 00:26:34,930
+we can't we can't allow you guys to have
+
+716
+00:26:38,820 --> 00:26:37,540
+these walls over between nations on the
+
+717
+00:26:40,920 --> 00:26:38,830
+Internet the internet needs to be
+
+718
+00:26:42,750 --> 00:26:40,930
+worldwide and it's gonna it's gonna grow
+
+719
+00:26:44,640 --> 00:26:42,760
+and shrink a few times before we finally
+
+720
+00:26:47,970 --> 00:26:44,650
+learn how to use it responsibly I think
+
+721
+00:26:50,130 --> 00:26:47,980
+it's gonna take a while yeah but I feel
+
+722
+00:26:51,780 --> 00:26:50,140
+like it's I feel like it's if it goes to
+
+723
+00:26:53,730 --> 00:26:51,790
+a certain point it won't be able to snap
+
+724
+00:26:56,010 --> 00:26:53,740
+back or bounce back to some reasonable
+
+725
+00:26:59,280 --> 00:26:56,020
+point because you know there's so much
+
+726
+00:27:00,720 --> 00:26:59,290
+disinformation and so much like Karen
+
+727
+00:27:01,980 --> 00:27:00,730
+was mentioning these things can be faked
+
+728
+00:27:03,450 --> 00:27:01,990
+now and when do we get to the point
+
+729
+00:27:05,340 --> 00:27:03,460
+where just you you can't believe
+
+730
+00:27:07,950 --> 00:27:05,350
+anything anymore I mean I think we're
+
+731
+00:27:10,350 --> 00:27:07,960
+there and and we're basically I get the
+
+732
+00:27:12,650 --> 00:27:10,360
+feeling that we're basically we talked
+
+733
+00:27:15,720 --> 00:27:12,660
+about this you know simulation digital
+
+734
+00:27:17,490 --> 00:27:15,730
+universe kind of thing but in some ways
+
+735
+00:27:21,990 --> 00:27:17,500
+our perceptions our perceptions are
+
+736
+00:27:23,640 --> 00:27:22,000
+created by by these things that I don't
+
+737
+00:27:26,150 --> 00:27:23,650
+think can go backwards anymore like I
+
+738
+00:27:28,770 --> 00:27:26,160
+think once we go to a point where
+
+739
+00:27:31,470 --> 00:27:28,780
+reading too much Unabomber manifesto
+
+740
+00:27:32,640 --> 00:27:31,480
+don't you think though you think what
+
+741
+00:27:34,740 --> 00:27:32,650
+it's gonna get to a point where it can't
+
+742
+00:27:36,990 --> 00:27:34,750
+come back like it will just be in a
+
+743
+00:27:38,490 --> 00:27:37,000
+dystopian world of you believe or you
+
+744
+00:27:40,140 --> 00:27:38,500
+have to believe everything that you see
+
+745
+00:27:42,870 --> 00:27:40,150
+online are you or you can't believe
+
+746
+00:27:45,400 --> 00:27:42,880
+anything you see online like
+
+747
+00:27:48,850 --> 00:27:45,410
+you know what some days that might be
+
+748
+00:27:50,620 --> 00:27:48,860
+better because think about this like and
+
+749
+00:27:52,870 --> 00:27:50,630
+I could be wrong what if I think maybe a
+
+750
+00:27:55,419 --> 00:27:52,880
+couple hundred years ago and you know
+
+751
+00:27:57,460 --> 00:27:55,429
+news still traveled by telegram and you
+
+752
+00:27:59,680 --> 00:27:57,470
+know it might have been a rougher living
+
+753
+00:28:02,520 --> 00:27:59,690
+but for some reason I still think it
+
+754
+00:28:04,630 --> 00:28:02,530
+might have been maybe like a slightly
+
+755
+00:28:06,160 --> 00:28:04,640
+happier time because you're less
+
+756
+00:28:07,990 --> 00:28:06,170
+stressed out
+
+757
+00:28:11,850 --> 00:28:08,000
+you've got more meaning and purpose
+
+758
+00:28:16,810 --> 00:28:14,620
+so then you get into this slowly thing
+
+759
+00:28:18,730 --> 00:28:16,820
+where this you know and I think I don't
+
+760
+00:28:20,650 --> 00:28:18,740
+know Jack might disagree but we've
+
+761
+00:28:22,810 --> 00:28:20,660
+become pretty apparent that all of our
+
+762
+00:28:25,299 --> 00:28:22,820
+news agencies and [\h__\h] are just
+
+763
+00:28:26,860 --> 00:28:25,309
+propaganda networks I mean there's no
+
+764
+00:28:29,560 --> 00:28:26,870
+reason to think that hasn't been the
+
+765
+00:28:31,299 --> 00:28:29,570
+same for a long long time so maybe it
+
+766
+00:28:33,760 --> 00:28:31,309
+getting the point that nothing is real
+
+767
+00:28:36,640 --> 00:28:33,770
+anymore is almost you till you no closer
+
+768
+00:28:38,950 --> 00:28:36,650
+to a utopian because maybe it gets to
+
+769
+00:28:40,810 --> 00:28:38,960
+the point where people are like I mean a
+
+770
+00:28:42,820 --> 00:28:40,820
+bunch of people are canceling their
+
+771
+00:28:44,860 --> 00:28:42,830
+cable on an unprecedented rate and maybe
+
+772
+00:28:46,780 --> 00:28:44,870
+that has something to do with it and if
+
+773
+00:28:49,810 --> 00:28:46,790
+it does then maybe it is some sort of
+
+774
+00:28:53,350 --> 00:28:49,820
+weird good byproduct of the
+
+775
+00:28:56,049 --> 00:28:53,360
+oversaturation of fakeness mmm-hmm if
+
+776
+00:28:59,919 --> 00:28:56,059
+that makes sense there's a lot of
+
+777
+00:29:03,160 --> 00:28:59,929
+opinions out there when when you have
+
+778
+00:29:05,740 --> 00:29:03,170
+like people in elite elite leaders of
+
+779
+00:29:07,990 --> 00:29:05,750
+the country taking bribes to get certain
+
+780
+00:29:10,450 --> 00:29:08,000
+bills passed as well it just adds to the
+
+781
+00:29:12,430 --> 00:29:10,460
+to the lies and the and all the stuff
+
+782
+00:29:14,710 --> 00:29:12,440
+out there and so I don't know like
+
+783
+00:29:17,799 --> 00:29:14,720
+having a lot of research out there that
+
+784
+00:29:19,630 --> 00:29:17,809
+is politically motivated or being paid
+
+785
+00:29:23,740 --> 00:29:19,640
+to do the research to find specific
+
+786
+00:29:24,910 --> 00:29:23,750
+stuff you know you know here's some
+
+787
+00:29:27,549 --> 00:29:24,920
+money can you please find this
+
+788
+00:29:29,980 --> 00:29:27,559
+particular yeah you'll be able to find
+
+789
+00:29:31,660 --> 00:29:29,990
+that particular thing with you know
+
+790
+00:29:33,580 --> 00:29:31,670
+enough research but it may not be true
+
+791
+00:29:36,520 --> 00:29:33,590
+but you could find you no evidence of it
+
+792
+00:29:38,230 --> 00:29:36,530
+slightly you know maybe 1% of it is out
+
+793
+00:29:40,060 --> 00:29:38,240
+there that's that way and so that
+
+794
+00:29:42,970 --> 00:29:40,070
+becomes like the entire research project
+
+795
+00:29:46,600 --> 00:29:42,980
+and that's I think that's uh you know
+
+796
+00:29:48,850 --> 00:29:46,610
+needs to be addressed somehow you know
+
+797
+00:29:51,340 --> 00:29:48,860
+politicians don't need to be taking so
+
+798
+00:29:53,890 --> 00:29:51,350
+many bribes and some of this research
+
+799
+00:29:55,240 --> 00:29:53,900
+needs to be fact checked by independent
+
+800
+00:29:56,259 --> 00:29:55,250
+bodies or something I'm not exactly sure
+
+801
+00:29:58,239 --> 00:29:56,269
+but
+
+802
+00:30:00,909 --> 00:29:58,249
+there's definitely a war on on fax right
+
+803
+00:30:02,919 --> 00:30:00,919
+now yeah one consciousness - you know
+
+804
+00:30:06,639 --> 00:30:02,929
+it's funny how many times the problem
+
+805
+00:30:08,079 --> 00:30:06,649
+comes down to [\h__\h] money because like
+
+806
+00:30:11,529 --> 00:30:08,089
+you know both those things you said
+
+807
+00:30:16,440 --> 00:30:11,539
+those are both money and and the
+
+808
+00:30:18,759 --> 00:30:16,450
+solution is usually love interesting
+
+809
+00:30:21,039 --> 00:30:18,769
+because that's just it right there's too
+
+810
+00:30:22,749 --> 00:30:21,049
+much money in science there's science is
+
+811
+00:30:24,310 --> 00:30:22,759
+bought and paid for by whoever has the
+
+812
+00:30:26,440 --> 00:30:24,320
+most money in the same as the politics
+
+813
+00:30:28,989 --> 00:30:26,450
+and it's just out in the open now
+
+814
+00:30:32,769 --> 00:30:28,999
+it's called lobbying we just had came up
+
+815
+00:30:33,999 --> 00:30:32,779
+with a name for bribing politicians well
+
+816
+00:30:36,639 --> 00:30:34,009
+know what the actual definition of a
+
+817
+00:30:40,569 --> 00:30:36,649
+lobbyist is have you ever hacked
+
+818
+00:30:42,459 --> 00:30:40,579
+anything yeah my first hack was Sim City
+
+819
+00:30:45,279 --> 00:30:42,469
+the first video game or the first
+
+820
+00:30:46,629 --> 00:30:45,289
+version of it and I I hacked into the
+
+821
+00:30:48,999 --> 00:30:46,639
+save game file to give myself like a
+
+822
+00:30:51,249 --> 00:30:49,009
+billion sim dollars or whatever and then
+
+823
+00:30:53,560 --> 00:30:51,259
+I could play what however I wanted I was
+
+824
+00:30:55,719 --> 00:30:53,570
+like I was the game that I left video
+
+825
+00:30:59,169 --> 00:30:55,729
+games from the last one I play it I
+
+826
+00:31:00,489 --> 00:30:59,179
+think what's the Sim City no Sim City so
+
+827
+00:31:02,349 --> 00:31:00,499
+did you just come up with that how does
+
+828
+00:31:03,849 --> 00:31:02,359
+how does that like how does it get can
+
+829
+00:31:07,060 --> 00:31:03,859
+you give a server because I've got no
+
+830
+00:31:08,799 --> 00:31:07,070
+[\h__\h] skill at hacking I'm pretty
+
+831
+00:31:11,019 --> 00:31:08,809
+handy with the computer I can figure
+
+832
+00:31:12,789 --> 00:31:11,029
+things out and sometimes it looks like
+
+833
+00:31:14,769 --> 00:31:12,799
+it was hacked and slashed together but
+
+834
+00:31:16,749 --> 00:31:14,779
+that's not as closest I get to hacking
+
+835
+00:31:18,699 --> 00:31:16,759
+so like how does that how does that even
+
+836
+00:31:20,619 --> 00:31:18,709
+stop process even come aboard did you
+
+837
+00:31:22,299 --> 00:31:20,629
+find out about it someplace or did you
+
+838
+00:31:24,159 --> 00:31:22,309
+just come up with it on your own I think
+
+839
+00:31:26,229 --> 00:31:24,169
+no I came up with out on my own but I
+
+840
+00:31:30,009 --> 00:31:26,239
+think hacking in my mind is just kind of
+
+841
+00:31:31,419 --> 00:31:30,019
+a loose interpretation of when when
+
+842
+00:31:33,219 --> 00:31:31,429
+something doesn't work you figure out a
+
+843
+00:31:36,339 --> 00:31:33,229
+way to make it do what it's not supposed
+
+844
+00:31:38,409 --> 00:31:36,349
+to do and so you've probably like turn I
+
+845
+00:31:40,629 --> 00:31:38,419
+don't know something into something else
+
+846
+00:31:43,209 --> 00:31:40,639
+I turned our corn on the cob holder into
+
+847
+00:31:46,949 --> 00:31:43,219
+a dabber the other day yeah you could
+
+848
+00:31:50,739 --> 00:31:48,940
+something in this but that's the whole
+
+849
+00:31:52,810 --> 00:31:50,749
+point of it right it's like you think
+
+850
+00:31:53,949 --> 00:31:52,820
+that you think okay this is what I have
+
+851
+00:31:55,599 --> 00:31:53,959
+to work with these are the tools I have
+
+852
+00:31:57,849 --> 00:31:55,609
+to work with how can I get the thing I
+
+853
+00:31:59,619 --> 00:31:57,859
+need to make our you know how what can I
+
+854
+00:32:02,799 --> 00:31:59,629
+do to these tools to get something I
+
+855
+00:32:04,479 --> 00:32:02,809
+actually need or something and so I mean
+
+856
+00:32:06,459 --> 00:32:04,489
+back then it was I was in high school or
+
+857
+00:32:09,069 --> 00:32:06,469
+something and I was just opening up the
+
+858
+00:32:10,150 --> 00:32:09,079
+save game file and trying to read what
+
+859
+00:32:12,760 --> 00:32:10,160
+was a
+
+860
+00:32:14,770 --> 00:32:12,770
+was in there and just changing some of
+
+861
+00:32:16,840 --> 00:32:14,780
+the data changes one to a zero and a
+
+862
+00:32:18,370 --> 00:32:16,850
+nine to a three and then open it up in
+
+863
+00:32:19,570 --> 00:32:18,380
+the game and see what was different fair
+
+864
+00:32:22,540 --> 00:32:19,580
+enough I didn't like the name of the
+
+865
+00:32:24,430 --> 00:32:22,550
+town and other stuff and it was just it
+
+866
+00:32:26,770 --> 00:32:24,440
+was really throwing darts in the door in
+
+867
+00:32:28,900 --> 00:32:26,780
+the dark and eventually I hit the right
+
+868
+00:32:34,290 --> 00:32:28,910
+number that was the value of the money
+
+869
+00:32:39,400 --> 00:32:37,480
+what that second hack yeah because
+
+870
+00:32:40,750 --> 00:32:39,410
+that's funny because I remember when you
+
+871
+00:32:42,490 --> 00:32:40,760
+tell a story kind of reminds me of like
+
+872
+00:32:44,050 --> 00:32:42,500
+you know you always hear the jobs and
+
+873
+00:32:45,760 --> 00:32:44,060
+Wozniak story where the first thing was
+
+874
+00:32:47,050 --> 00:32:45,770
+that stupid tone thing that they play on
+
+875
+00:32:49,390 --> 00:32:47,060
+the payphone and they could get I
+
+876
+00:32:50,800 --> 00:32:49,400
+remember when I was a kid you know it's
+
+877
+00:32:52,720 --> 00:32:50,810
+funny when I was a kid oh this would
+
+878
+00:32:54,160 --> 00:32:52,730
+have been the 80s and this is probably
+
+879
+00:32:57,610 --> 00:32:54,170
+like when Jobs has just made in this
+
+880
+00:32:59,680 --> 00:32:57,620
+thing and there was this urban legend in
+
+881
+00:33:01,510 --> 00:32:59,690
+[\h__\h] Red Lake Ontario that you could
+
+882
+00:33:03,430 --> 00:33:01,520
+get free long-distance somehow and I
+
+883
+00:33:04,930 --> 00:33:03,440
+remember like we would set up that but
+
+884
+00:33:06,970 --> 00:33:04,940
+we thought it was a tapping thing so
+
+885
+00:33:08,440 --> 00:33:06,980
+he'd sit at the payphone and we thought
+
+886
+00:33:09,850 --> 00:33:08,450
+if you like tap the button a number
+
+887
+00:33:11,980 --> 00:33:09,860
+times one two three four five six seven
+
+888
+00:33:14,080 --> 00:33:11,990
+when is it in try and do that to the men
+
+889
+00:33:17,740 --> 00:33:14,090
+didn't work but I wonder if that was
+
+890
+00:33:19,420 --> 00:33:17,750
+like a ripple from the actual path
+
+891
+00:33:21,190 --> 00:33:19,430
+definitely that's it that's that's how a
+
+892
+00:33:23,050 --> 00:33:21,200
+lot of these hacks work is you just kind
+
+893
+00:33:25,930 --> 00:33:23,060
+of brute force all these different
+
+894
+00:33:27,190 --> 00:33:25,940
+things that maybe the person who made
+
+895
+00:33:30,190 --> 00:33:27,200
+that phone never thought somebody would
+
+896
+00:33:31,780 --> 00:33:30,200
+do and and that ends up creating some
+
+897
+00:33:33,160 --> 00:33:31,790
+sort of bug or something in the code and
+
+898
+00:33:36,730 --> 00:33:33,170
+ends up coming a call that's very
+
+899
+00:33:40,690 --> 00:33:36,740
+possible you know um after after that
+
+900
+00:33:44,350 --> 00:33:40,700
+what my dad kind of taught me was social
+
+901
+00:33:48,700 --> 00:33:44,360
+engineering and this is where you kind
+
+902
+00:33:50,320 --> 00:33:48,710
+of hack the the human mind and so we I
+
+903
+00:33:52,780 --> 00:33:50,330
+don't know why but he was always like
+
+904
+00:33:54,450 --> 00:33:52,790
+trying to sneak me into Disneyland sneak
+
+905
+00:33:57,010 --> 00:33:54,460
+me into the baseball game sneak me into
+
+906
+00:33:58,840 --> 00:33:57,020
+play you know some movie theater or
+
+907
+00:34:01,150 --> 00:33:58,850
+something and it's like he taught me
+
+908
+00:34:03,190 --> 00:34:01,160
+this and so before I knew it I was
+
+909
+00:34:05,800 --> 00:34:03,200
+sneaking into everything that I could
+
+910
+00:34:08,370 --> 00:34:05,810
+sneak into specifically like Disneyland
+
+911
+00:34:11,290 --> 00:34:08,380
+and water parks and theme parks and
+
+912
+00:34:15,190 --> 00:34:11,300
+football games anything that costs I was
+
+913
+00:34:17,020 --> 00:34:15,200
+sneaking into them all I don't know if
+
+914
+00:34:19,060 --> 00:34:17,030
+that's considered a hack but yeah sure
+
+915
+00:34:21,800 --> 00:34:19,070
+sure my sister does that I snuck into
+
+916
+00:34:24,430 --> 00:34:21,810
+the stamp you always get into things
+
+917
+00:34:27,050 --> 00:34:24,440
+oh yeah you got promptly arrested yeah
+
+918
+00:34:29,210 --> 00:34:27,060
+they just took us outside of the garden
+
+919
+00:34:31,399 --> 00:34:29,220
+it was so elaborate - we like climbed
+
+920
+00:34:32,780 --> 00:34:31,409
+over the roundup building they're doing
+
+921
+00:34:34,100 --> 00:34:32,790
+construction on one time of it so
+
+922
+00:34:36,770 --> 00:34:34,110
+there's some scaffold there we climbed
+
+923
+00:34:38,870 --> 00:34:36,780
+up onto the roof jumped over we jumped
+
+924
+00:34:40,220 --> 00:34:38,880
+down onto the lower roof there's some
+
+925
+00:34:42,830 --> 00:34:40,230
+cops on the one side so went to the
+
+926
+00:34:44,690 --> 00:34:42,840
+other side jumped into a tree and climb
+
+927
+00:34:45,919 --> 00:34:44,700
+down the tree and you got caught we got
+
+928
+00:34:52,550 --> 00:34:45,929
+to the part of the tree - cause we just
+
+929
+00:34:54,169 --> 00:34:52,560
+said wait it's too bad so if you uh what
+
+930
+00:34:56,690 --> 00:34:54,179
+about mr. robot and have you watched
+
+931
+00:34:59,150 --> 00:34:56,700
+that and for somebody that's not very
+
+932
+00:35:03,680 --> 00:34:59,160
+computer literate like me it sure seems
+
+933
+00:35:05,330 --> 00:35:03,690
+fairly fairly interesting and accurate
+
+934
+00:35:07,670 --> 00:35:05,340
+like if you were if you fellas watching
+
+935
+00:35:09,140 --> 00:35:07,680
+it as you know as a hacker heck yeah man
+
+936
+00:35:12,650 --> 00:35:09,150
+that's that's one of my favorite shows
+
+937
+00:35:14,390 --> 00:35:12,660
+that the people who make that are the
+
+938
+00:35:17,090 --> 00:35:14,400
+like there's consultants and even
+
+939
+00:35:19,630 --> 00:35:17,100
+producers are very much I mean even Sam
+
+940
+00:35:22,340 --> 00:35:19,640
+s male was very much in the security
+
+941
+00:35:24,560 --> 00:35:22,350
+before making the show and Sam the
+
+942
+00:35:26,450 --> 00:35:24,570
+director was was very adamant about
+
+943
+00:35:27,740 --> 00:35:26,460
+every hack we do it needs to be as
+
+944
+00:35:30,110 --> 00:35:27,750
+realistic as possible
+
+945
+00:35:32,540 --> 00:35:30,120
+and so the he hires consultants to say
+
+946
+00:35:34,550 --> 00:35:32,550
+here's what the plot is of the story how
+
+947
+00:35:36,080 --> 00:35:34,560
+do we make a hack connect these two plot
+
+948
+00:35:39,170 --> 00:35:36,090
+points how do we get him to get the keys
+
+949
+00:35:41,780 --> 00:35:39,180
+to this or to get this thing and so the
+
+950
+00:35:42,890 --> 00:35:41,790
+consultants will come up with historical
+
+951
+00:35:44,840 --> 00:35:42,900
+hacks that have probably been in the
+
+952
+00:35:47,300 --> 00:35:44,850
+news that may have get him in there so
+
+953
+00:35:51,650 --> 00:35:47,310
+like they hack into the data center I
+
+954
+00:35:54,200 --> 00:35:51,660
+using a Raspberry Pi on a I don't know
+
+955
+00:35:55,910 --> 00:35:54,210
+the thermometer the thermostat and this
+
+956
+00:35:56,660 --> 00:35:55,920
+was something similar to what happened
+
+957
+00:35:59,540 --> 00:35:56,670
+at Target
+
+958
+00:36:01,670 --> 00:35:59,550
+I think target hack was similar there
+
+959
+00:36:03,530 --> 00:36:01,680
+was a hack through the thermostat system
+
+960
+00:36:06,740 --> 00:36:03,540
+so they were there they're always using
+
+961
+00:36:08,630 --> 00:36:06,750
+this kind of realistic hacks to make the
+
+962
+00:36:11,960 --> 00:36:08,640
+plot go on and I love that about the
+
+963
+00:36:13,850 --> 00:36:11,970
+show it's really it's really realistic
+
+964
+00:36:15,320 --> 00:36:13,860
+in the way that the hacking takes place
+
+965
+00:36:16,940 --> 00:36:15,330
+they're cool that's good to know I
+
+966
+00:36:19,100 --> 00:36:16,950
+thought I mean I thought it was I felt
+
+967
+00:36:22,280 --> 00:36:19,110
+like it was watching it but I didn't you
+
+968
+00:36:25,490 --> 00:36:22,290
+know really just so I fire or not but
+
+969
+00:36:28,670 --> 00:36:25,500
+yeah I forgot about yeah I forgot a
+
+970
+00:36:30,650 --> 00:36:28,680
+Lister robot actually yeah yeah another
+
+971
+00:36:31,760 --> 00:36:30,660
+one that's pretty accurate I feel like
+
+972
+00:36:34,070 --> 00:36:31,770
+is
+
+973
+00:36:35,930 --> 00:36:34,080
+Silicon Valley there's like a security
+
+974
+00:36:37,670 --> 00:36:35,940
+guy in there and he seems to be talking
+
+975
+00:36:40,070 --> 00:36:37,680
+like when he starts talking the language
+
+976
+00:36:43,010 --> 00:36:40,080
+I'm like wow that's legit right there is
+
+977
+00:36:44,570 --> 00:36:43,020
+really different DDoS attacks and stuff
+
+978
+00:36:46,430 --> 00:36:44,580
+I'm like yeah that what you would need
+
+979
+00:36:48,620 --> 00:36:46,440
+to consider all that stuff I'm so out of
+
+980
+00:36:51,140 --> 00:36:48,630
+touch I actually just came out of my no
+
+981
+00:36:54,940 --> 00:36:51,150
+TV slump and started because I heard
+
+982
+00:36:57,829 --> 00:36:54,950
+planet Earth their blue planet - was on
+
+983
+00:36:59,420 --> 00:36:57,839
+Netflix so I've been watching that I've
+
+984
+00:37:04,070 --> 00:36:59,430
+been waiting for Blue Planet 2 for like
+
+985
+00:37:07,870 --> 00:37:04,080
+10 years so I will podcast and why
+
+986
+00:37:11,480 --> 00:37:07,880
+podcasting how long did you want to be
+
+987
+00:37:13,220 --> 00:37:11,490
+yeah well we're podcasters aways get
+
+988
+00:37:15,230 --> 00:37:13,230
+excited to talk about podcasting so yeah
+
+989
+00:37:17,180 --> 00:37:15,240
+did you when did you decide you want to
+
+990
+00:37:19,700 --> 00:37:17,190
+do a podcast did you listen to one that
+
+991
+00:37:21,170 --> 00:37:19,710
+made you decide I get I mean I've been
+
+992
+00:37:22,940 --> 00:37:21,180
+listening to like this American life for
+
+993
+00:37:24,589 --> 00:37:22,950
+10 years or so and there's been so many
+
+994
+00:37:26,690 --> 00:37:24,599
+times where I'm just in the car you know
+
+995
+00:37:28,430 --> 00:37:26,700
+at that driveway moment like waiting to
+
+996
+00:37:30,050 --> 00:37:28,440
+for the story to finish so I get out and
+
+997
+00:37:32,180 --> 00:37:30,060
+go do my shopping or whatever and I just
+
+998
+00:37:34,520 --> 00:37:32,190
+you know I really like see how gripping
+
+999
+00:37:37,760 --> 00:37:34,530
+some of those stories were and I'm like
+
+1000
+00:37:40,130 --> 00:37:37,770
+wait there's some drama in security why
+
+1001
+00:37:42,980 --> 00:37:40,140
+can't I just do this American life or in
+
+1002
+00:37:44,540 --> 00:37:42,990
+for emphasize for hacking stories and I
+
+1003
+00:37:46,010 --> 00:37:44,550
+reached out to a bunch of podcasters
+
+1004
+00:37:47,630 --> 00:37:46,020
+telling him about this idea but none of
+
+1005
+00:37:51,500 --> 00:37:47,640
+them really wanted to take it take him
+
+1006
+00:37:52,940 --> 00:37:51,510
+up take me up on it so I just didn't
+
+1007
+00:37:54,770 --> 00:37:52,950
+think I would ever come around but I got
+
+1008
+00:37:56,240 --> 00:37:54,780
+sick of waiting for it and I said I want
+
+1009
+00:37:58,910 --> 00:37:56,250
+to scratch my own itch I'm making it for
+
+1010
+00:38:00,500 --> 00:37:58,920
+myself and holy hell it's been like the
+
+1011
+00:38:01,730 --> 00:38:00,510
+hardest thing I've ever worked on as I
+
+1012
+00:38:03,500 --> 00:38:01,740
+like I love working on different
+
+1013
+00:38:06,140 --> 00:38:03,510
+projects making websites and blogs and
+
+1014
+00:38:07,849 --> 00:38:06,150
+stuff but every two weeks I've got to
+
+1015
+00:38:11,270 --> 00:38:07,859
+come up with another basically a
+
+1016
+00:38:13,130 --> 00:38:11,280
+documentary on a hack or a person or
+
+1017
+00:38:14,570 --> 00:38:13,140
+something and wow that's it's just like
+
+1018
+00:38:16,370 --> 00:38:14,580
+I'm moving at the speed of light here
+
+1019
+00:38:17,630 --> 00:38:16,380
+oh yeah that's got to be a bit
+
+1020
+00:38:20,930 --> 00:38:17,640
+overwhelming are you doing it all around
+
+1021
+00:38:23,750 --> 00:38:20,940
+a full-time job - I quit my job a few
+
+1022
+00:38:25,849 --> 00:38:23,760
+months back and this is finally finally
+
+1023
+00:38:27,500 --> 00:38:25,859
+paying the bills so oh good for you yeah
+
+1024
+00:38:31,190 --> 00:38:27,510
+congratulations that's so we're hopeful
+
+1025
+00:38:32,599 --> 00:38:31,200
+together it's got their congratulations
+
+1026
+00:38:34,520 --> 00:38:32,609
+yeah that's a big that's a big
+
+1027
+00:38:36,020 --> 00:38:34,530
+achievement congratulations that's got
+
+1028
+00:38:38,240 --> 00:38:36,030
+to make it a whole lot easier I mean for
+
+1029
+00:38:40,190 --> 00:38:38,250
+us I mean it's a lot of work but it's a
+
+1030
+00:38:41,930 --> 00:38:40,200
+lot easier because we don't unit you
+
+1031
+00:38:44,720 --> 00:38:41,940
+know we count on guys like you to fill
+
+1032
+00:38:45,690 --> 00:38:44,730
+the like content we just sort of poke
+
+1033
+00:38:48,960 --> 00:38:45,700
+you along and
+
+1034
+00:38:51,030 --> 00:38:48,970
+[\h__\h] no you guys got the chemistry and
+
+1035
+00:38:52,590 --> 00:38:51,040
+yeah you got the hard-hitting questions
+
+1036
+00:38:55,970 --> 00:38:52,600
+and all that so you're good at what you
+
+1037
+00:38:59,280 --> 00:38:55,980
+do what what do you think about
+
+1038
+00:39:01,680 --> 00:38:59,290
+podcasting as as an effect on the
+
+1039
+00:39:05,760 --> 00:39:01,690
+culture current and future where do you
+
+1040
+00:39:08,910 --> 00:39:05,770
+think it's headed it's interesting this
+
+1041
+00:39:11,280 --> 00:39:08,920
+to look at who's listening to podcasts I
+
+1042
+00:39:12,690 --> 00:39:11,290
+think it's kind of a younger crowd I
+
+1043
+00:39:15,390 --> 00:39:12,700
+can't get my dad to listen to any of
+
+1044
+00:39:17,460 --> 00:39:15,400
+them and I'll just have a tough time
+
+1045
+00:39:18,660 --> 00:39:17,470
+like putting headphones on and sitting
+
+1046
+00:39:20,250 --> 00:39:18,670
+down and listening to it I don't know
+
+1047
+00:39:22,200 --> 00:39:20,260
+what to do with their time when they
+
+1048
+00:39:24,210 --> 00:39:22,210
+listen to it and stuff so it's it's
+
+1049
+00:39:26,070 --> 00:39:24,220
+definitely in fact impacting like a
+
+1050
+00:39:27,450 --> 00:39:26,080
+younger generation or or a middle
+
+1051
+00:39:28,740 --> 00:39:27,460
+generation not even like the kids
+
+1052
+00:39:30,900 --> 00:39:28,750
+they're not into it yet either so
+
+1053
+00:39:32,550 --> 00:39:30,910
+teenagers aren't really into podcasts
+
+1054
+00:39:35,580 --> 00:39:32,560
+listening to it so much they're
+
+1055
+00:39:37,470 --> 00:39:35,590
+listening to music I think so there's
+
+1056
+00:39:39,390 --> 00:39:37,480
+this there's this middle ground the kind
+
+1057
+00:39:41,520 --> 00:39:39,400
+of the Millennials is is really soaking
+
+1058
+00:39:43,260 --> 00:39:41,530
+it up and and they're getting a lot out
+
+1059
+00:39:44,420 --> 00:39:43,270
+of it I think you know number one
+
+1060
+00:39:46,190 --> 00:39:44,430
+they're listening to a lot of
+
+1061
+00:39:49,470 --> 00:39:46,200
+documentaries and stories about
+
+1062
+00:39:51,990 --> 00:39:49,480
+historical you know just history and and
+
+1063
+00:39:53,490 --> 00:39:52,000
+learning and educating off that and
+
+1064
+00:39:56,280 --> 00:39:53,500
+hopefully these people are telling them
+
+1065
+00:39:59,430 --> 00:39:56,290
+truth you know not leading them down on
+
+1066
+00:40:01,590 --> 00:39:59,440
+crazy lies but then but then I think we
+
+1067
+00:40:04,350 --> 00:40:01,600
+week after school we kind of lose track
+
+1068
+00:40:07,350 --> 00:40:04,360
+and to like our friends and stuff and we
+
+1069
+00:40:09,330 --> 00:40:07,360
+don't get that that chatter that just
+
+1070
+00:40:11,370 --> 00:40:09,340
+banter of kind of what we're doing here
+
+1071
+00:40:12,990 --> 00:40:11,380
+of just listening to people talk and to
+
+1072
+00:40:15,690 --> 00:40:13,000
+be kind of part of a conversation and
+
+1073
+00:40:18,030 --> 00:40:15,700
+it's soothing to just tune in and listen
+
+1074
+00:40:20,640 --> 00:40:18,040
+to people talk and I don't know that
+
+1075
+00:40:24,030 --> 00:40:20,650
+there's some self-help involved with
+
+1076
+00:40:27,570 --> 00:40:24,040
+just letting it letting the chatter go
+
+1077
+00:40:29,190 --> 00:40:27,580
+on and that's a great point because I
+
+1078
+00:40:30,690 --> 00:40:29,200
+remember chatting like in high school
+
+1079
+00:40:32,340 --> 00:40:30,700
+with friends like we used to chat all
+
+1080
+00:40:34,320 --> 00:40:32,350
+the time like we'd chat all the time and
+
+1081
+00:40:36,510 --> 00:40:34,330
+then you leave school that's always no
+
+1082
+00:40:38,520 --> 00:40:36,520
+value at work and then when you know at
+
+1083
+00:40:41,610 --> 00:40:38,530
+work you don't really have the same same
+
+1084
+00:40:43,830 --> 00:40:41,620
+kind of thing to going on so and then
+
+1085
+00:40:45,180 --> 00:40:43,840
+now yeah this is this is back to that I
+
+1086
+00:40:46,890 --> 00:40:45,190
+remember just countless hours just
+
+1087
+00:40:49,620 --> 00:40:46,900
+sitting on the [\h__\h] curb in front of
+
+1088
+00:40:51,540 --> 00:40:49,630
+the post office talking [\h__\h] yeah that's
+
+1089
+00:40:53,640 --> 00:40:51,550
+what we do now on the podcast and people
+
+1090
+00:40:54,729 --> 00:40:53,650
+are way smarter than us
+
+1091
+00:40:57,380 --> 00:40:54,739
+[Applause]
+
+1092
+00:40:58,549 --> 00:40:57,390
+yeah that's an interesting I think I
+
+1093
+00:41:01,880 --> 00:40:58,559
+would agree with that I would say our
+
+1094
+00:41:03,349 --> 00:41:01,890
+main demo is probably like the 25 to 35
+
+1095
+00:41:05,269 --> 00:41:03,359
+range would be probably our sort of
+
+1096
+00:41:07,160 --> 00:41:05,279
+Suites but we got a couple guys though
+
+1097
+00:41:09,529 --> 00:41:07,170
+that are like Nicky the dudes been
+
+1098
+00:41:13,579 --> 00:41:09,539
+around since like day 1 episode 1 and
+
+1099
+00:41:16,039 --> 00:41:13,589
+he's you know he's over 50 for sure yeah
+
+1100
+00:41:18,349 --> 00:41:16,049
+it's not always my mom listens and she
+
+1101
+00:41:20,289 --> 00:41:18,359
+said yeah my mom try it again alright
+
+1102
+00:41:23,769 --> 00:41:20,299
+yeah I still get upset at your swearing
+
+1103
+00:41:27,349 --> 00:41:23,779
+you know she's trying to sorry Mary
+
+1104
+00:41:30,650 --> 00:41:27,359
+so is it I wonder if you'd like us where
+
+1105
+00:41:32,420 --> 00:41:30,660
+we have so many content ideas and so
+
+1106
+00:41:34,339 --> 00:41:32,430
+many guests now and at first I thought
+
+1107
+00:41:36,650 --> 00:41:34,349
+oh you know well we have enough will we
+
+1108
+00:41:38,630 --> 00:41:36,660
+you know we'll be running out that kind
+
+1109
+00:41:42,819 --> 00:41:38,640
+of thing do you end up with a backlog of
+
+1110
+00:41:44,960 --> 00:41:42,829
+stories and episodes that you want to do
+
+1111
+00:41:46,579 --> 00:41:44,970
+this first year was been really rough
+
+1112
+00:41:48,529 --> 00:41:46,589
+I've run out of I've run out of show
+
+1113
+00:41:49,579 --> 00:41:48,539
+ideas multiple times and had to whip
+
+1114
+00:41:52,339 --> 00:41:49,589
+something up in like two days
+
+1115
+00:41:54,049 --> 00:41:52,349
+as they're just like a show fell through
+
+1116
+00:41:58,249 --> 00:41:54,059
+or something happened I just couldn't
+
+1117
+00:42:01,640 --> 00:41:58,259
+get that one doubt so I just was really
+
+1118
+00:42:02,839 --> 00:42:01,650
+having trouble with stories but in the
+
+1119
+00:42:05,059 --> 00:42:02,849
+last couple months I've got it I've got
+
+1120
+00:42:06,829 --> 00:42:05,069
+in the groove and I've got I've got a
+
+1121
+00:42:08,479 --> 00:42:06,839
+log of stories so if I was to interview
+
+1122
+00:42:09,799 --> 00:42:08,489
+someone today it would probably be like
+
+1123
+00:42:12,739 --> 00:42:09,809
+two months from now that it would
+
+1124
+00:42:14,779 --> 00:42:12,749
+actually go out oh yeah I'm like three
+
+1125
+00:42:16,220 --> 00:42:14,789
+at a time now and that's more
+
+1126
+00:42:18,890 --> 00:42:16,230
+comfortable at first it was really hard
+
+1127
+00:42:21,620 --> 00:42:18,900
+to get in that groove yeah but stories
+
+1128
+00:42:22,999 --> 00:42:21,630
+themselves are there's a million good
+
+1129
+00:42:25,130 --> 00:42:23,009
+hacker stories out there if they're just
+
+1130
+00:42:26,450 --> 00:42:25,140
+all over the place but I want to get to
+
+1131
+00:42:28,729 --> 00:42:26,460
+the center of it I want to talk to the
+
+1132
+00:42:30,950 --> 00:42:28,739
+person who was there specifically and
+
+1133
+00:42:32,900 --> 00:42:30,960
+get their exact take on it because I
+
+1134
+00:42:34,910 --> 00:42:32,910
+think that's where the best part of the
+
+1135
+00:42:37,430 --> 00:42:34,920
+story is is the person who was doing it
+
+1136
+00:42:39,529 --> 00:42:37,440
+or getting hacked or something and well
+
+1137
+00:42:40,670 --> 00:42:39,539
+that's that's the meat of it if I can
+
+1138
+00:42:41,870 --> 00:42:40,680
+get that then that's great and that's
+
+1139
+00:42:43,729 --> 00:42:41,880
+where I have a tough time actually
+
+1140
+00:42:45,019 --> 00:42:43,739
+finding people who are there yeah yeah
+
+1141
+00:42:46,460 --> 00:42:45,029
+that's that's a tough part
+
+1142
+00:42:48,859 --> 00:42:46,470
+yeah that's the investigative journalism
+
+1143
+00:42:51,289 --> 00:42:48,869
+part where are you gonna find like that
+
+1144
+00:42:53,089 --> 00:42:51,299
+that actual guy yeah I could see that
+
+1145
+00:42:56,239 --> 00:42:53,099
+Styles how yeah that's so you've got
+
+1146
+00:42:57,589 --> 00:42:56,249
+kind of yeah it's like harder and I was
+
+1147
+00:42:59,809 --> 00:42:57,599
+just tweeting about this yesterday that
+
+1148
+00:43:01,370 --> 00:42:59,819
+it's easier for me to find a hacker who
+
+1149
+00:43:03,259 --> 00:43:01,380
+wants to talk about the hack they did
+
+1150
+00:43:06,019 --> 00:43:03,269
+then to find a person who's been hacked
+
+1151
+00:43:07,040 --> 00:43:06,029
+let's talk about how they got hacked and
+
+1152
+00:43:08,750 --> 00:43:07,050
+then think it's mostly its
+
+1153
+00:43:10,460 --> 00:43:08,760
+the corporate culture saying oh please
+
+1154
+00:43:12,320 --> 00:43:10,470
+don't talk to the press about you know
+
+1155
+00:43:14,660 --> 00:43:12,330
+this Equifax breach target breach or
+
+1156
+00:43:16,580 --> 00:43:14,670
+whatever those Equifax is not talking to
+
+1157
+00:43:18,590 --> 00:43:16,590
+the press about this there's no way I
+
+1158
+00:43:20,150 --> 00:43:18,600
+could ever get them to tell me how what
+
+1159
+00:43:22,130 --> 00:43:20,160
+was it like when you first got hacked
+
+1160
+00:43:23,210 --> 00:43:22,140
+well as your manager saying what was
+
+1161
+00:43:26,390 --> 00:43:23,220
+that because those are the things that
+
+1162
+00:43:29,090 --> 00:43:26,400
+would be so great stories a lot of NDA's
+
+1163
+00:43:30,500 --> 00:43:29,100
+right probably yeah I didn't NDA like
+
+1164
+00:43:32,900 --> 00:43:30,510
+none of those people will ever be able
+
+1165
+00:43:35,330 --> 00:43:32,910
+to talk about it but the hacker oh yeah
+
+1166
+00:43:37,700 --> 00:43:35,340
+so I'll tell you a thing or two I'll
+
+1167
+00:43:40,790 --> 00:43:37,710
+tell you what we'll do a little we'll do
+
+1168
+00:43:46,490 --> 00:43:40,800
+a little thing try and hack crap try and
+
+1169
+00:43:48,200 --> 00:43:46,500
+steal his identity a little bit and then
+
+1170
+00:43:50,420 --> 00:43:48,210
+just let me know we'll have like a code
+
+1171
+00:43:52,100 --> 00:43:50,430
+you can email me as ground with a little
+
+1172
+00:43:57,350 --> 00:43:52,110
+code in there so I know it's you and
+
+1173
+00:43:59,870 --> 00:43:57,360
+then we'll start really having some fun
+
+1174
+00:44:02,060 --> 00:43:59,880
+I could see how like yeah that style
+
+1175
+00:44:03,650 --> 00:44:02,070
+show could be you can kind of because we
+
+1176
+00:44:05,660 --> 00:44:03,660
+find there's like a sweet spot where we
+
+1177
+00:44:06,920 --> 00:44:05,670
+can't be too many shows ahead either we
+
+1178
+00:44:08,630 --> 00:44:06,930
+start to feel like people have been
+
+1179
+00:44:12,290 --> 00:44:08,640
+waiting two months for their episodes to
+
+1180
+00:44:13,850 --> 00:44:12,300
+come out and I guess you have both those
+
+1181
+00:44:15,890 --> 00:44:13,860
+problems - because you're interviewing
+
+1182
+00:44:18,080 --> 00:44:15,900
+people like I don't know the people you
+
+1183
+00:44:20,240 --> 00:44:18,090
+interviewing are they eager to hear them
+
+1184
+00:44:21,530 --> 00:44:20,250
+the stories come out I wonder if it's
+
+1185
+00:44:24,860 --> 00:44:21,540
+different when you're doing a journalism
+
+1186
+00:44:26,570 --> 00:44:24,870
+sort of thing yeah the younger I the
+
+1187
+00:44:29,300 --> 00:44:26,580
+younger the person the more eager they
+
+1188
+00:44:30,500 --> 00:44:29,310
+are to hear it like that one high school
+
+1189
+00:44:34,370 --> 00:44:30,510
+or he's just like when is it kind of way
+
+1190
+00:44:37,580 --> 00:44:34,380
+to come up like dude I'm talking to this
+
+1191
+00:44:39,770 --> 00:44:37,590
+one eighteen year old now and oh my gosh
+
+1192
+00:44:41,390 --> 00:44:39,780
+it's it's such a big story that I think
+
+1193
+00:44:43,370 --> 00:44:41,400
+it's gonna have to be its own podcast
+
+1194
+00:44:46,610 --> 00:44:43,380
+like it's a six partner at least like
+
+1195
+00:44:49,250 --> 00:44:46,620
+how big how many parts do I do before I
+
+1196
+00:44:50,630 --> 00:44:49,260
+realize it's its own show and I've been
+
+1197
+00:44:52,820 --> 00:44:50,640
+working on this one for like four months
+
+1198
+00:44:54,440 --> 00:44:52,830
+now and it just interview them over and
+
+1199
+00:44:56,450 --> 00:44:54,450
+over and over because I just have to get
+
+1200
+00:44:59,360 --> 00:44:56,460
+so much out of them Wow can you give us
+
+1201
+00:45:02,090 --> 00:44:59,370
+a slight peak on that on the gist of
+
+1202
+00:45:04,310 --> 00:45:02,100
+that one oh man I don't even want to
+
+1203
+00:45:06,320 --> 00:45:04,320
+even get involved in that but this guy's
+
+1204
+00:45:09,380 --> 00:45:06,330
+this guy's life ever since eight years
+
+1205
+00:45:11,180 --> 00:45:09,390
+old has just been insane like every year
+
+1206
+00:45:13,640 --> 00:45:11,190
+of his life has just been another
+
+1207
+00:45:15,820 --> 00:45:13,650
+massive traumatic experience and it's
+
+1208
+00:45:18,830 --> 00:45:15,830
+not even into hacking too much it's just
+
+1209
+00:45:20,600 --> 00:45:18,840
+his life is just his life is just crazy
+
+1210
+00:45:22,820 --> 00:45:20,610
+so I'm like wow I have to
+
+1211
+00:45:24,650 --> 00:45:22,830
+they have to document this somehow so
+
+1212
+00:45:26,630 --> 00:45:24,660
+he's asking me all the time like when is
+
+1213
+00:45:28,460 --> 00:45:26,640
+it coming out I'm like dude it's the
+
+1214
+00:45:30,500 --> 00:45:28,470
+hardest thing I've ever done in life you
+
+1215
+00:45:33,440 --> 00:45:30,510
+gotta give me another three months Wow
+
+1216
+00:45:35,150 --> 00:45:33,450
+first draft out don't have been
+
+1217
+00:45:36,950 --> 00:45:35,160
+rewarding when it does come on have you
+
+1218
+00:45:39,440 --> 00:45:36,960
+ever had have you ever done an identity
+
+1219
+00:45:41,180 --> 00:45:39,450
+one identity theft one or is that
+
+1220
+00:45:44,000 --> 00:45:41,190
+something you would get into you
+
+1221
+00:45:46,280 --> 00:45:44,010
+there's the IRS episode that I talk
+
+1222
+00:45:48,740 --> 00:45:46,290
+about how people use the IRS website to
+
+1223
+00:45:50,840 --> 00:45:48,750
+download someone else's tax returns and
+
+1224
+00:45:53,090 --> 00:45:50,850
+then file the next year's tax returns on
+
+1225
+00:45:56,420 --> 00:45:53,100
+their behalf to get the whatever tax
+
+1226
+00:45:59,450 --> 00:45:56,430
+return it's coming back to them but this
+
+1227
+00:46:05,060 --> 00:45:59,460
+fraudster that's the closest I've done
+
+1228
+00:46:06,230 --> 00:46:05,070
+to about identity theft but yeah areas I
+
+1229
+00:46:07,760 --> 00:46:06,240
+can cover and I think that's definitely
+
+1230
+00:46:09,920 --> 00:46:07,770
+one I should get into I don't know
+
+1231
+00:46:11,900 --> 00:46:09,930
+that's a scary one you probably should
+
+1232
+00:46:13,670 --> 00:46:11,910
+just leave that night open up
+
+1233
+00:46:16,190 --> 00:46:13,680
+what about then what about life hacks
+
+1234
+00:46:18,620 --> 00:46:16,200
+are you like does the hacker sort of
+
+1235
+00:46:21,980 --> 00:46:18,630
+mindset transition into everything or do
+
+1236
+00:46:23,900 --> 00:46:21,990
+you have like any little life hacks you
+
+1237
+00:46:26,480 --> 00:46:23,910
+could share with us yeah there's one guy
+
+1238
+00:46:28,610 --> 00:46:26,490
+I'm I'm talking to you who I think I can
+
+1239
+00:46:31,580 --> 00:46:28,620
+get into give me an episode but he's
+
+1240
+00:46:34,130 --> 00:46:31,590
+he's really good at hacking Airlines to
+
+1241
+00:46:35,060 --> 00:46:34,140
+the point where he gets free travel all
+
+1242
+00:46:37,040 --> 00:46:35,070
+over the place
+
+1243
+00:46:38,510 --> 00:46:37,050
+and he'll do I don't know all the
+
+1244
+00:46:41,090 --> 00:46:38,520
+details but he'll do something like book
+
+1245
+00:46:43,610 --> 00:46:41,100
+this massive round-trip ticket get
+
+1246
+00:46:45,740 --> 00:46:43,620
+enough free miles to get a free ticket
+
+1247
+00:46:47,030 --> 00:46:45,750
+somewhere cancel his round-trip ticket
+
+1248
+00:46:48,910 --> 00:46:47,040
+get the money back and now he's got the
+
+1249
+00:46:52,670 --> 00:46:48,920
+free miles to go somewhere for free
+
+1250
+00:46:55,490 --> 00:46:52,680
+well impacts like that and just travel
+
+1251
+00:46:58,250 --> 00:46:55,500
+all over the world for free his name
+
+1252
+00:47:03,740 --> 00:46:58,260
+Chris or any chance I don't know it's
+
+1253
+00:47:06,500 --> 00:47:03,750
+really interesting yeah so I think it
+
+1254
+00:47:07,760 --> 00:47:06,510
+does I think I think it does you know go
+
+1255
+00:47:10,400 --> 00:47:07,770
+into everything and that's where I think
+
+1256
+00:47:11,540 --> 00:47:10,410
+my social engineering is is where I kind
+
+1257
+00:47:14,300 --> 00:47:11,550
+of probably got started with all this
+
+1258
+00:47:16,340 --> 00:47:14,310
+because I was realizing like there's no
+
+1259
+00:47:18,050 --> 00:47:16,350
+line over there there's nobody to stop
+
+1260
+00:47:21,530 --> 00:47:18,060
+me if I go through that door backwards
+
+1261
+00:47:24,350 --> 00:47:21,540
+you know and so what other what other
+
+1262
+00:47:26,540 --> 00:47:24,360
+things can I use the wrong way that can
+
+1263
+00:47:28,580 --> 00:47:26,550
+have a beneficial effect of some kind
+
+1264
+00:47:30,560 --> 00:47:28,590
+like in it you know maybe maybe when you
+
+1265
+00:47:32,750 --> 00:47:30,570
+when you get that ant farm you get the
+
+1266
+00:47:34,570 --> 00:47:32,760
+ability to order ants in the mail too
+
+1267
+00:47:37,240 --> 00:47:34,580
+because the ant farm doesn't come with
+
+1268
+00:47:38,830 --> 00:47:37,250
+got a mail I mean but when I got my
+
+1269
+00:47:42,040 --> 00:47:38,840
+first ant farm I realized holy cow I can
+
+1270
+00:47:43,090 --> 00:47:42,050
+send ants to anyone I want you and
+
+1271
+00:47:45,040 --> 00:47:43,100
+they're gonna open it up and now they've
+
+1272
+00:47:46,630 --> 00:47:45,050
+got a box of ants coming up and so
+
+1273
+00:47:49,690 --> 00:47:46,640
+that's the way a hacker I think thinks
+
+1274
+00:47:51,400 --> 00:47:49,700
+is how do you how do you take something
+
+1275
+00:47:55,030 --> 00:47:51,410
+and use it differently to get a
+
+1276
+00:47:56,230 --> 00:47:55,040
+completely different effect out of it so
+
+1277
+00:47:58,600 --> 00:47:56,240
+that I don't know yeah it definitely
+
+1278
+00:48:01,390 --> 00:47:58,610
+transcends into all other parts of the
+
+1279
+00:48:03,130 --> 00:48:01,400
+world so - coffee in your black hole how
+
+1280
+00:48:05,710 --> 00:48:03,140
+do you define like the social
+
+1281
+00:48:08,110 --> 00:48:05,720
+engineering part for like how is it that
+
+1282
+00:48:10,990 --> 00:48:08,120
+you define those acts of sort of hacking
+
+1283
+00:48:13,560 --> 00:48:11,000
+and skipping lines or finding your way
+
+1284
+00:48:16,800 --> 00:48:13,570
+in somewhere as as social engineering I
+
+1285
+00:48:19,270 --> 00:48:16,810
+mean if there's like us if there's
+
+1286
+00:48:20,920 --> 00:48:19,280
+security there some sort of policy that
+
+1287
+00:48:22,780 --> 00:48:20,930
+says nobody should be allowed in this
+
+1288
+00:48:26,410 --> 00:48:22,790
+place without paying their ticket or
+
+1289
+00:48:28,780 --> 00:48:26,420
+being authorized to be here then that's
+
+1290
+00:48:30,610 --> 00:48:28,790
+a challenge to me I'm like well I'm
+
+1291
+00:48:32,380 --> 00:48:30,620
+gonna find like six ways to get around
+
+1292
+00:48:33,190 --> 00:48:32,390
+that because that's just the way I first
+
+1293
+00:48:35,230 --> 00:48:33,200
+will think about it
+
+1294
+00:48:37,480 --> 00:48:35,240
+and everywhere I go I just think about
+
+1295
+00:48:40,210 --> 00:48:37,490
+oh I could I could I mean you go into
+
+1296
+00:48:41,770 --> 00:48:40,220
+the bank and you're like well the door
+
+1297
+00:48:43,270 --> 00:48:41,780
+to get behind the bank it's not even
+
+1298
+00:48:44,830 --> 00:48:43,280
+like a full door it's like a half-sized
+
+1299
+00:48:47,380 --> 00:48:44,840
+or I could just jump over that thing and
+
+1300
+00:48:49,840 --> 00:48:47,390
+now I'm in behind the tellers like why
+
+1301
+00:48:51,820 --> 00:48:49,850
+is this why is this considered secure
+
+1302
+00:48:54,070 --> 00:48:51,830
+and so you just think I just think about
+
+1303
+00:48:55,990 --> 00:48:54,080
+all this all the time so I I mean that's
+
+1304
+00:48:59,350 --> 00:48:56,000
+what social engineering is it's it's
+
+1305
+00:49:02,140 --> 00:48:59,360
+hacking the human - to get into a place
+
+1306
+00:49:03,580 --> 00:49:02,150
+or get some information that you
+
+1307
+00:49:04,930 --> 00:49:03,590
+wouldn't normally get sometimes it's
+
+1308
+00:49:07,090 --> 00:49:04,940
+just calling someone on the phone and
+
+1309
+00:49:08,770 --> 00:49:07,100
+and getting them to disclose information
+
+1310
+00:49:11,860 --> 00:49:08,780
+that they probably shouldn't be giving
+
+1311
+00:49:13,960 --> 00:49:11,870
+like a list of clients or phone numbers
+
+1312
+00:49:15,370 --> 00:49:13,970
+to people who they shouldn't be giving
+
+1313
+00:49:18,280 --> 00:49:15,380
+phone numbers to because you're you're
+
+1314
+00:49:19,840 --> 00:49:18,290
+like hey look I've got I've got this
+
+1315
+00:49:21,460 --> 00:49:19,850
+deadline I need this thing I work in
+
+1316
+00:49:22,930 --> 00:49:21,470
+marketing but I don't have the number to
+
+1317
+00:49:25,180 --> 00:49:22,940
+the CEO and I need to call him tonight
+
+1318
+00:49:28,990 --> 00:49:25,190
+you have this number or something oh I
+
+1319
+00:49:31,720 --> 00:49:29,000
+hope they're on this deadline huh even
+
+1320
+00:49:34,060 --> 00:49:31,730
+hacking your own brain I think we're
+
+1321
+00:49:35,500 --> 00:49:34,070
+yeah I mean if you're active you're
+
+1322
+00:49:38,080 --> 00:49:35,510
+constantly doing that whether you're
+
+1323
+00:49:40,000 --> 00:49:38,090
+reading or learning or talking to people
+
+1324
+00:49:42,190 --> 00:49:40,010
+you know I guess you're not that in a
+
+1325
+00:49:44,050 --> 00:49:42,200
+sense is hacking
+
+1326
+00:49:46,240 --> 00:49:44,060
+what what something that's popular now
+
+1327
+00:49:48,070 --> 00:49:46,250
+is security conferences one of the most
+
+1328
+00:49:50,170 --> 00:49:48,080
+popular ones is DEFCON and it's a hacker
+
+1329
+00:49:51,550 --> 00:49:50,180
+conference where I mean you got people
+
+1330
+00:49:52,600 --> 00:49:51,560
+just like you can imagine a hacker
+
+1331
+00:49:53,020 --> 00:49:52,610
+conference but a lot of people are
+
+1332
+00:49:55,900 --> 00:49:53,030
+wearing
+
+1333
+00:49:57,910 --> 00:49:55,910
+Mohawks and all black clothing
+
+1334
+00:50:01,600 --> 00:49:57,920
+everyone's wearing black hoodies it's
+
+1335
+00:50:04,600 --> 00:50:01,610
+it's it's very hacker ish right and and
+
+1336
+00:50:06,850 --> 00:50:04,610
+then there you see things like bio
+
+1337
+00:50:08,830 --> 00:50:06,860
+hacking and medical device hacking and
+
+1338
+00:50:11,200 --> 00:50:08,840
+every kind of hacking you can imagine
+
+1339
+00:50:13,360 --> 00:50:11,210
+hacking the brain hacking your sleep
+
+1340
+00:50:18,040 --> 00:50:13,370
+patterns hacking your bank account like
+
+1341
+00:50:20,770 --> 00:50:18,050
+hacking as much as you can and it's
+
+1342
+00:50:22,480 --> 00:50:20,780
+really scary so it definitely carries
+
+1343
+00:50:26,700 --> 00:50:22,490
+over in everything you can think about
+
+1344
+00:50:28,630 --> 00:50:26,710
+hacking I was I was listening and I
+
+1345
+00:50:32,080 --> 00:50:28,640
+think it was an entrepreneur on fire
+
+1346
+00:50:33,550 --> 00:50:32,090
+what's his name Dumas saying the doctor
+
+1347
+00:50:36,010 --> 00:50:33,560
+he had always talking about how just
+
+1348
+00:50:37,870 --> 00:50:36,020
+changing the if you changed from like
+
+1349
+00:50:41,110 --> 00:50:37,880
+the fat intake cuz I guess your brain is
+
+1350
+00:50:46,390 --> 00:50:41,120
+like 30% fat so if you just take your
+
+1351
+00:50:48,100 --> 00:50:46,400
+fat intake from like whatever corn oil
+
+1352
+00:50:49,510 --> 00:50:48,110
+and all that sort of stuff and start
+
+1353
+00:50:51,700 --> 00:50:49,520
+switching it over to your healthy fats
+
+1354
+00:50:53,470 --> 00:50:51,710
+it's like and three months it completely
+
+1355
+00:50:56,230 --> 00:50:53,480
+switches over and it's like losing an
+
+1356
+00:50:59,290 --> 00:50:56,240
+entire layer of fog but he wrote a whole
+
+1357
+00:51:01,660 --> 00:50:59,300
+book on just how you can micro what you
+
+1358
+00:51:05,230 --> 00:51:01,670
+can micro tune your brain and to this
+
+1359
+00:51:06,400 --> 00:51:05,240
+guy was like semi semi autistic actually
+
+1360
+00:51:08,590 --> 00:51:06,410
+I don't know if your semi autistic I
+
+1361
+00:51:13,360 --> 00:51:08,600
+shouldn't say that he was in he was he
+
+1362
+00:51:15,640 --> 00:51:13,370
+was in special education because he just
+
+1363
+00:51:18,370 --> 00:51:15,650
+couldn't keep up he couldn't do anything
+
+1364
+00:51:20,500 --> 00:51:18,380
+he finally gets with this one doctor and
+
+1365
+00:51:22,570 --> 00:51:20,510
+I start changing up his diet and he ends
+
+1366
+00:51:24,580 --> 00:51:22,580
+up on the Dean's List for the entire
+
+1367
+00:51:26,410 --> 00:51:24,590
+country like six years later eight years
+
+1368
+00:51:27,550 --> 00:51:26,420
+later or something like that and now
+
+1369
+00:51:32,140 --> 00:51:27,560
+he's one of the best doctors in the
+
+1370
+00:51:34,240 --> 00:51:32,150
+country Wow mm-hmm that's how can how
+
+1371
+00:51:35,770 --> 00:51:34,250
+can your brain yeah I'm going you were
+
+1372
+00:51:39,460 --> 00:51:35,780
+used to hack stuff before you just start
+
+1373
+00:51:41,110 --> 00:51:39,470
+letting everything slide so have you
+
+1374
+00:51:45,940 --> 00:51:41,120
+hacked your podcast to the top charts
+
+1375
+00:51:48,370 --> 00:51:45,950
+yet I've listened to a lot of John Lee
+
+1376
+00:51:50,410 --> 00:51:48,380
+Dumas myself and done a little marketing
+
+1377
+00:51:53,170 --> 00:51:50,420
+to get my podcast up there but I I
+
+1378
+00:51:55,470 --> 00:51:53,180
+didn't I didn't pay those marketers to
+
+1379
+00:51:57,000 --> 00:51:55,480
+bake my way up now that's good
+
+1380
+00:51:58,559 --> 00:51:57,010
+that's interesting I bet you we've
+
+1381
+00:52:01,140 --> 00:51:58,569
+listened to a lot of the same podcast
+
+1382
+00:52:05,069 --> 00:52:01,150
+because I handle sort of that end of
+
+1383
+00:52:09,329 --> 00:52:05,079
+things here so Pat Flynn's Tim Ferriss
+
+1384
+00:52:10,740 --> 00:52:09,339
+yeah I used to like Ray or tiga back in
+
+1385
+00:52:13,250 --> 00:52:10,750
+the day before he gave it up that was a
+
+1386
+00:52:15,839 --> 00:52:13,260
+first one I listen to is Ray arteaga I
+
+1387
+00:52:19,170 --> 00:52:15,849
+haven't checked his out yet here's he
+
+1388
+00:52:21,680 --> 00:52:19,180
+had the podcaster studio oh yeah and
+
+1389
+00:52:25,530 --> 00:52:21,690
+then there was the audacity to podcast
+
+1390
+00:52:27,359 --> 00:52:25,540
+with Dan LJ Lewis and he actually still
+
+1391
+00:52:30,210 --> 00:52:27,369
+offers that service for checking on your
+
+1392
+00:52:32,819 --> 00:52:30,220
+help he'll pull all your reviews from
+
+1393
+00:52:35,849 --> 00:52:32,829
+across all the iTunes countries and
+
+1394
+00:52:38,069 --> 00:52:35,859
+email to you yeah he's great he taught
+
+1395
+00:52:41,819 --> 00:52:38,079
+me a lot it all seems to be us anyway
+
+1396
+00:52:43,079 --> 00:52:41,829
+though so I suppose before we before we
+
+1397
+00:52:45,299 --> 00:52:43,089
+start wrapping up here do you have any
+
+1398
+00:52:50,579 --> 00:52:45,309
+like tips for our audience on what they
+
+1399
+00:52:52,410 --> 00:52:50,589
+should and shouldn't be doing I I just
+
+1400
+00:52:56,549 --> 00:52:52,420
+want to say that the your phone number
+
+1401
+00:52:59,430 --> 00:52:56,559
+isn't as secure as you think give you a
+
+1402
+00:53:02,309 --> 00:52:59,440
+scenario here if you if you post on
+
+1403
+00:53:04,680 --> 00:53:02,319
+Twitter oh man I I'm doing great in
+
+1404
+00:53:06,120 --> 00:53:04,690
+Bitcoin and then that's your real name
+
+1405
+00:53:07,770 --> 00:53:06,130
+and Twitter somehow and people were able
+
+1406
+00:53:09,240 --> 00:53:07,780
+to like reverse engineering your name to
+
+1407
+00:53:12,150 --> 00:53:09,250
+get your phone number because maybe your
+
+1408
+00:53:13,680 --> 00:53:12,160
+numbers on Facebook or something there's
+
+1409
+00:53:17,609 --> 00:53:13,690
+a thing called sim swapping which will
+
+1410
+00:53:19,289 --> 00:53:17,619
+allow someone to call the phone company
+
+1411
+00:53:22,380 --> 00:53:19,299
+basically and say hey I got a new phone
+
+1412
+00:53:25,740 --> 00:53:22,390
+can you please port my to this SIM card
+
+1413
+00:53:27,809 --> 00:53:25,750
+and now with that your phone number
+
+1414
+00:53:28,859 --> 00:53:27,819
+being on someone else's phone think
+
+1415
+00:53:31,079 --> 00:53:28,869
+about how all the things they have
+
+1416
+00:53:34,079 --> 00:53:31,089
+access to they can they can log in to
+
+1417
+00:53:38,160 --> 00:53:34,089
+your Google by saying yeah text me the
+
+1418
+00:53:40,859 --> 00:53:38,170
+the code or you know like they have so
+
+1419
+00:53:42,240 --> 00:53:40,869
+many extra access layers of access
+
+1420
+00:53:44,010 --> 00:53:42,250
+because they have your phone number and
+
+1421
+00:53:46,440 --> 00:53:44,020
+they actually have access to your phone
+
+1422
+00:53:48,390 --> 00:53:46,450
+because because like because they've
+
+1423
+00:53:51,690 --> 00:53:48,400
+actually got the sim switched over so
+
+1424
+00:53:53,579 --> 00:53:51,700
+they actually have access to your iCloud
+
+1425
+00:53:58,500 --> 00:53:53,589
+that may be a huge start getting your
+
+1426
+00:54:00,299 --> 00:53:58,510
+texts and [\h__\h] yeah yeah so your phone
+
+1427
+00:54:02,130 --> 00:54:00,309
+number online yeah but a lot of these
+
+1428
+00:54:05,760 --> 00:54:02,140
+websites are asking for another I was
+
+1429
+00:54:07,740 --> 00:54:05,770
+just divorcing this I was online today I
+
+1430
+00:54:08,370 --> 00:54:07,750
+did this gonna make this cell phone the
+
+1431
+00:54:10,549 --> 00:54:08,380
+grow America
+
+1432
+00:54:13,230 --> 00:54:10,559
+call-in line should I not do that I
+
+1433
+00:54:14,789 --> 00:54:13,240
+would get a Google Voice number and use
+
+1434
+00:54:18,990 --> 00:54:14,799
+that number instead the Google Voice
+
+1435
+00:54:21,569 --> 00:54:19,000
+doesn't just you know it's just like but
+
+1436
+00:54:23,900 --> 00:54:21,579
+in retrospect I don't use this phone
+
+1437
+00:54:29,430 --> 00:54:23,910
+number for anything in my regular life
+
+1438
+00:54:31,079 --> 00:54:29,440
+okay or any of my like online security
+
+1439
+00:54:33,930 --> 00:54:31,089
+stuff that's all the other phone number
+
+1440
+00:54:35,970 --> 00:54:33,940
+you remember like 10-15 years ago our
+
+1441
+00:54:37,829 --> 00:54:35,980
+social security number was like private
+
+1442
+00:54:39,599 --> 00:54:37,839
+and personal and you just don't share it
+
+1443
+00:54:40,140 --> 00:54:39,609
+because somebody could use that to steal
+
+1444
+00:54:41,430 --> 00:54:40,150
+your identity
+
+1445
+00:54:42,960 --> 00:54:41,440
+well now it's kind of like you should
+
+1446
+00:54:46,109 --> 00:54:42,970
+treat your phone number like that do not
+
+1447
+00:54:47,249 --> 00:54:46,119
+give it out freely and I don't know it's
+
+1448
+00:54:48,960 --> 00:54:47,259
+just it's something I'm still kind of
+
+1449
+00:54:50,849 --> 00:54:48,970
+coping with and if it's kind of one of
+
+1450
+00:54:53,460 --> 00:54:50,859
+those eye-openers like it is important
+
+1451
+00:54:55,589 --> 00:54:53,470
+to protect your phone number so what are
+
+1452
+00:54:56,940 --> 00:54:55,599
+the these sites that are requiring it
+
+1453
+00:54:58,620 --> 00:54:56,950
+now like if you buy something online
+
+1454
+00:55:00,960 --> 00:54:58,630
+they do a lot of them are asking for
+
+1455
+00:55:02,430 --> 00:55:00,970
+your phone number yeah exactly and and
+
+1456
+00:55:05,009 --> 00:55:02,440
+so if somebody gets access to your
+
+1457
+00:55:06,509 --> 00:55:05,019
+number and they can get into all those
+
+1458
+00:55:13,170 --> 00:55:06,519
+accounts that's the scary part about it
+
+1459
+00:55:15,870 --> 00:55:13,180
+all so what do you think about the
+
+1460
+00:55:21,390 --> 00:55:15,880
+singularity and and you know this I can
+
+1461
+00:55:23,309 --> 00:55:21,400
+either see that why I've got you okay
+
+1462
+00:55:25,460 --> 00:55:23,319
+your credit card number oh man I could
+
+1463
+00:55:28,710 --> 00:55:25,470
+do is ruin your life Jack we got to talk
+
+1464
+00:55:31,349 --> 00:55:28,720
+so what about like the future of the
+
+1465
+00:55:34,170 --> 00:55:31,359
+technocracy and and how close we're
+
+1466
+00:55:35,789 --> 00:55:34,180
+getting to you know combining technology
+
+1467
+00:55:38,249 --> 00:55:35,799
+with consciousness and all that and how
+
+1468
+00:55:40,079 --> 00:55:38,259
+does hat like I mean hacking and in that
+
+1469
+00:55:41,640 --> 00:55:40,089
+environment seems pretty scary to you I
+
+1470
+00:55:43,499 --> 00:55:41,650
+mean what are your thoughts on the
+
+1471
+00:55:47,009 --> 00:55:43,509
+future of computer tech and
+
+1472
+00:55:49,589 --> 00:55:47,019
+consciousness and a lot I mean I know
+
+1473
+00:55:52,079 --> 00:55:49,599
+it's a big question but yeah I I find it
+
+1474
+00:55:53,999 --> 00:55:52,089
+fascinating to see like the kind of the
+
+1475
+00:55:55,680 --> 00:55:54,009
+progress of like compass in just
+
+1476
+00:55:56,999 --> 00:55:55,690
+directions right so at first I was like
+
+1477
+00:55:58,920 --> 00:55:57,009
+oh I know my way there I don't need a
+
+1478
+00:56:01,140 --> 00:55:58,930
+compass and then you know there was like
+
+1479
+00:56:02,549 --> 00:56:01,150
+advanced sailors that are like no I'm
+
+1480
+00:56:04,079 --> 00:56:02,559
+relying on my compass to get me there
+
+1481
+00:56:06,150 --> 00:56:04,089
+and then it was like okay let's have a
+
+1482
+00:56:07,710 --> 00:56:06,160
+GPS in our car and other people are like
+
+1483
+00:56:09,089 --> 00:56:07,720
+no I'm gonna memorize my way to get
+
+1484
+00:56:10,289 --> 00:56:09,099
+there I'm not gonna rely on the GPS I
+
+1485
+00:56:12,299 --> 00:56:10,299
+want to know how to get there but then
+
+1486
+00:56:14,160 --> 00:56:12,309
+we become so reliance on this GPS that
+
+1487
+00:56:16,859 --> 00:56:14,170
+we forget everything how to get
+
+1488
+00:56:19,470 --> 00:56:16,869
+everywhere and I think that's kind of a
+
+1489
+00:56:20,789 --> 00:56:19,480
+peek into that future of like man I
+
+1490
+00:56:22,350 --> 00:56:20,799
+don't know your number I don't know your
+
+1491
+00:56:23,910 --> 00:56:22,360
+phone number I don't know where you live
+
+1492
+00:56:26,340 --> 00:56:23,920
+everything that I need to know about
+
+1493
+00:56:27,330 --> 00:56:26,350
+that is stored on this device it knows
+
+1494
+00:56:28,590 --> 00:56:27,340
+where you live in those your phone
+
+1495
+00:56:31,170 --> 00:56:28,600
+number I'm just gonna rely on that every
+
+1496
+00:56:32,790 --> 00:56:31,180
+time and as I don't know - is it that
+
+1497
+00:56:34,770 --> 00:56:32,800
+we're offloading this kind of
+
+1498
+00:56:39,150 --> 00:56:34,780
+information to allow us to absorb more
+
+1499
+00:56:42,560 --> 00:56:39,160
+or do we lose something tangible about
+
+1500
+00:56:44,850 --> 00:56:42,570
+taking that away from our memory and
+
+1501
+00:56:46,350 --> 00:56:44,860
+yeah I don't know it's I think that's a
+
+1502
+00:56:49,080 --> 00:56:46,360
+kind of a peak and another another peak
+
+1503
+00:56:51,510 --> 00:56:49,090
+I think it do it would be the I think
+
+1504
+00:56:54,510 --> 00:56:51,520
+when I'm gonna become an old man will be
+
+1505
+00:56:56,400 --> 00:56:54,520
+when the input of all these devices no
+
+1506
+00:56:58,610 --> 00:56:56,410
+longer a keyboard or mouse or even a
+
+1507
+00:57:01,380 --> 00:56:58,620
+touchscreen and it's going to be like a
+
+1508
+00:57:04,290 --> 00:57:01,390
+Twitter of your ear you know move your
+
+1509
+00:57:06,480 --> 00:57:04,300
+ear or tap your teeth or just think the
+
+1510
+00:57:08,430 --> 00:57:06,490
+thought and that's how you text someone
+
+1511
+00:57:10,470 --> 00:57:08,440
+and I'm gonna be like no I need a
+
+1512
+00:57:12,420 --> 00:57:10,480
+keyboard I will not budge off this I
+
+1513
+00:57:15,090 --> 00:57:12,430
+need to be able to input it like start
+
+1514
+00:57:17,970 --> 00:57:15,100
+these commands I'm not gonna just like
+
+1515
+00:57:20,790 --> 00:57:17,980
+twist my wrist in a way to interact with
+
+1516
+00:57:21,300 --> 00:57:20,800
+things so I'm not just gonna think about
+
+1517
+00:57:23,250 --> 00:57:21,310
+that
+
+1518
+00:57:24,510 --> 00:57:23,260
+you're gonna get a pork put in yeah I'm
+
+1519
+00:57:26,670 --> 00:57:24,520
+not gonna think about that I want to
+
+1520
+00:57:28,440 --> 00:57:26,680
+type it out first he imaginary just hook
+
+1521
+00:57:30,180 --> 00:57:28,450
+it up yeah they hook that thing up to my
+
+1522
+00:57:31,740 --> 00:57:30,190
+I didn't you know I can't even tell you
+
+1523
+00:57:34,020 --> 00:57:31,750
+what it's gonna say well we're there
+
+1524
+00:57:36,570 --> 00:57:34,030
+already because of the the echo dot or
+
+1525
+00:57:37,440 --> 00:57:36,580
+the you know the home I don't have any
+
+1526
+00:57:38,700 --> 00:57:37,450
+of these things I don't even know what
+
+1527
+00:57:43,620 --> 00:57:38,710
+they're called but like the other voice
+
+1528
+00:57:45,630 --> 00:57:43,630
+command I smashed not Google one because
+
+1529
+00:57:48,870 --> 00:57:45,640
+a weird [\h__\h] started happening whenever
+
+1530
+00:57:50,850 --> 00:57:48,880
+it was on yeah it's freaky
+
+1531
+00:57:52,170 --> 00:57:50,860
+so it doesn't have a keyboard I'm not
+
+1532
+00:57:54,300 --> 00:57:52,180
+tolerating this I can't
+
+1533
+00:57:56,610 --> 00:57:54,310
+I mean it's freaky for other reasons but
+
+1534
+00:57:57,990 --> 00:57:56,620
+that's my old man in me of like I can't
+
+1535
+00:57:59,730 --> 00:57:58,000
+just tell a computer what to do that
+
+1536
+00:58:01,620 --> 00:57:59,740
+just don't trust it I don't it's and
+
+1537
+00:58:04,830 --> 00:58:01,630
+it's gonna like mess up everything I say
+
+1538
+00:58:06,810 --> 00:58:04,840
+and it's just not accurate and that's
+
+1539
+00:58:08,730 --> 00:58:06,820
+what that's what kind of freaks me out
+
+1540
+00:58:11,550 --> 00:58:08,740
+about the future a little is this lack
+
+1541
+00:58:14,310 --> 00:58:11,560
+of being able to input things correctly
+
+1542
+00:58:18,690 --> 00:58:14,320
+it's guessing do you think professor Ted
+
+1543
+00:58:24,870 --> 00:58:18,700
+maybe had it right then but they say he
+
+1544
+00:58:26,670 --> 00:58:24,880
+brought the Unabomber manifesto we read
+
+1545
+00:58:28,620 --> 00:58:26,680
+it we read it as part of our backdoor
+
+1546
+00:58:30,000 --> 00:58:28,630
+content here for our supporters because
+
+1547
+00:58:32,460 --> 00:58:30,010
+it's just like he wrote the thing in the
+
+1548
+00:58:33,090 --> 00:58:32,470
+90s and he's just like his take on it is
+
+1549
+00:58:34,290 --> 00:58:33,100
+that
+
+1550
+00:58:35,820 --> 00:58:34,300
+you know it doesn't matter what
+
+1551
+00:58:39,240 --> 00:58:35,830
+governments in charge or anything like
+
+1552
+00:58:42,600 --> 00:58:39,250
+that that is the the inevitable
+
+1553
+00:58:46,440 --> 00:58:42,610
+so the inevitable end of this technology
+
+1554
+00:58:50,910 --> 00:58:46,450
+is autonomy of humans becoming less and
+
+1555
+00:58:53,280 --> 00:58:50,920
+less and less and less and he talks
+
+1556
+00:58:55,290 --> 00:58:53,290
+about over socialization and you know
+
+1557
+00:58:57,270 --> 00:58:55,300
+and this is way before Facebook and
+
+1558
+00:58:59,160 --> 00:58:57,280
+MySpace and stuff like that it's it's
+
+1559
+00:59:04,050 --> 00:58:59,170
+unbelievably kind of predicted our
+
+1560
+00:59:06,090 --> 00:59:04,060
+technological climate right now that's
+
+1561
+00:59:07,950 --> 00:59:06,100
+kind of weird that's kind of creepy like
+
+1562
+00:59:09,960 --> 00:59:07,960
+I actually I would have had the same
+
+1563
+00:59:11,190 --> 00:59:09,970
+answer as you a couple of years ago and
+
+1564
+00:59:12,900 --> 00:59:11,200
+then you know I heard it come up on a
+
+1565
+00:59:14,280 --> 00:59:12,910
+couple shows enough times so I just read
+
+1566
+00:59:16,560 --> 00:59:14,290
+it you know you can read it and I've
+
+1567
+00:59:19,080 --> 00:59:16,570
+been a couple of hours and it's just
+
+1568
+00:59:21,000 --> 00:59:19,090
+like holy [\h__\h] I mean some of it is a
+
+1569
+00:59:23,580 --> 00:59:21,010
+little over the top obviously but it's I
+
+1570
+00:59:26,790 --> 00:59:23,590
+mean some of it is just like pretty
+
+1571
+00:59:32,280 --> 00:59:26,800
+pretty pretty on point for you know
+
+1572
+00:59:34,440 --> 00:59:32,290
+almost 30 years ago yeah it is kind of
+
+1573
+00:59:35,940 --> 00:59:34,450
+scary because if it keeps going away
+
+1574
+00:59:38,820 --> 00:59:35,950
+says it's going and we end up in the
+
+1575
+00:59:48,300 --> 00:59:38,830
+matrix or some [\h__\h] what's your take on
+
+1576
+00:59:50,430 --> 00:59:48,310
+a I before we wrap up on what a I I'm
+
+1577
+00:59:53,640 --> 00:59:50,440
+excited about self-driving cars really
+
+1578
+00:59:55,920 --> 00:59:53,650
+yeah I think that's that's gonna be a
+
+1579
+00:59:57,570 --> 00:59:55,930
+lot of fun to just sit there and like
+
+1580
+00:59:58,920 --> 00:59:57,580
+not into where they're at now where it's
+
+1581
+01:00:01,950 --> 00:59:58,930
+like you have to hold on to the wheel
+
+1582
+01:00:04,200 --> 01:00:01,960
+but like where it's more safe than then
+
+1583
+01:00:06,930 --> 01:00:04,210
+more than drivers on the road and it's
+
+1584
+01:00:09,630 --> 01:00:06,940
+you know really good I'm so like six
+
+1585
+01:00:11,070 --> 01:00:09,640
+generations from now but I'm excited
+
+1586
+01:00:13,320 --> 01:00:11,080
+about that I'm excited about just
+
+1587
+01:00:15,360 --> 01:00:13,330
+freeing up more time I'm I'm a time
+
+1588
+01:00:17,790 --> 01:00:15,370
+hacker I want to find a way to be to
+
+1589
+01:00:19,110 --> 01:00:17,800
+have more time in my life and I'll
+
+1590
+01:00:20,460 --> 01:00:19,120
+shortcut things in order to have more
+
+1591
+01:00:22,770 --> 01:00:20,470
+time and that thing I'm excited about
+
+1592
+01:00:24,660 --> 01:00:22,780
+just for that that's why you like
+
+1593
+01:00:27,960 --> 01:00:24,670
+podcasts cuz you can do a million things
+
+1594
+01:00:29,280 --> 01:00:27,970
+where you listen to something yeah no I
+
+1595
+01:00:31,560 --> 01:00:29,290
+think you already have number one
+
+1596
+01:00:33,950 --> 01:00:31,570
+[\h__\h] time hog so congratulations on
+
+1597
+01:00:40,440 --> 01:00:36,450
+working for a living seems to demand the
+
+1598
+01:00:42,150 --> 01:00:40,450
+most of my time yeah but yeah we should
+
+1599
+01:00:43,830 --> 01:00:42,160
+let you go Jack we really appreciate the
+
+1600
+01:00:45,540 --> 01:00:43,840
+time if that's your real name
+
+1601
+01:00:46,830 --> 01:00:45,550
+what do you got let's let's hear about
+
+1602
+01:00:50,430 --> 01:00:46,840
+what you got coming up though first
+
+1603
+01:00:52,730 --> 01:00:50,440
+before relating yeah like one more this
+
+1604
+01:00:55,560 --> 01:00:52,740
+year what was the date on the last one I
+
+1605
+01:00:58,440 --> 01:00:55,570
+had one that came out of three days ago
+
+1606
+01:01:03,210 --> 01:00:58,450
+I think and it was all about the the NSA
+
+1607
+01:01:05,160 --> 01:01:03,220
+oh I love that Apple yeah yeah meaning
+
+1608
+01:01:06,780 --> 01:01:05,170
+at the training of the Israelis in there
+
+1609
+01:01:09,270 --> 01:01:06,790
+was there any blowback on that it seems
+
+1610
+01:01:11,670 --> 01:01:09,280
+like any type is really this [\h__\h] yeah I
+
+1611
+01:01:13,710 --> 01:01:11,680
+know some people that were saying I
+
+1612
+01:01:17,730 --> 01:01:13,720
+wasn't representing it if I was a puppet
+
+1613
+01:01:19,740 --> 01:01:17,740
+for their propaganda oh yeah which is
+
+1614
+01:01:23,130 --> 01:01:19,750
+really hard to research something really
+
+1615
+01:01:25,980 --> 01:01:23,140
+deep and and not I know I got swept up
+
+1616
+01:01:28,260 --> 01:01:25,990
+in it I I agree I did puppet some of it
+
+1617
+01:01:30,120 --> 01:01:28,270
+but um but the next episode this was
+
+1618
+01:01:32,400 --> 01:01:30,130
+setting up okay so the setup for the
+
+1619
+01:01:34,560 --> 01:01:32,410
+next episode is all about Stuxnet which
+
+1620
+01:01:38,400 --> 01:01:34,570
+is where the NSA and Israel hacked into
+
+1621
+01:01:40,950 --> 01:01:38,410
+Iran and then after that is the episode
+
+1622
+01:01:44,310 --> 01:01:40,960
+where Iran hacks back oh wow
+
+1623
+01:01:45,570 --> 01:01:44,320
+when are you gonna do the everybody
+
+1624
+01:01:50,070 --> 01:01:45,580
+wants to know when you're gonna do the
+
+1625
+01:01:52,110 --> 01:01:50,080
+2016 election hacking that one is tough
+
+1626
+01:01:53,340 --> 01:01:52,120
+that one is hacking the mines it's not
+
+1627
+01:01:54,870 --> 01:01:53,350
+really it's not it's less of the
+
+1628
+01:01:58,190 --> 01:01:54,880
+machines and more of the mines the
+
+1629
+01:02:00,630 --> 01:01:58,200
+culture has been hacked enough
+
+1630
+01:02:01,980 --> 01:02:00,640
+it looks like the exaggerations were
+
+1631
+01:02:04,890 --> 01:02:01,990
+able to run everything with a hunter
+
+1632
+01:02:06,780 --> 01:02:04,900
+grant so we're gonna save up a hundred
+
+1633
+01:02:08,960 --> 01:02:06,790
+grand and we're gonna rule the [\h__\h]
+
+1634
+01:02:11,010 --> 01:02:08,970
+world
+
+1635
+01:02:12,510 --> 01:02:11,020
+well they're gonna ruin it I don't know
+
+1636
+01:02:14,430 --> 01:02:12,520
+they're gonna rule it well that's why we
+
+1637
+01:02:15,990 --> 01:02:14,440
+got to get nutso we got a band up with
+
+1638
+01:02:17,760 --> 01:02:16,000
+her podcast and we'll get the hunter
+
+1639
+01:02:22,680 --> 01:02:17,770
+Grand together and we'll just bypass
+
+1640
+01:02:24,660 --> 01:02:22,690
+everything it's it no more taxes anyway
+
+1641
+01:02:27,060 --> 01:02:24,670
+Jack welcome to show come back any time
+
+1642
+01:02:28,890 --> 01:02:27,070
+and yeah it's always fun to talk to
+
+1643
+01:02:31,170 --> 01:02:28,900
+another podcaster that knows the trials
+
+1644
+01:02:33,650 --> 01:02:31,180
+and tribulations of trying to get a show
+
+1645
+01:02:35,940 --> 01:02:33,660
+out weekly or bi-weekly in your case
+
+1646
+01:02:37,470 --> 01:02:35,950
+yeah this was really fun thanks guys for
+
+1647
+01:02:39,880 --> 01:02:37,480
+having me yeah thanks man keep up the
+
+1648
+01:02:41,500 --> 01:02:39,890
+good work it's awesome
+
+1649
+01:02:46,859 --> 01:02:41,510
+Merry Christmas are you still allowed to
+
+1650
+01:02:55,480 --> 01:02:53,289
+okay Jack bye for now I bite how do I do
+
+1651
+01:02:59,349 --> 01:02:55,490
+this no I always [\h__\h] this up oh and
+
+1652
+01:03:00,190 --> 01:02:59,359
+that was a chat Jack Reese cider what do
+
+1653
+01:03:02,140 --> 01:03:00,200
+you think I can't wait til the next
+
+1654
+01:03:04,660 --> 01:03:02,150
+episode now yeah it's good kid work yeah
+
+1655
+01:03:06,279 --> 01:03:04,670
+put a lot of work into it I could eat
+
+1656
+01:03:08,890 --> 01:03:06,289
+that's fascinating cuz it's Matt's
+
+1657
+01:03:10,720 --> 01:03:08,900
+internet and hacking like uh he's really
+
+1658
+01:03:12,250 --> 01:03:10,730
+he's really hitting me sure he's got a
+
+1659
+01:03:14,380 --> 01:03:12,260
+head start on anyone who wants to do
+
+1660
+01:03:15,880 --> 01:03:14,390
+this kind of work I think oh yeah it's
+
+1661
+01:03:17,620 --> 01:03:15,890
+great and they're like the right length
+
+1662
+01:03:19,539 --> 01:03:17,630
+you know they're like the perfect length
+
+1663
+01:03:21,670 --> 01:03:19,549
+or they don't go to long long one ask
+
+1664
+01:03:23,680 --> 01:03:21,680
+him more about the dark web and and the
+
+1665
+01:03:27,370 --> 01:03:23,690
+Silk Road type stuff and all that like
+
+1666
+01:03:29,559 --> 01:03:27,380
+cuz he's always so interested in the
+
+1667
+01:03:31,569 --> 01:03:29,569
+dark well Graham I'm not what do you
+
+1668
+01:03:33,819 --> 01:03:31,579
+want to buy we never talk buy that you
+
+1669
+01:03:41,710 --> 01:03:33,829
+can't buy in the regular love it no no
+
+1670
+01:03:44,859 --> 01:03:41,720
+no Amazon satisfies my needs true no but
+
+1671
+01:03:47,200 --> 01:03:44,869
+after that episode that he talked about
+
+1672
+01:03:52,779 --> 01:03:47,210
+the takedown of alpha bay
+
+1673
+01:03:55,599 --> 01:03:52,789
+I feel like it did scatter scatter
+
+1674
+01:03:57,579 --> 01:03:55,609
+everything all over the place you know
+
+1675
+01:03:59,620 --> 01:03:57,589
+there's no longer this one place to go
+
+1676
+01:04:01,150 --> 01:03:59,630
+for all that stuff so I do think it's
+
+1677
+01:04:02,859 --> 01:04:01,160
+changed quite a bit I mean we should
+
+1678
+01:04:04,599 --> 01:04:02,869
+have got into a little bit anyways we
+
+1679
+01:04:06,069 --> 01:04:04,609
+don't yeah how would have been a guy to
+
+1680
+01:04:07,749 --> 01:04:06,079
+do it was for sure well maybe we could
+
+1681
+01:04:13,329 --> 01:04:07,759
+do another show down the road just all
+
+1682
+01:04:16,359 --> 01:04:13,339
+about the dark anyway dark look diaries
+
+1683
+01:04:18,069 --> 01:04:16,369
+dead dark web diaries dark net dark net
+
+1684
+01:04:20,829 --> 01:04:18,079
+diaries definitely worth checking out
+
+1685
+01:04:23,499 --> 01:04:20,839
+it's snuck its way up my list a little
+
+1686
+01:04:26,230 --> 01:04:23,509
+higher every episode so far so check it
+
+1687
+01:04:28,269 --> 01:04:26,240
+out while you're on the internet
+
+1688
+01:04:30,970 --> 01:04:28,279
+checking stuff Oh check Oh grim record
+
+1689
+01:04:32,740 --> 01:04:30,980
+CA slash support sign up for a month of
+
+1690
+01:04:34,569 --> 01:04:32,750
+their on the paypal don't like PayPal
+
+1691
+01:04:37,390 --> 01:04:34,579
+let's finally get it head over to
+
+1692
+01:04:40,420 --> 01:04:37,400
+Grandma ugh last stripe sign up for a
+
+1693
+01:04:42,519 --> 01:04:40,430
+stripe monthly if you can both of those
+
+1694
+01:04:45,220 --> 01:04:42,529
+have one-time donation options as well
+
+1695
+01:04:48,819 --> 01:04:45,230
+and all of that helps us pay the bills
+
+1696
+01:04:50,259 --> 01:04:48,829
+and helps us hopefully keep the heat on
+
+1697
+01:04:51,549 --> 01:04:50,269
+in the new space when we move in in a
+
+1698
+01:04:53,560 --> 01:04:51,559
+couple weeks by the time this episode
+
+1699
+01:04:55,060 --> 01:04:53,570
+comes out we'll be in the news
+
+1700
+01:04:56,380 --> 01:04:55,070
+yeah we'll be in the new space when this
+
+1701
+01:04:59,110 --> 01:04:56,390
+comes out so now we've got rain coming
+
+1702
+01:05:01,120 --> 01:04:59,120
+up support the show really does help but
+
+1703
+01:05:03,220 --> 01:05:01,130
+it just you know you'd be surprised how
+
+1704
+01:05:04,110 --> 01:05:03,230
+much better you feel after you hit that
+
+1705
+01:05:07,240 --> 01:05:04,120
+subscribe button
+
+1706
+01:05:10,420 --> 01:05:07,250
+yep becomes me wrong because it really
+
+1707
+01:05:12,550 --> 01:05:10,430
+helps it really does prove me wrong all
+
+1708
+01:05:15,610 --> 01:05:12,560
+right guys we couldn't do it without you
+
+1709
+01:05:19,380 --> 01:05:15,620
+especially you alright guys thanks for
+
+1710
+01:05:21,850 --> 01:05:19,390
+listening and we will see you next week
+
+1711
+01:05:23,890 --> 01:05:21,860
+actually we'll see you in like 17
+
+1712
+01:05:24,910 --> 01:05:23,900
+minutes this is our longest break of the
+
+1713
+01:05:30,940 --> 01:05:24,920
+evening yep
+
+1714
+01:05:33,310 --> 01:05:30,950
+god I'm hungry yeah we got the Fandango
+
+1715
+01:05:37,530 --> 01:05:33,320
+what to probably go two and a half hours
+
+1716
+01:05:44,160 --> 01:05:37,540
+three hours leaving those guys up know
+
+1717
+01:05:49,870 --> 01:05:48,250
+oh I don't know it seems like a lot
+
+1718
+01:05:51,790 --> 01:05:49,880
+there seems like there's a lot of moving
+
+1719
+01:05:53,560 --> 01:05:51,800
+parts we got together in a short so is
+
+1720
+01:05:55,720 --> 01:05:53,570
+that is that other people joining us I'm
+
+1721
+01:05:57,310 --> 01:05:55,730
+big do we need to read those bios of the
+
+1722
+01:06:00,100 --> 01:05:57,320
+people I didn't read the BIOS cuz I'm
+
+1723
+01:06:03,310 --> 01:06:00,110
+not the bio guy I go in with the are we
+
+1724
+01:06:06,730 --> 01:06:03,320
+still alive anywhere we I go I go in on
+
+1725
+01:06:08,920 --> 01:06:06,740
+what I go in with the Larry King
+
+1726
+01:06:11,620 --> 01:06:08,930
+approach I don't read anything and I
+
+1727
+01:06:13,510 --> 01:06:11,630
+know we know I just like to meet a guy
+
+1728
+01:06:15,640 --> 01:06:13,520
+on the street you you're organizing it
+
+1729
+01:06:16,930 --> 01:06:15,650
+so we should how am I supposed to do the
+
+1730
+01:06:19,000 --> 01:06:16,940
+research if I don't even know who's
+
+1731
+01:06:27,460 --> 01:06:19,010
+participating hey somebody said that we
+
+1732
+01:06:35,570 --> 01:06:33,770
+where it looks like it was a goodbye
+
+1733
+01:06:37,400 --> 01:06:35,580
+yeah looks like Stephen gray actually
+
+1734
+01:06:41,930 --> 01:06:37,410
+sent out his newsletter from his other
+
+1735
+01:06:43,040 --> 01:06:41,940
+email account anyways thanks to
+
+1736
+01:06:44,450 --> 01:06:43,050
+everybody for joining us
+
+1737
+01:06:46,630 --> 01:06:44,460
+yeah thanks for tuning in live we'll be

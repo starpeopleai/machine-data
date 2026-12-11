@@ -1,7 +1,7 @@
 {
-  "created_at": "2026-09-23T23:01:32Z",
+  "created_at": "2026-12-09T09:12:08Z",
   "input_segments": 2790,
-  "kept_segments": 2790,
+  "kept_segments": 2772,
   "removed_repeated_filler_segments": 0,
   "long_gaps": [
     {
@@ -50,5 +50,98 @@
       "duration_ms": 10520
     }
   ],
-  "removed_repeated_filler": []
+  "removed_repeated_filler": [],
+  "removed_empty_segments": 18,
+  "empty_segments": [
+    {
+      "line_number": 950,
+      "start": 3216600,
+      "end": 3216600
+    },
+    {
+      "line_number": 2239,
+      "start": 8194380,
+      "end": 8194380
+    },
+    {
+      "line_number": 2247,
+      "start": 8206640,
+      "end": 8206640
+    },
+    {
+      "line_number": 2248,
+      "start": 8206640,
+      "end": 8206640
+    },
+    {
+      "line_number": 2249,
+      "start": 8206640,
+      "end": 8206640
+    },
+    {
+      "line_number": 2250,
+      "start": 8206640,
+      "end": 8206640
+    },
+    {
+      "line_number": 2251,
+      "start": 8206640,
+      "end": 8206640
+    },
+    {
+      "line_number": 2252,
+      "start": 8206640,
+      "end": 8206640
+    },
+    {
+      "line_number": 2253,
+      "start": 8206640,
+      "end": 8206640
+    },
+    {
+      "line_number": 2254,
+      "start": 8206640,
+      "end": 8206640
+    },
+    {
+      "line_number": 2255,
+      "start": 8206640,
+      "end": 8206640
+    },
+    {
+      "line_number": 2256,
+      "start": 8206640,
+      "end": 8206640
+    },
+    {
+      "line_number": 2257,
+      "start": 8206640,
+      "end": 8206640
+    },
+    {
+      "line_number": 2258,
+      "start": 8206640,
+      "end": 8206640
+    },
+    {
+      "line_number": 2259,
+      "start": 8206640,
+      "end": 8206640
+    },
+    {
+      "line_number": 2260,
+      "start": 8206640,
+      "end": 8206640
+    },
+    {
+      "line_number": 2261,
+      "start": 8206640,
+      "end": 8206640
+    },
+    {
+      "line_number": 2358,
+      "start": 8927660,
+      "end": 8927660
+    }
+  ]
 }

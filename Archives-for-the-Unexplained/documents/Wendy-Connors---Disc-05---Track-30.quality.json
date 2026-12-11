@@ -1,7 +1,7 @@
 {
-  "created_at": "2026-09-24T20:23:48Z",
+  "created_at": "2026-12-09T12:10:56Z",
   "input_segments": 499,
-  "kept_segments": 499,
+  "kept_segments": 481,
   "removed_repeated_filler_segments": 0,
   "long_gaps": [
     {
@@ -15,9 +15,9 @@
       "duration_ms": 11700
     },
     {
-      "start": 1501380,
+      "start": 1500920,
       "end": 1520720,
-      "duration_ms": 19340
+      "duration_ms": 19800
     },
     {
       "start": 1631000,
@@ -30,5 +30,98 @@
       "duration_ms": 20860
     }
   ],
-  "removed_repeated_filler": []
+  "removed_repeated_filler": [],
+  "removed_empty_segments": 18,
+  "empty_segments": [
+    {
+      "line_number": 88,
+      "start": 345780,
+      "end": 345780
+    },
+    {
+      "line_number": 89,
+      "start": 345780,
+      "end": 345780
+    },
+    {
+      "line_number": 90,
+      "start": 345780,
+      "end": 345780
+    },
+    {
+      "line_number": 91,
+      "start": 345780,
+      "end": 345780
+    },
+    {
+      "line_number": 92,
+      "start": 345780,
+      "end": 345780
+    },
+    {
+      "line_number": 93,
+      "start": 345780,
+      "end": 345780
+    },
+    {
+      "line_number": 94,
+      "start": 345780,
+      "end": 345780
+    },
+    {
+      "line_number": 412,
+      "start": 1402900,
+      "end": 1402900
+    },
+    {
+      "line_number": 441,
+      "start": 1490180,
+      "end": 1490180
+    },
+    {
+      "line_number": 442,
+      "start": 1490180,
+      "end": 1490180
+    },
+    {
+      "line_number": 443,
+      "start": 1490180,
+      "end": 1490180
+    },
+    {
+      "line_number": 444,
+      "start": 1490180,
+      "end": 1490180
+    },
+    {
+      "line_number": 445,
+      "start": 1490180,
+      "end": 1490180
+    },
+    {
+      "line_number": 446,
+      "start": 1490180,
+      "end": 1490180
+    },
+    {
+      "line_number": 447,
+      "start": 1490180,
+      "end": 1490180
+    },
+    {
+      "line_number": 448,
+      "start": 1490180,
+      "end": 1490180
+    },
+    {
+      "line_number": 449,
+      "start": 1490180,
+      "end": 1490180
+    },
+    {
+      "line_number": 454,
+      "start": 1501380,
+      "end": 1501380
+    }
+  ]
 }

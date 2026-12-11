@@ -1,0 +1,608 @@
+{"schema": "ufo-files-archive-ocr/v1", "engine": "source-text-extraction/v4", "engine_mode": "embedded-text", "source_file": "Archives-for-the-Unexplained/documents/CIA-RDP96-00788r001300270001-9.pdf", "source_sha256": "83bafc75ba870fcd71d81fea13d52182e7e2a70fb747da0b82d1b576b4d634c6", "source_bytes": 372467, "source_mtime": 1796718774, "source_mtime_ns": 1796718774361220833, "source_ctime_ns": 1796718775236314456, "source_hash_basis": "archived-file", "created_utc": "2026-12-08T12:00:42.172102+00:00"}
+
+Approved For Release 2000/08/07 :C@>HfstEOETNii>IA®270001-9
+
+
+
+
+                 Final Report                                               January 1982
+
+
+
+
+•
+
+                DATABASE MANAGEMENT FEASIBILITY (U)
+
+
+
+
+                 Prepared for:
+
+                 DEFENSE INTELLIGENCE AGENCY
+                 WASHINGTON, D.C. 20301
+                 Attention:   ~                        SG1J
+
+
+                 CONTRACT MDA903-81-C-0292
+
+
+
+
+                              SPECIAL ACCESS PROGRAM FOR GRILL FLAME.
+                  RESTRICT DISSEMINATION TO ONLY INDIVIDUALS WITH VERIFIED ACCESS.
+
+
+
+
+                 333 Ravenswood Avenue
+                 Menlo Park, California 94025 U.S.A.
+                 (415) 326-6200
+                 Cable: SRI INTL MPK
+                 TWX: 910-373-2046
+               Final Report                                                               January 1982
+               Covering the period October 1980 to September 1981
+
+
+
+
+-
+               DATABASE MANAGEMENT FEASIBILITY {U)
+
+
+
+
+               By:     EDWIN C. MAY
+
+
+
+
+               Prepared for:
+
+               DEFENSE INTELLIGENCE AGENCY                            Contract No: MDA903-81-C-0292
+               WASHINGTON, D.C. 20301
+
+
+
+
+               SRI Project 3279-7
+
+
+
+
+               Approved by:
+
+               ROBERT S. LEONARD, Director
+               Radio Physics Laboratory
+                                                                                    Copy No . ....   6 ......
+               DAVID D. ELLIOTT, Vice President
+                                                                    This document consists of 12 pages.
+               Research and Analysis Division                                             SR 1/GF-001 0
+
+
+               CLASSIFIED BY: DT-1A
+               REVIEW ON: 31 January 2002
+
+                                           CONFIDENTIAL
+               333 Ravenswood Avenue • Menlo Park, California 94025 • U.S.A.
+               (415) 326-6200 • Cable: SRI INTL MPK • TWX: 910-373-2046
+
+    proved For Release 2000/08/07 : CIA-RDP96-00788r001300270001-9
+-   Approved For Release ~NfT D!tf'Fr~-E0788r001300270001-9
+
+
+
+
+                                 CONTENTS
+
+
+    LIST OF TABLES • .                                            iii
+
+      I   OBJECTIVE. •                                                 1
+
+     II   INTRODUCTION                                                 2
+
+    III   DISCUSSION • • •                                             3
+
+     IV   CONCLUSIONS ••     .........                                 8
+
+      V RECOMMENDATIONS ••                                             9
+
+
+
+
+                                   ii
+
+                             CONFIDENTIAL
+    Approved For Release 2000/08/07 : CIA-RDP96-00788r001300270001-9
+•.   Approved For Releast~M'fflf~·ff1ff.-00788r001300270001-9
+
+
+
+
+                                    TABLES
+
+
+
+     1   Resource Assessment Summary • • • • •    ......           4
+
+     2   Training Target Data • • • • • • • • •   ... . . .        6
+
+
+
+
+                                        iii
+
+                            CONFIDENTIAL
+     Approved For Release 2000/08/07 : CIA-RDP96-00788r001300270001-9
+-...i    Approved For Releas~B~~~b E~'fl'At00788r001300270001-9
+
+
+
+
+-,)
+
+
+
+                                      I   OBJECTIVE
+
+
+
+_.J
+            The objective of this program is to develop concepts and materials
+        to determine if remote viewing data can be placed on a computerized data-
+        base-management system for each access and manipulation.
+
+
+
+
+                                            1
+
+                              CONFIDENTIAL
+        Approved For Release 2000/08/07 : CIA-RDP96-00788r001300270001-9
+ Approved For Releas~'Nf%~1) E1NFftiiAEI;00788r001300270001-9
+
+
+
+
+                              II   INTRODUCTION
+
+
+      The manipulation of textual data was among the earliest applications
+ of digital computers.   From these earlier uses, it was immediately apparent
+ that two separate requirements should be imposed on data-base management
+ (DBM) designers:
+
+      •   Develop task specific DBM programs.
+      •   Develop generalized DBM programs that allow any
+          specific application to be designed at a later time
+          by the end-user.
+
+ The first requirement was easily met.    An abundance of data-base management
+ systems (DBMS) for specific tasks exist that handle everything from general
+ accounting for business to map generation by graphic DBM.      The second
+ requirement, however, has not yet been adequately realized.     Although
+ many computer vendors offer generalized DBM design programs, they all
+appear to be of limited use when applied to a specific set of design
+ requirements.   The problem of creating a DBM design program is not trivial;
+ to be useful to the widest possible audience, it must be very general.
+ Yet, this very generality makes the final DBM cumbersome to use.
+
+      This report describes test applications of a commercial DBMS to remote
+ viewing (RV) data and recommends a threefold approach to the general problem
+ of RV DBM.
+
+
+
+
+                                      2
+
+                         CONFIDENTIAL
+Approved For Release 2000/08/07 : CIA-RDP96-00788r001300270001-9
+               Approved For Releas~fJIFID ~RIJ~~t;00788r001300270001-9
+
+
+
+
+...
+                                            III        DISCUSSION
+
+
+                      In the Grill Flame mid-year report, * we demonstrated the use of a
+              commercially available data-base management (DBM) program applied to two                 SG1J
+              problems in RV data management.           The first of these was the categorization
+              and display of the results of a simulated RV analysis data base.           Using
+
+....          the tentative assessment form, * ·which operating RV analysts had suggested,             WWO
+
+              we analyzed 25 RVs each for 4 remote viewers.           Table 1 shows a character-
+              istic output from this data base, which is repeated here fromlllllllll
+              The column headings are the seven categories taken from the assessment
+              form.    Under each category the remote viewers are listed in ascending
+              order of assessment averaged over all viewings to date for that category.
+              For example, we note that remote viewer 007 was least successful at
+              obtaining information about the geography of a site.           However, when every-
+              thing is considered, remote viewer 007 had the best overall utility.              This
+              and similar information might have been overlooked with manual inspection.
+              The row below the dashed lines contains the averages for each column, which
+                                                  ./
+              can be considered as the "facility" assessment for each category.           For
+              example, the represented facility does best on geography elements and
+              second best when targeted against activity at the remote site.
+
+                      In a second example, we have used a DBMS to organize and manage a
+              growing number of training targets from the National Geographic (375 as
+              of this report).    Our RV enhancement effort currently involves four
+              remote viewers, six interviewers, four target preparers, and numerous
+              target selection criteria.     With this level of complexity and a growing
+
+
+
+       SG1J                  "DoD GRILL FlAME Progress Report (U)," presented at Mid-Year
+               GF Meeting at DIA on 30 April 1981 (April 1981, SECRET).
+
+                                                          3
+
+                                       CONFIDENTIAL
+              Approved For Release 2000/08/07 : CIA-RDP96-00788r001300270001-9
+'-
+                   Approved For Release 2000/08/07 : CIA-RDP96-00788r001300270001-9
+
+
+
+
+                                                                 Table 1
+
+                                                    RESOURCE ASSESSMENT SUMMARY
+                                                            (23 Apr 1981)
+
+
+           Geography          Elements         Elements          Ambience          Activity        Personnel         Utility
+     n                           LS                 ss                                                                               n
+     0       ID   Ave         ID    Ave        ID    Ave         ID    Ave        ,ID    Ave        ID    Ave        ID    Ave       0
+     .,z   007    1.39       712   1.15       007    0.71       712   0.95        712   1.14       007   0.53       712   0.55       .,z
+     -c
+     m
+           126    1.44       126   1.33       712    0.73       126   1.50        126   1.62       531   1.21       531   1.38
+                                                                                                                                     c-
+                                                                                                                                     m
+           531    1.59       531   1.57       531    1.31       531   1. 75       531   1.75       712   1.56       126   1.55
+     z     712    2.63       007              126                                 007              126   2.00       007   2.63
+                                                                                                                                     z-1
+                                                                                                                                     -
+                                   2.09             1.56        007   1.81              1.86
+                  --               --               - -               - -               --               - -              --
+     -)>
+     -1
+                  1.76   *         1.53   *          1.08   *         1.50    *         1.59   *         1.32   *         1.53   *   )>
+     r-                                                                                                                              r-
+           *Average of each column.
+
+
+
+
+                  Approved For Release 2000/08/07 : CIA-RDP96-00788r001300270001-9
+Approved For Release      eef.lfJ f1!JN1'f~f0788r001300270001-9
+number of targets, a DBMS was mandatory to avoid duplication and to provide
+target statistics.
+
+     As an example of the DBMS output, Table 2 shows a small portion of
+the existing data.     The targets were selected solely on the basis of their
+use as calibrations for operational RV sessions.        They are displayed
+chronologically as a demonstration of a sorting procedure.
+
+     Both of the above DBM applications were done on a large-scale PRIME 7 50 o::£'S
+computer using the PRIME Corporation's POWER+ packaged DBMS.        In spite of
+                                                                                       n-us. Ill-
+                                                                                       FElL ~~T
+the computing power of the PRIME 750 and generality of POWER+, four                    ,..-H\S. \:;)
+                                                                                       ~T          <.om-
+specific problems were identified:     This DBMS:                                      MaLl.~\...
+                                                                                       n~Ms i,
+     (1)     Did not allow for the formation of specific data                          \T WQV\'T
+             records that contained parts of separate records                          UJO~~.
+             from the remaining data base.
+     (2)     Did not easily allow a change of data base.
+     (3)     Did not allow for tree structures.
+     (4)     Can be installed on the SRI International's
+             PRIME 400 at a cost of $75,000 to $125,000.
+
+Table 1 is an example of the first problem described above.        The simulated
+data base was entered and stored by grouping together all the parameters           \       \}J\\~.'" .•
+                                                                                   \. \-10~~~
+from the analysis of a single r.emote viewer for a single operational                  r    ').'0 ,, ,).,.
+                                                                                       1
+session.     Yet, to provide the summary information in Table 1, we must                        uO
+collect scores and IDs from across many sessions.        In fact, Table 1 was
+manually constructed to demonstrate a concept and was beyond the capability
+of POWER+.
+
+     The second problem applies to both DBM examples.        In developing the
+designs of the respective data bases, it was necessary to modify them in
+progress to assure an optimum configuration.        POWER+ requires that all the
+data be reentered into the new design.     Although POWER+ has a file conver-
+                                                                                       W~IU\ \S
+sion capability that makes possible reentry of data from a disc, it was                    M012J2
+                                                                                   OJM~SOMI.:
+cumbersome; therefore, we decided to reenter the data manually.
+                                                                                       e~
+                                                                                       \tJfe"\SE 1
+                                       5                                                                     •
+                          CONFIDENTIAL
+Approved For Release 2000/08/07 : CIA-RDP96-00788r001300270001-9
+            \            \                '                   l               l               l                 \                 ~                    (
+
+                         Approved For Release 2000/08/07 : CIA-RDP96-00788r001300270001-9
+
+
+
+
+                                                                             Table 2
+
+                                                                      TRAINING TARGET DATA
+                                                                         (23 April 1981)
+
+
+
+
+                15 Feb 1980   1021   42°34'N      08°44'E         Calvi, Corsica                                              c       Unknown
+                 3 Mar 1980   0910   11°26'S      53°04'W         Campo de Diauarum, Brazil                                   B       Unknown
+                 3 Mar 1980   0917   14° OO'N    121°00'E         Lake Taal-Luzon, Phillipines                                B       Unknown
+                 3 Mar 1980   1000   12°30'N      1aooo•w         Aruba Island, Lesser Antilles                               c       Unknown
+n                1 Jul 1980
+                 1 Jul 1980
+                              0900
+                              0952
+                                     21°38'N
+                                     31°30'N
+                                                 157°04'W
+                                                  35°30'E
+                                                                  Oahu, Hawaii
+                                                                  Dead Sea, Israel/ Jordon        SG1J
+                                                                                                                              c
+                                                                                                                              c
+                                                                                                                                      Unknown
+                                                                                                                                      Unknown      n
+0                2 Oct 1980   0820   lg029'N      6IP08'W         San Juan, Puerto Rico                                       c       Puthoff      0
+z                2 Oct 1980
+                 2 Apr 1981
+                              0900
+                              0905
+                                     58°12'N
+                                     34°40'S
+                                                  OIP23'W
+                                                  5gO 30'W
+                                                                  Stornoway Lewis Is., Scotland
+                                                                  Buenos Aires, Argentina
+                                                                                                                              c
+                                                                                                                              c
+                                                                                                                                      Unknown
+                                                                                                                                      Harary       z
+ -
+"'TI
+
+cm     en
+                 2 Apr 1981
+                 3 Apr 1981
+                 3 Apr 1981
+                              0945
+                              0807
+                              0815
+                                     45°30'S
+                                     22°30'N
+                                     51°13'N
+                                                 165°30'E
+                                                  88°20'E
+                                                  04°25'E
+                                                                  Dusky Sound, New Zealand
+                                                                  Calcutta, West Bengal-India
+                                                                  Antwerp, Belgium
+                                                                                                                              B
+                                                                                                                              c
+                                                                                                                              c
+                                                                                                                                      Harary
+                                                                                                                                      Harary
+                                                                                                                                      Harary
+                                                                                                                                                   -
+                                                                                                                                                   "'TI
+
+                                                                                                                                                   c
+                 3 Apr 1981   0840   41°02'N      2g057'E         Istanbul, Turkey
+                                                                                                  SG1J                        c       Harary       m
+z-t              3 Apr 1981
+                 3 Apr 1981
+                              0920
+                              1010
+                                     39° 44 'N
+                                     35°09'N
+                                                  44°23 'E
+                                                  32° 47'E
+                                                                  Mt. Ararat, Turkey
+                                                                  Vouni, Cyprus
+                                                                                                                              B
+                                                                                                                              B
+                                                                                                                                      Harary
+                                                                                                                                      Harary       z-t
+-
+)>
+r-
+                 3 Apr 1981
+                 6 Apr 1981
+                 6 Apr 1981
+                 6 Apr 1981
+                              1015
+                              0817
+                              0824
+                              0827
+                                     41°50'N
+                                     O<fl4'S
+                                     39°18'N
+                                     3IP36'N
+                                                  71°28 'W
+                                                  78°30'W
+                                                  7ff38'W
+                                                  83°40'W
+                                                                  Providence, Rhode Island
+                                                                  Qui to, Ecuador
+                                                                  Bal ti 1110re , Maryland
+                                                                                                                    Puthoff
+                                                                                                                    Puthoff
+                                                                                                                              c
+                                                                                                                              c
+                                                                                                                              B
+                                                                                                                                      Harary
+                                                                                                                                      Harary
+                                                                                                                                      Harary
+                                                                                                                                                   -)>
+                 6 Apr 1981   0835   00° 19'N     32°35'E
+                                                                  Cumberland Gap, Kentucky-Tennessee-Virginia
+                                                                  Kampala, Uganda
+                                                                                                                    Puthoff
+                                                                                                                    Puthoff
+                                                                                                                              B
+                                                                                                                              B
+                                                                                                                                      Harary
+                                                                                                                                      Harary
+                                                                                                                                                   r-
+                 6 Apr 1981   0845   37°37 'N     79°33'W         Natural Bridge, Virginia                          Puthoff   B       Harary
+                 6 Apr 1981   0930   13°32'S      71°57'W         Cuzco, Peru                                       Puthoff   B       Swann
+                 6 Apr 1981   0936   28°59'N      13°40'W         Montana del Fuego, Lanzarote Canary Island        Puthoff   B       Swann
+                 6 Apr 1981   0945   51°29'N      oo"38'W         Windsor Castle, Windsor England                   Puthoff   B       Swann
+                 7 Apr 1981   0940   29°25 'N     98°30'W         San Antonio, Texas                                Puthoff   B       Harary
+                 8 Apr 1981   0836   2aol9'N     103° lO'W        Chapala Lake, Mexico                              Puthoff   B       Swann
+                 8 Apr 1981   0956   33°39'S      78° 58 'W       Robinson Crusoe Is., Juan Fernandez Island        Puthoff   B       Unknown
+                 8 Apr 1981   1116   51°51'N      01°21 •w        Blenheim Palace, Oxon England                     Puthoff   B       Swann
+                 8 Apr 1981   1119   6aooo·N     15z0 OO'W        Cook Inlet, Alaska                                Puthoff   B       Swann
+                 9 Apr 1981   0845   ~02'8        3~20'E          Mt. Kilimanjaro, Tanzania                         Puthoff   c
+                 9 Apr 1981   0923   38°22 'N    11ao21 'W        Canyonlands Park, Utah                            Puthoff   B                 SG1J
+
+
+
+
+                         Approved For Release 2000/08/07 CIA-RDP96-00788r001300270001-9
+-   Approved For ReleaseGemfDt:'tfJfM00788r001300270001-9
+
+
+         The third problem arises in a training evaluation environment.         The
+    target management data shown in Table 2 displays only a small portion of
+    the data that is available for each of the targets.       Each target is
+    classified as to the principal type of target with regard to large-scale
+    geographical features (e.g.; a body of water, an island, or a mountain).
+    For purposes of evaluation, it is necessary to know details of each of
+    these major features.   For example, one may want to determine how many
+    targets had "muddy streams" as the particular form of "water."       POWER+
+    was incapable of providing this capability.       Thus, only a coarse target
+    classification was possible.   A "tree-structured" data base is one of the
+    easiest solutions for this problem.       A properly designed tree structure
+    allows for easy modification and simple implementation of complex searches
+    such as the one described above.
+
+         It is not that tree-structured data-base systems do not exist,
+    Rather, they tend to be large (require large main-frame memories) and
+    require fast processors.   Typically, these data bases include a large
+    number of features that are not required in our application and unneces-
+    sarily burden the speed/memory requirement of the system.                          ~     -.J()Q
+                                                                                      w'l 1\c\e ont:
+         The deficiencies described here are not unique to POWER+.       Each
+                                                                                      n\~T "86\
+    commercially available DBMS will have similar problems with regard to                   rs
+                                                                                      "!:.ll t   T1:.'Se
+                                                                                      .., EEl,:)~  !
+    our application.   However, there are portions of our application that may
+    have reduced requirements and can be solved with simple data-base manage-
+    ment systems.
+
+
+
+
+                                          7
+
+
+                            CONFIDENTIAL
+    Approved For Release 2000/08/07 : CIA-RDP96-00788r001300270001-9
+     Approved For Releas~'(g)>Nf>fD<E~P)IfL00788r001300270001-9
+
+
+
+
+                                  IV   CONCLUSIONS
+
+
+          Depending upon the exact data-base design criteria, commercially
+     available DBMS may possibly be applied to RV data and target management
+     on a limited basis.   Such systems are available for a combined hardware/
+     software cost of approximately $5,000.       These systems have the added
+     advantage of being "desk-top" size and are single user so that the entire
+     system may be maintained within a   secu~e   environment.
+
+          If we consider the security requirement of the general GRILL FLAME
+     program and budget constraints,,we concluqe that:
+
+          •   Full data-base management of RV data is possible,      C1-   W+l'l 'PA"t ~ ~~\)
+              but must be developed in house.                               @ MOC.~ :f. pe:Tl./HR.
+                                                                            TO t>O 'f\.1\S
+          •   A complete DBMS must be self-contained, flexible,
+              and operate as a single-user on a micro-mini-computer.
+
+
+
+
+·"
+
+
+
+                                          8
+
+                            CONFIDENTIAL
+     Approved For Release 2000/08/07 : CIA-RDP96-00788r001300270001-9
+  Approved For Relea~      e<rf'Piq]) e:Nl¢A~-00788r001300270001-9
+
+
+
+                              V RECOMMENDATIONS
+
+
+      As a result of the demonstration applications, discussed in the body
+ of this report, and of a survey of available DBM systems, we recommend a
+ threefold approach to implemen~ computerized DBM of RV data, RV training,
+ and psychoenergetic intelligence information.
+
+     We recommend:
+
+      (1)   That a complete DBMS be purchased to facilitate               U.H4'4      DO~ t           we
+            training. This system would be exclusively used                                                •
+            for training target management and can be completely               zs.E)Jt>          ..)()€:   .s
+            maintained within the training program.
+                                                                                   \J..1C)\Lr-       10
+      (2)   That a micro-mini-computer-based DBM system be
+            developed that is tailored to the RV requirements                      "\ 1'-1
+            to provide optimal evaluation and management of
+            operational RV sessions.
+      (3)   That the requirements of such a system first be     <t-
+            defined to initiate development of a psycho-
+            energetic intelligence data-base system. These
+            requirements would then aid in identifying the
+            particular DBMS that is needed.
+
+
+
+
+                                                        C..t.AT':   nns couLD ~\Je
+                                                                      ~ '00\JE \S'f ~tJ
+                                                                      \ \Jl"Ei.\..tEn\ ~TE ~"iS
+                                                                       P\~~L.'i~\.       \O~'i D\1
+                                                                        WE ~C~
+                                                                        1\W\e ~tJD MOll~
+                                                                                                 >
+
+                                                                        .,,
+                                                                        "4-'\ll~l\ ~ ~D
+                                                                                             -        00
+
+
+
+
+                                     9
+
+                        CONFIDENTIAL
+Approved For Release 2000/08/07 : CIA-RDP96-00788r001300270001-9

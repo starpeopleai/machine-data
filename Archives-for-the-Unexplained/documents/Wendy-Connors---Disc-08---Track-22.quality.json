@@ -1,7 +1,7 @@
 {
-  "created_at": "2026-09-04T20:42:04Z",
-  "input_segments": 1046,
-  "kept_segments": 1046,
+  "created_at": "2026-12-09T06:40:08Z",
+  "input_segments": 1020,
+  "kept_segments": 998,
   "removed_repeated_filler_segments": 0,
   "long_gaps": [
     {
@@ -10,10 +10,123 @@
       "duration_ms": 26560
     },
     {
-      "start": 3222640,
-      "end": 3246560,
-      "duration_ms": 23920
+      "start": 3220340,
+      "end": 3259280,
+      "duration_ms": 38940
     }
   ],
-  "removed_repeated_filler": []
+  "removed_repeated_filler": [],
+  "removed_empty_segments": 22,
+  "empty_segments": [
+    {
+      "line_number": 92,
+      "start": 302060,
+      "end": 302060
+    },
+    {
+      "line_number": 93,
+      "start": 302060,
+      "end": 302060
+    },
+    {
+      "line_number": 94,
+      "start": 302060,
+      "end": 302060
+    },
+    {
+      "line_number": 95,
+      "start": 302060,
+      "end": 302060
+    },
+    {
+      "line_number": 96,
+      "start": 302060,
+      "end": 302060
+    },
+    {
+      "line_number": 97,
+      "start": 302060,
+      "end": 302060
+    },
+    {
+      "line_number": 98,
+      "start": 302060,
+      "end": 302060
+    },
+    {
+      "line_number": 99,
+      "start": 302060,
+      "end": 302060
+    },
+    {
+      "line_number": 715,
+      "start": 2349800,
+      "end": 2349800
+    },
+    {
+      "line_number": 716,
+      "start": 2349800,
+      "end": 2349800
+    },
+    {
+      "line_number": 717,
+      "start": 2349800,
+      "end": 2349800
+    },
+    {
+      "line_number": 718,
+      "start": 2349800,
+      "end": 2349800
+    },
+    {
+      "line_number": 719,
+      "start": 2349800,
+      "end": 2349800
+    },
+    {
+      "line_number": 720,
+      "start": 2349800,
+      "end": 2349800
+    },
+    {
+      "line_number": 721,
+      "start": 2349800,
+      "end": 2349800
+    },
+    {
+      "line_number": 722,
+      "start": 2349800,
+      "end": 2349800
+    },
+    {
+      "line_number": 723,
+      "start": 2349800,
+      "end": 2349800
+    },
+    {
+      "line_number": 724,
+      "start": 2349800,
+      "end": 2349800
+    },
+    {
+      "line_number": 725,
+      "start": 2349800,
+      "end": 2349800
+    },
+    {
+      "line_number": 726,
+      "start": 2349800,
+      "end": 2349800
+    },
+    {
+      "line_number": 727,
+      "start": 2349800,
+      "end": 2349800
+    },
+    {
+      "line_number": 728,
+      "start": 2349800,
+      "end": 2349800
+    }
+  ]
 }

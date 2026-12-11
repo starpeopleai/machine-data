@@ -1,7 +1,7 @@
 {
-  "created_at": "2026-09-05T14:01:30Z",
-  "input_segments": 611,
-  "kept_segments": 611,
+  "created_at": "2026-12-09T19:43:10Z",
+  "input_segments": 605,
+  "kept_segments": 574,
   "removed_repeated_filler_segments": 0,
   "long_gaps": [
     {
@@ -10,5 +10,163 @@
       "duration_ms": 26560
     }
   ],
-  "removed_repeated_filler": []
+  "removed_repeated_filler": [],
+  "removed_empty_segments": 31,
+  "empty_segments": [
+    {
+      "line_number": 8,
+      "start": 26860,
+      "end": 26860
+    },
+    {
+      "line_number": 15,
+      "start": 56840,
+      "end": 56840
+    },
+    {
+      "line_number": 16,
+      "start": 56840,
+      "end": 56840
+    },
+    {
+      "line_number": 17,
+      "start": 56840,
+      "end": 56840
+    },
+    {
+      "line_number": 18,
+      "start": 56840,
+      "end": 56840
+    },
+    {
+      "line_number": 19,
+      "start": 56840,
+      "end": 56840
+    },
+    {
+      "line_number": 20,
+      "start": 56840,
+      "end": 56840
+    },
+    {
+      "line_number": 21,
+      "start": 56840,
+      "end": 56840
+    },
+    {
+      "line_number": 22,
+      "start": 56840,
+      "end": 56840
+    },
+    {
+      "line_number": 23,
+      "start": 56840,
+      "end": 56840
+    },
+    {
+      "line_number": 24,
+      "start": 56840,
+      "end": 56840
+    },
+    {
+      "line_number": 25,
+      "start": 56840,
+      "end": 56840
+    },
+    {
+      "line_number": 26,
+      "start": 56840,
+      "end": 56840
+    },
+    {
+      "line_number": 27,
+      "start": 56840,
+      "end": 56840
+    },
+    {
+      "line_number": 28,
+      "start": 56840,
+      "end": 56840
+    },
+    {
+      "line_number": 46,
+      "start": 112180,
+      "end": 112180
+    },
+    {
+      "line_number": 47,
+      "start": 112180,
+      "end": 112180
+    },
+    {
+      "line_number": 48,
+      "start": 112180,
+      "end": 112180
+    },
+    {
+      "line_number": 49,
+      "start": 112180,
+      "end": 112180
+    },
+    {
+      "line_number": 50,
+      "start": 112180,
+      "end": 112180
+    },
+    {
+      "line_number": 51,
+      "start": 112180,
+      "end": 112180
+    },
+    {
+      "line_number": 52,
+      "start": 112180,
+      "end": 112180
+    },
+    {
+      "line_number": 53,
+      "start": 112180,
+      "end": 112180
+    },
+    {
+      "line_number": 263,
+      "start": 839240,
+      "end": 839240
+    },
+    {
+      "line_number": 265,
+      "start": 839540,
+      "end": 839540
+    },
+    {
+      "line_number": 266,
+      "start": 839540,
+      "end": 839540
+    },
+    {
+      "line_number": 267,
+      "start": 839540,
+      "end": 839540
+    },
+    {
+      "line_number": 268,
+      "start": 839540,
+      "end": 839540
+    },
+    {
+      "line_number": 269,
+      "start": 839540,
+      "end": 839540
+    },
+    {
+      "line_number": 270,
+      "start": 839540,
+      "end": 839540
+    },
+    {
+      "line_number": 271,
+      "start": 839540,
+      "end": 839540
+    }
+  ]
 }

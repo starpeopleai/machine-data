@@ -1,5 +1,11 @@
-{"schema": "ufo-files-archive-ocr/v1", "engine": "source-text-extraction/v4", "engine_mode": "plain-text", "source_file": "Archives-for-the-Unexplained/documents/2017-10-13---NASA-Johnson---Fidget-spinner-spinning-in-space-_82t9Tk9dUHs---transcript-automated-.txt", "source_sha256": "79056416a31fafa945e52478e2fca2565f67e5106183158644987219f700fd62", "source_bytes": 44, "source_mtime": 1790762738, "source_mtime_ns": 1790762738855413012, "source_ctime_ns": 1790762738935671419, "source_hash_basis": "archived-file", "created_utc": "2026-10-26T23:13:07.026567+00:00"}
+{"collection": "UFO Files Data Archive", "created_utc": "2026-12-10T10:25:28Z", "dpi": 600, "engine": "mac-m3-imagemagick-tesseract-vision-ocr", "engine_mode": "ocr", "lang": "eng", "pages": 2, "preprocessing": "imagemagick target 600dpi (oversized page boxes bounded to 40 megapixels and 9000 pixels per edge): plain gray/auto-orient plus deskew/normalize/contrast/threshold variants; scored Apple Vision OCR and tesseract psm candidates", "schema": "ufo-files-archive-ocr/v1", "source_bytes": 134520, "source_ctime_ns": 1796693549781268073, "source_file": "Archives-for-the-Unexplained/documents/2017-10-13---NASA-Johnson---Fidget-spinner-spinning-in-space-_82t9Tk9dUHs---transcript-automated-.pdf", "source_mtime_ns": 1796693548886700546, "source_rel": "Archives-for-the-Unexplained/documents/2017-10-13---NASA-Johnson---Fidget-spinner-spinning-in-space-_82t9Tk9dUHs---transcript-automated-.pdf", "source_sha256": "888127632a3cee74f1ef012f05344f41e4e4daffbaa32672b7c88823ecebf55d"}
 
-1
+===== PAGE 1 =====
+{"alpha_words": 0, "chars": 1, "method": "ocr", "note": "low-confidence/possibly image-only page", "page": 1, "variant": "plain-vision"}
+
+
+===== PAGE 2 =====
+{"alpha_words": 1, "chars": 39, "method": "ocr", "note": "low-confidence/possibly image-only page", "page": 2, "variant": "plain-psm3"}
+{
 00:00:00,140 --> 00:00:03,140
 uhyeah

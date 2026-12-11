@@ -1,7 +1,7 @@
 {
-  "created_at": "2026-09-25T14:33:25Z",
+  "created_at": "2026-12-09T16:59:47Z",
   "input_segments": 928,
-  "kept_segments": 928,
+  "kept_segments": 916,
   "removed_repeated_filler_segments": 0,
   "long_gaps": [
     {
@@ -10,5 +10,68 @@
       "duration_ms": 29440
     }
   ],
-  "removed_repeated_filler": []
+  "removed_repeated_filler": [],
+  "removed_empty_segments": 12,
+  "empty_segments": [
+    {
+      "line_number": 511,
+      "start": 1516820,
+      "end": 1516820
+    },
+    {
+      "line_number": 512,
+      "start": 1516820,
+      "end": 1516820
+    },
+    {
+      "line_number": 513,
+      "start": 1516820,
+      "end": 1516820
+    },
+    {
+      "line_number": 514,
+      "start": 1516820,
+      "end": 1516820
+    },
+    {
+      "line_number": 516,
+      "start": 1517000,
+      "end": 1517000
+    },
+    {
+      "line_number": 517,
+      "start": 1517020,
+      "end": 1517020
+    },
+    {
+      "line_number": 518,
+      "start": 1517340,
+      "end": 1517340
+    },
+    {
+      "line_number": 521,
+      "start": 1519120,
+      "end": 1519120
+    },
+    {
+      "line_number": 743,
+      "start": 2191160,
+      "end": 2191160
+    },
+    {
+      "line_number": 744,
+      "start": 2191160,
+      "end": 2191160
+    },
+    {
+      "line_number": 750,
+      "start": 2192160,
+      "end": 2192160
+    },
+    {
+      "line_number": 775,
+      "start": 2233940,
+      "end": 2233940
+    }
+  ]
 }

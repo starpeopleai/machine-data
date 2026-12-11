@@ -1,33 +1,23 @@
 {
-  "created_at": "2026-09-04T13:25:20Z",
-  "input_segments": 547,
-  "kept_segments": 547,
+  "created_at": "2026-12-10T06:35:03Z",
+  "input_segments": 537,
+  "kept_segments": 533,
   "removed_repeated_filler_segments": 0,
   "long_gaps": [
     {
-      "start": 127680,
+      "start": 127660,
       "end": 160640,
-      "duration_ms": 32960
+      "duration_ms": 32980
     },
     {
-      "start": 480300,
-      "end": 510300,
+      "start": 554340,
+      "end": 566540,
+      "duration_ms": 12200
+    },
+    {
+      "start": 655440,
+      "end": 685440,
       "duration_ms": 30000
-    },
-    {
-      "start": 655560,
-      "end": 685560,
-      "duration_ms": 30000
-    },
-    {
-      "start": 766700,
-      "end": 797700,
-      "duration_ms": 31000
-    },
-    {
-      "start": 826520,
-      "end": 837140,
-      "duration_ms": 10620
     },
     {
       "start": 1212520,
@@ -36,8 +26,13 @@
     },
     {
       "start": 1241840,
-      "end": 1273580,
-      "duration_ms": 31740
+      "end": 1273500,
+      "duration_ms": 31660
+    },
+    {
+      "start": 1688000,
+      "end": 1699160,
+      "duration_ms": 11160
     },
     {
       "start": 1759540,
@@ -50,11 +45,6 @@
       "duration_ms": 37540
     },
     {
-      "start": 1872980,
-      "end": 1885780,
-      "duration_ms": 12800
-    },
-    {
       "start": 2366480,
       "end": 2384600,
       "duration_ms": 18120
@@ -65,25 +55,48 @@
       "duration_ms": 30000
     },
     {
-      "start": 3072960,
-      "end": 3102960,
-      "duration_ms": 30000
+      "start": 3072860,
+      "end": 3106680,
+      "duration_ms": 33820
     },
     {
-      "start": 3185140,
-      "end": 3215360,
-      "duration_ms": 30220
-    },
-    {
-      "start": 3239080,
-      "end": 3251700,
-      "duration_ms": 12620
+      "start": 3223980,
+      "end": 3251740,
+      "duration_ms": 27760
     },
     {
       "start": 3254560,
       "end": 3308080,
       "duration_ms": 53520
+    },
+    {
+      "start": 3524280,
+      "end": 3534700,
+      "duration_ms": 10420
     }
   ],
-  "removed_repeated_filler": []
+  "removed_repeated_filler": [],
+  "removed_empty_segments": 4,
+  "empty_segments": [
+    {
+      "line_number": 362,
+      "start": 2396460,
+      "end": 2396460
+    },
+    {
+      "line_number": 363,
+      "start": 2396460,
+      "end": 2396460
+    },
+    {
+      "line_number": 364,
+      "start": 2396460,
+      "end": 2396460
+    },
+    {
+      "line_number": 365,
+      "start": 2396460,
+      "end": 2396460
+    }
+  ]
 }

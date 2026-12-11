@@ -1,8 +1,26 @@
 {
-  "created_at": "2026-09-24T13:30:11Z",
+  "created_at": "2026-12-09T03:20:24Z",
   "input_segments": 109,
-  "kept_segments": 109,
+  "kept_segments": 106,
   "removed_repeated_filler_segments": 0,
   "long_gaps": [],
-  "removed_repeated_filler": []
+  "removed_repeated_filler": [],
+  "removed_empty_segments": 3,
+  "empty_segments": [
+    {
+      "line_number": 22,
+      "start": 29980,
+      "end": 29980
+    },
+    {
+      "line_number": 23,
+      "start": 29980,
+      "end": 29980
+    },
+    {
+      "line_number": 24,
+      "start": 29980,
+      "end": 29980
+    }
+  ]
 }

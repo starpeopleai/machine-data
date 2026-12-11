@@ -1,19 +1,21 @@
 {
-  "created_at": "2026-09-06T02:56:55Z",
-  "input_segments": 16,
-  "kept_segments": 16,
+  "created_at": "2026-12-09T16:07:00Z",
+  "input_segments": 15,
+  "kept_segments": 15,
   "removed_repeated_filler_segments": 0,
   "long_gaps": [
     {
-      "start": 115600,
-      "end": 128080,
-      "duration_ms": 12480
+      "start": 115700,
+      "end": 128100,
+      "duration_ms": 12400
     },
     {
-      "start": 130040,
-      "end": 153220,
-      "duration_ms": 23180
+      "start": 130100,
+      "end": 155380,
+      "duration_ms": 25280
     }
   ],
-  "removed_repeated_filler": []
+  "removed_repeated_filler": [],
+  "removed_empty_segments": 0,
+  "empty_segments": []
 }

@@ -1,0 +1,3506 @@
+{"schema": "ufo-files-archive-ocr/v1", "engine": "source-text-extraction/v4", "engine_mode": "embedded-text", "source_file": "Archives-for-the-Unexplained/documents/2020-07-10---New-Thinking-Allowed-with-Jeffrey-Mishlove---Solving-the-Paradoxes-of-Quantum-Physics-with-Bernardo-Kastrup_12e4ko1SSCw---transcript-automated-.pdf", "source_sha256": "20aef2209793d206db4325b9ac5ae568381c20d1e3b9154984020a9318ad31d2", "source_bytes": 216573, "source_mtime": 1796701402, "source_mtime_ns": 1796701402396714959, "source_ctime_ns": 1796701404083773705, "source_hash_basis": "archived-file", "created_utc": "2026-12-08T05:56:20.235214+00:00"}
+
+1
+00:00:45,240 --> 00:00:18,070
+[Music]
+
+2
+00:00:47,460 --> 00:00:45,250
+new thinking allowed conversations on
+
+3
+00:00:49,460 --> 00:00:47,470
+the leading edge of knowledge and
+
+4
+00:00:55,920 --> 00:00:49,470
+discovery with a parapsychologist
+
+5
+00:00:59,010 --> 00:00:55,930
+jeffrey Mishlove hello and welcome I'm
+
+6
+00:01:03,500 --> 00:00:59,020
+Jeffrey Mishlove today we're going to
+
+7
+00:01:07,890 --> 00:01:03,510
+look at a path to resolving the
+
+8
+00:01:10,830 --> 00:01:07,900
+paradoxes of quantum physics my guest is
+
+9
+00:01:12,600 --> 00:01:10,840
+dr. Bernardo Kastrup who has often been
+
+10
+00:01:16,440 --> 00:01:12,610
+a guest on the new thinking aloud
+
+11
+00:01:19,260 --> 00:01:16,450
+channel he is a computer scientist and a
+
+12
+00:01:22,859 --> 00:01:19,270
+philosopher and he has Co published
+
+13
+00:01:25,980 --> 00:01:22,869
+articles with major figures in the field
+
+14
+00:01:28,460 --> 00:01:25,990
+of physics on quantum physics he is the
+
+15
+00:01:31,830 --> 00:01:28,470
+author of many books including
+
+16
+00:01:34,400 --> 00:01:31,840
+rationalist spirituality and exploration
+
+17
+00:01:38,609 --> 00:01:34,410
+of the meaning of life and existence
+
+18
+00:01:41,940 --> 00:01:38,619
+informed by logic and science meaning in
+
+19
+00:01:45,740 --> 00:01:41,950
+absurdity what bizarre phenomena can
+
+20
+00:01:49,530 --> 00:01:45,750
+tell us about the nature of reality
+
+21
+00:01:53,040 --> 00:01:49,540
+dreamed up reality diving into the mind
+
+22
+00:01:54,590 --> 00:01:53,050
+to uncover the astonishing hidden tale
+
+23
+00:01:57,899 --> 00:01:54,600
+of nature
+
+24
+00:02:01,080 --> 00:01:57,909
+why materialism is baloney
+
+25
+00:02:04,740 --> 00:02:01,090
+how true skeptics know there is no death
+26
+00:02:08,600 --> 00:02:04,750
+and fathom answers to life the universe
+
+27
+00:02:11,660 --> 00:02:08,610
+and everything brief Peaks beyond
+
+28
+00:02:15,180 --> 00:02:11,670
+critical essays on metaphysics
+
+29
+00:02:19,620 --> 00:02:15,190
+neuroscience freewill scepticism and
+
+30
+00:02:24,660 --> 00:02:19,630
+culture more than allegory on religious
+
+31
+00:02:27,449 --> 00:02:24,670
+myth truth and belief the idea of the
+
+32
+00:02:31,560 --> 00:02:27,459
+world a multidisciplinary argument for
+
+33
+00:02:34,370 --> 00:02:31,570
+the mental nature of reality and of
+
+34
+00:02:37,259 --> 00:02:34,380
+course decoding Schopenhauer's
+
+35
+00:02:39,479 --> 00:02:37,269
+metaphysics and its really upon that
+
+36
+00:02:43,530 --> 00:02:39,489
+book that our discussion shall be based
+
+37
+00:02:45,960 --> 00:02:43,540
+today this is an Internet interview and
+
+38
+00:02:49,680 --> 00:02:45,970
+now I'll switch over to the internet
+
+39
+00:02:51,450 --> 00:02:49,690
+video welcome Bernardo it's a pleasure
+
+40
+00:02:53,730 --> 00:02:51,460
+to see you once again
+
+41
+00:02:56,600 --> 00:02:53,740
+nice to see you again Jeff always a
+
+42
+00:03:00,300 --> 00:02:56,610
+pleasure it's very interesting that
+
+43
+00:03:03,060 --> 00:03:00,310
+you've written this elegant chapter in
+
+44
+00:03:05,550 --> 00:03:03,070
+your book on Schopenhauer about quantum
+
+45
+00:03:08,040 --> 00:03:05,560
+mechanics but I suppose it's important
+
+46
+00:03:10,380 --> 00:03:08,050
+to specify for the benefit of our
+
+47
+00:03:13,260 --> 00:03:10,390
+viewers you are credentialed as a
+
+48
+00:03:17,070 --> 00:03:13,270
+philosopher and a computer scientist not
+
+49
+00:03:19,830 --> 00:03:17,080
+a quantum physicist that's correct I
+
+50
+00:03:22,020 --> 00:03:19,840
+have worked in the physics environment
+51
+00:03:26,490 --> 00:03:22,030
+for years but I don't have a physics
+
+52
+00:03:29,550 --> 00:03:26,500
+degree and you've co-authored a at least
+
+53
+00:03:33,240 --> 00:03:29,560
+one paper if quantum physics with some
+
+54
+00:03:35,460 --> 00:03:33,250
+very esteemed physicists yes I know the
+
+55
+00:03:37,710 --> 00:03:35,470
+one you're referring to with Henry stop
+
+56
+00:03:40,320 --> 00:03:37,720
+and Menaka fathers on Scientific
+
+57
+00:03:42,450 --> 00:03:40,330
+American I did author a few others on
+
+58
+00:03:46,050 --> 00:03:42,460
+quantum mechanics as well I trust that
+
+59
+00:03:48,720 --> 00:03:46,060
+you know what you're talking about so we
+
+60
+00:03:51,240 --> 00:03:48,730
+can start digging into it and in really
+
+61
+00:03:54,690 --> 00:03:51,250
+in some detail and I think the issue
+
+62
+00:03:57,420 --> 00:03:54,700
+goes back to Einstein and the EPR
+
+63
+00:04:00,810 --> 00:03:57,430
+paradox in in which Einstein thought he
+
+64
+00:04:03,330 --> 00:04:00,820
+could refute quantum physics by pointing
+
+65
+00:04:05,300 --> 00:04:03,340
+out a strange effect that he said if
+
+66
+00:04:09,060 --> 00:04:05,310
+quantum physics is true that means
+
+67
+00:04:11,460 --> 00:04:09,070
+spooky action at a distance and since
+
+68
+00:04:13,260 --> 00:04:11,470
+spooky action at a distance would be
+
+69
+00:04:15,900 --> 00:04:13,270
+impossible to anybody with a
+
+70
+00:04:18,930 --> 00:04:15,910
+naturalistic perspective therefore
+
+71
+00:04:22,490 --> 00:04:18,940
+Einstein felt that quantum physics
+
+72
+00:04:26,340 --> 00:04:22,500
+wasn't really true right that's a famous
+
+73
+00:04:28,890 --> 00:04:26,350
+1935 paper first altered by Einstein a
+
+74
+00:04:33,020 --> 00:04:28,900
+couple of others as well and that he has
+
+75
+00:04:35,850 --> 00:04:33,030
+been proven wrong by a whole series of
+76
+00:04:39,030 --> 00:04:35,860
+experiments that I remember back when I
+
+77
+00:04:42,180 --> 00:04:39,040
+was a graduate student and at Berkeley
+
+78
+00:04:42,900 --> 00:04:42,190
+back in the 1970s physicists there john
+
+79
+00:04:45,810 --> 00:04:42,910
+clauser
+
+80
+00:04:49,290 --> 00:04:45,820
+did some of the the very first tests of
+
+81
+00:04:52,310 --> 00:04:49,300
+of what became more formalized from the
+
+82
+00:04:55,290 --> 00:04:52,320
+what was we call it the EPR paradox
+
+83
+00:05:01,080 --> 00:04:55,300
+einstein-rosen and Podolski paradox
+
+84
+00:05:03,690 --> 00:05:01,090
+became formalized by john bell he john
+
+85
+00:05:04,950 --> 00:05:03,700
+bell he basically because you see the
+
+86
+00:05:07,860 --> 00:05:04,960
+thing is
+
+87
+00:05:10,650 --> 00:05:07,870
+the EPR paradox is about two entangled
+
+88
+00:05:13,170 --> 00:05:10,660
+particles behaving in a way that cannot
+
+89
+00:05:16,310 --> 00:05:13,180
+be described independent of the other so
+
+90
+00:05:18,659 --> 00:05:16,320
+they behave as though they were still
+
+91
+00:05:23,370 --> 00:05:18,669
+intrinsically connected even though they
+
+92
+00:05:26,240 --> 00:05:23,380
+are measured at large distances and one
+
+93
+00:05:29,700 --> 00:05:26,250
+possibility would be to say that hey
+
+94
+00:05:32,249 --> 00:05:29,710
+they are behaving in an interrelated way
+
+95
+00:05:34,050 --> 00:05:32,259
+because they have some unknown property
+
+96
+00:05:36,510 --> 00:05:34,060
+that they share they share from the
+
+97
+00:05:38,610 --> 00:05:36,520
+moment of their creation which leads to
+
+98
+00:05:40,620 --> 00:05:38,620
+the to these correlations in their
+
+99
+00:05:42,540 --> 00:05:40,630
+respective behavior and it just appears
+
+100
+00:05:44,219 --> 00:05:42,550
+that they are still connected but they
+101
+00:05:47,189 --> 00:05:44,229
+are not they only have this hidden
+
+102
+00:05:50,610 --> 00:05:47,199
+shared property and John Bell what he
+
+103
+00:05:54,000 --> 00:05:50,620
+showed is that there are experiments you
+
+104
+00:05:56,640 --> 00:05:54,010
+can do to differentiate the predictions
+
+105
+00:05:58,560 --> 00:05:56,650
+of quantum mechanics from the
+
+106
+00:06:01,529 --> 00:05:58,570
+predictions as a theory based on this
+
+107
+00:06:03,810 --> 00:06:01,539
+shared local hidden property it would
+
+108
+00:06:06,240 --> 00:06:03,820
+make so you can make a distinction
+
+109
+00:06:07,830 --> 00:06:06,250
+between the two and this distinction has
+
+110
+00:06:09,900 --> 00:06:07,840
+been formalized by John Bell in that
+
+111
+00:06:12,029 --> 00:06:09,910
+theorem Bell's Theorem of bells
+
+112
+00:06:14,490 --> 00:06:12,039
+inequalities and they have been
+
+113
+00:06:17,040 --> 00:06:14,500
+experimentally shown to be the case in
+
+114
+00:06:19,650 --> 00:06:17,050
+other words you cannot explain the the
+
+115
+00:06:23,250 --> 00:06:19,660
+entanglement of particles in in quantum
+
+116
+00:06:26,939 --> 00:06:23,260
+mechanics on the basis either of what
+
+117
+00:06:29,189 --> 00:06:26,949
+you cannot make sense of that in the way
+
+118
+00:06:31,860 --> 00:06:29,199
+that Einstein thought we would need to
+
+119
+00:06:34,760 --> 00:06:31,870
+make sense of it by by hidden local
+
+120
+00:06:39,570 --> 00:06:34,770
+properties he didn't local variables I
+
+121
+00:06:41,790 --> 00:06:39,580
+remember back in 1975 when I published
+
+122
+00:06:44,070 --> 00:06:41,800
+my first book the roots of consciousness
+
+123
+00:06:44,909 --> 00:06:44,080
+I worked with the physicists then Jack
+
+124
+00:06:48,930 --> 00:06:44,919
+Sarfatti
+
+125
+00:06:51,210 --> 00:06:48,940
+who knew about Bell's Theorem and I
+126
+00:06:53,760 --> 00:06:51,220
+think my book was actually the first
+
+127
+00:06:57,000 --> 00:06:53,770
+popular exposition of how it might in
+
+128
+00:06:59,460 --> 00:06:57,010
+some way be related to parapsychology
+
+129
+00:07:02,370 --> 00:06:59,470
+and the thinking back in those days was
+
+130
+00:07:04,589 --> 00:07:02,380
+that that there was a signal that could
+
+131
+00:07:09,210 --> 00:07:04,599
+transfer faster than the speed of light
+
+132
+00:07:11,730 --> 00:07:09,220
+because of this strange entanglement now
+
+133
+00:07:13,680 --> 00:07:11,740
+I think most physicists today don't
+
+134
+00:07:16,050 --> 00:07:13,690
+accept that interpretation your
+
+135
+00:07:18,810 --> 00:07:16,060
+interpretation actually is much more
+
+136
+00:07:19,980 --> 00:07:18,820
+daring signal transmission fast
+
+137
+00:07:22,320 --> 00:07:19,990
+sir than the speed of light would
+
+138
+00:07:24,660 --> 00:07:22,330
+violate relativity which is where
+
+139
+00:07:27,360 --> 00:07:24,670
+Einstein was coming from so I don't
+
+140
+00:07:29,400 --> 00:07:27,370
+think that is taken very seriously today
+
+141
+00:07:31,800 --> 00:07:29,410
+as a hypothesis to make sense of quantum
+
+142
+00:07:33,150 --> 00:07:31,810
+entanglement or bells inequalities in
+
+143
+00:07:35,640 --> 00:07:33,160
+the mean time there are some more
+
+144
+00:07:39,810 --> 00:07:35,650
+inequalities published in 2003 by
+
+145
+00:07:42,210 --> 00:07:39,820
+another physicist it doesn't matter so
+
+146
+00:07:44,490 --> 00:07:42,220
+we are left with well there aren't many
+
+147
+00:07:48,000 --> 00:07:44,500
+options we are left with one is to say
+
+148
+00:07:50,580 --> 00:07:48,010
+the the entangled particles still share
+
+149
+00:07:52,680 --> 00:07:50,590
+a property but that property is not a
+
+150
+00:07:54,570 --> 00:07:52,690
+local it's not in the particles
+151
+00:07:58,380 --> 00:07:54,580
+themselves it's sort of smeared out
+
+152
+00:08:00,350 --> 00:07:58,390
+across space and time that's the
+
+153
+00:08:03,600 --> 00:08:00,360
+so-called Globo hidden variables
+
+154
+00:08:05,610 --> 00:08:03,610
+interpretations but there are new
+
+155
+00:08:09,750 --> 00:08:05,620
+inequalities proven and published in
+
+156
+00:08:12,950 --> 00:08:09,760
+2003 but proven mathematically legate's
+
+157
+00:08:16,350 --> 00:08:12,960
+inequalities by physicist Toni Leggett
+
+158
+00:08:19,950 --> 00:08:16,360
+and some of those inequalities unlike
+
+159
+00:08:23,160 --> 00:08:19,960
+bells made a distinction between what we
+
+160
+00:08:25,350 --> 00:08:23,170
+call realism and locality because bells
+
+161
+00:08:28,890 --> 00:08:25,360
+inequalities prove that the quantum
+
+162
+00:08:30,630 --> 00:08:28,900
+system violates either realism but the
+
+163
+00:08:33,360 --> 00:08:30,640
+particles exist in an in and of
+
+164
+00:08:36,780 --> 00:08:33,370
+themselves or violates the locality and
+
+165
+00:08:38,430 --> 00:08:36,790
+that the global interpretations would
+
+166
+00:08:40,170 --> 00:08:38,440
+say well they violate locality because
+
+167
+00:08:42,210 --> 00:08:40,180
+there is a global properties and it
+
+168
+00:08:43,890 --> 00:08:42,220
+smeared out across space and time but
+
+169
+00:08:46,230 --> 00:08:43,900
+legate's inequalities make a distinction
+
+170
+00:08:49,410 --> 00:08:46,240
+there are some inequalities by Toni
+
+171
+00:08:52,650 --> 00:08:49,420
+Leggett that that are only about realism
+
+172
+00:08:54,120 --> 00:08:52,660
+and those have been proven as well which
+
+173
+00:08:55,890 --> 00:08:54,130
+leads to the conclusion that you know
+
+174
+00:08:58,290 --> 00:08:55,900
+you cannot speak of the particles
+
+175
+00:09:00,780 --> 00:08:58,300
+existing in and of them themselves
+176
+00:09:02,700 --> 00:09:00,790
+before they are observed it it is the
+
+177
+00:09:04,640 --> 00:09:02,710
+act of observation that brings their
+
+178
+00:09:08,790 --> 00:09:04,650
+physical reality into being and
+
+179
+00:09:11,580 --> 00:09:08,800
+therefore my own their interpretation is
+
+180
+00:09:14,220 --> 00:09:11,590
+that before they are observed
+
+181
+00:09:17,400 --> 00:09:14,230
+they don't exist physically they exist
+
+182
+00:09:19,170 --> 00:09:17,410
+as a mental state a transpersonal mental
+
+183
+00:09:20,970 --> 00:09:19,180
+state out there which essentially
+
+184
+00:09:24,900 --> 00:09:20,980
+constitutes what we call the shared
+
+185
+00:09:28,830 --> 00:09:24,910
+world and it is by interacting with this
+
+186
+00:09:31,860 --> 00:09:28,840
+transpersonal mental context that we
+
+187
+00:09:32,920 --> 00:09:31,870
+bring physicality about on the screen of
+
+188
+00:09:36,610 --> 00:09:32,930
+our
+
+189
+00:09:38,680 --> 00:09:36,620
+so for me physicality can be reduced to
+
+190
+00:09:41,379 --> 00:09:38,690
+transpersonal mentality and I think
+
+191
+00:09:43,749 --> 00:09:41,389
+quantum physics has come to a point
+
+192
+00:09:46,920 --> 00:09:43,759
+where this conclusion is very very
+
+193
+00:09:49,180 --> 00:09:46,930
+nearly inevitable to anybody
+
+194
+00:09:49,930 --> 00:09:49,190
+contemplating the latest results without
+
+195
+00:09:55,870 --> 00:09:49,940
+prejudice
+
+196
+00:09:58,569 --> 00:09:55,880
+key phrase in your sentence there
+
+197
+00:10:02,050 --> 00:09:58,579
+because there's a very strong prejudice
+
+198
+00:10:07,389 --> 00:10:02,060
+among physicists towards materialistic
+
+199
+00:10:11,079 --> 00:10:07,399
+physical istic explanations I talked to
+
+200
+00:10:13,720 --> 00:10:11,089
+one scholar who said that the the many
+201
+00:10:16,120 --> 00:10:13,730
+worlds theory of you ever it is gaining
+
+202
+00:10:18,220 --> 00:10:16,130
+in popularity because people in the
+
+203
+00:10:20,680 --> 00:10:18,230
+physics community would rather not
+
+204
+00:10:24,939 --> 00:10:20,690
+acknowledge the significance of
+
+205
+00:10:28,150 --> 00:10:24,949
+consciousness unfortunately but that is
+
+206
+00:10:29,639 --> 00:10:28,160
+built into the culture of physics into
+
+207
+00:10:34,840 --> 00:10:29,649
+the history of physics the physics
+
+208
+00:10:37,090 --> 00:10:34,850
+started as a reaction to the religion to
+
+209
+00:10:42,160 --> 00:10:37,100
+the way religion had of making sense of
+
+210
+00:10:44,439 --> 00:10:42,170
+nature so it reacted to that and it has
+
+211
+00:10:46,300 --> 00:10:44,449
+it built into its DNA you know to go
+
+212
+00:10:49,720 --> 00:10:46,310
+away from the idea that there is a mind
+
+213
+00:10:53,290 --> 00:10:49,730
+underlying nature and instead thinking
+
+214
+00:10:55,269 --> 00:10:53,300
+of nature as a mechanism I think you
+
+215
+00:10:58,210 --> 00:10:55,279
+know as a reaction to the status quo
+
+216
+00:11:00,100 --> 00:10:58,220
+back in the 17th century this was
+
+217
+00:11:02,199 --> 00:11:00,110
+legitimate because when things are so
+
+218
+00:11:04,509 --> 00:11:02,209
+extreme you need to counter that by
+
+219
+00:11:06,610 --> 00:11:04,519
+playing on the other extreme but the
+
+220
+00:11:09,610 --> 00:11:06,620
+pendulum has now swung all the way to
+
+221
+00:11:14,819 --> 00:11:09,620
+the other side and and at the end of the
+
+222
+00:11:18,069 --> 00:11:14,829
+day you know experiment is the the final
+
+223
+00:11:20,970 --> 00:11:18,079
+criterion for for for truth in physics
+
+224
+00:11:24,759 --> 00:11:20,980
+and what the experiments are telling us
+
+225
+00:11:27,610 --> 00:11:24,769
+defy the autonomous objective existence
+226
+00:11:30,990 --> 00:11:27,620
+of physicality and then some people
+
+227
+00:11:33,850 --> 00:11:31,000
+prefer to think of nature as a
+
+228
+00:11:35,769 --> 00:11:33,860
+mushrooming infinity of parallel
+
+229
+00:11:38,199 --> 00:11:35,779
+universes for which there is not a
+
+230
+00:11:40,660 --> 00:11:38,209
+smidgen of empirical evidence they
+
+231
+00:11:43,079 --> 00:11:40,670
+prefer that than to think that a
+
+232
+00:11:45,850 --> 00:11:43,089
+ontological category we know to exist
+
+233
+00:11:46,510 --> 00:11:45,860
+mentality because we have it between you
+
+234
+00:11:49,000 --> 00:11:46,520
+to think
+
+235
+00:11:51,010 --> 00:11:49,010
+of this category as existing beyond the
+
+236
+00:11:53,410 --> 00:11:51,020
+boundaries of living beings in the form
+
+237
+00:11:56,320 --> 00:11:53,420
+of a still very naturalistic but
+
+238
+00:11:59,380 --> 00:11:56,330
+transpersonal mental context surrounding
+
+239
+00:12:01,990 --> 00:11:59,390
+us for some reason although these two
+
+240
+00:12:03,960 --> 00:12:02,000
+hypotheses are hardly comparable in
+
+241
+00:12:06,250 --> 00:12:03,970
+plausibility you know to think of
+
+242
+00:12:08,680 --> 00:12:06,260
+infinities being created at every
+
+243
+00:12:12,430 --> 00:12:08,690
+infinitesimal moment of time infinities
+
+244
+00:12:13,570 --> 00:12:12,440
+of new multiverses new universes and on
+
+245
+00:12:16,120 --> 00:12:13,580
+the one hand and on the other hand
+
+246
+00:12:19,540 --> 00:12:16,130
+imagining a transpersonal mind they
+
+247
+00:12:22,930 --> 00:12:19,550
+think the infinity of of universes is
+
+248
+00:12:25,420 --> 00:12:22,940
+more plausible and that's if anything is
+
+249
+00:12:28,660 --> 00:12:25,430
+a cultural artifact that is one right
+
+250
+00:12:31,720 --> 00:12:28,670
+there well you refer to a series of
+251
+00:12:34,990 --> 00:12:31,730
+experiments that are attempting to kind
+
+252
+00:12:37,150 --> 00:12:35,000
+of pin this down and I remember John
+
+253
+00:12:40,530 --> 00:12:37,160
+clauser at Berkeley did some of the very
+
+254
+00:12:45,160 --> 00:12:40,540
+earliest tests of Bell's Theorem in the
+
+255
+00:12:49,600 --> 00:12:45,170
+1970s used to hang out with him in those
+
+256
+00:12:51,460 --> 00:12:49,610
+days but these tests are continuing and
+
+257
+00:12:53,950 --> 00:12:51,470
+I'm under the impression that there's
+
+258
+00:12:58,360 --> 00:12:53,960
+still physicists who believe we could
+
+259
+00:13:01,680 --> 00:12:58,370
+use their we'll find a way to use bells
+
+260
+00:13:03,880 --> 00:13:01,690
+inequality to actually transmit signals
+
+261
+00:13:07,540 --> 00:13:03,890
+faster than the speed of light they
+
+262
+00:13:10,300 --> 00:13:07,550
+haven't given up on that that that is a
+
+263
+00:13:12,160 --> 00:13:10,310
+theoretical impossibility there is a
+
+264
+00:13:14,830 --> 00:13:12,170
+theorem in quantum information theory
+
+265
+00:13:18,250 --> 00:13:14,840
+there no communication theorem which
+
+266
+00:13:21,070 --> 00:13:18,260
+shows without any shadow of a doubt
+
+267
+00:13:22,510 --> 00:13:21,080
+theoretically and the theory has been
+
+268
+00:13:25,420 --> 00:13:22,520
+confirmed in many other different ways
+
+269
+00:13:28,150 --> 00:13:25,430
+that you cannot use quantum entanglement
+
+270
+00:13:29,950 --> 00:13:28,160
+to transfer information you only know
+
+271
+00:13:32,860 --> 00:13:29,960
+that the measurements made in different
+
+272
+00:13:35,350 --> 00:13:32,870
+points of the universe correlate once an
+
+273
+00:13:37,330 --> 00:13:35,360
+observer brings them together but they
+
+274
+00:13:39,820 --> 00:13:37,340
+cannot be used transmit information
+
+275
+00:13:43,720 --> 00:13:39,830
+faster than the speed of light it is not
+276
+00:13:48,340 --> 00:13:43,730
+possible since I know you have a book
+
+277
+00:13:50,320 --> 00:13:48,350
+that will be coming out next year on the
+
+278
+00:13:53,290 --> 00:13:50,330
+metaphysics of Carl Jung who wrote
+
+279
+00:13:55,450 --> 00:13:53,300
+extensively about synchronicity let me
+
+280
+00:13:58,450 --> 00:13:55,460
+bounce this off of you I did speak with
+
+281
+00:13:59,929 --> 00:13:58,460
+a physicist and parapsychologists from
+
+282
+00:14:05,749 --> 00:13:59,939
+Germany Walter Fong
+
+283
+00:14:07,759 --> 00:14:05,759
+Lookadoo who maintains that this quantum
+
+284
+00:14:11,139 --> 00:14:07,769
+entanglement actually is quite
+
+285
+00:14:14,809 --> 00:14:11,149
+compatible with Yogi and synchronicity I
+
+286
+00:14:17,179 --> 00:14:14,819
+agree it is but that does not mean that
+
+287
+00:14:18,949 --> 00:14:17,189
+you can transmit information faster than
+
+288
+00:14:22,069 --> 00:14:18,959
+the speed of light and the reason is
+
+289
+00:14:24,469 --> 00:14:22,079
+look if bob is doing a measurement on
+
+290
+00:14:26,119 --> 00:14:24,479
+one side of the universe and my analysis
+
+291
+00:14:28,309 --> 00:14:26,129
+is doing a measurement on the other side
+
+292
+00:14:30,819 --> 00:14:28,319
+of the universe and the measurements are
+
+293
+00:14:33,349 --> 00:14:30,829
+entangled you could you could suspect
+
+294
+00:14:35,509 --> 00:14:33,359
+you could at least think that they could
+
+295
+00:14:37,369 --> 00:14:35,519
+use this entanglement to transmit
+
+296
+00:14:38,869 --> 00:14:37,379
+information to one another faster than
+
+297
+00:14:40,489 --> 00:14:38,879
+the speed of light because their
+
+298
+00:14:42,739 --> 00:14:40,499
+measurements are correlated so it could
+
+299
+00:14:44,689 --> 00:14:42,749
+use this correlation but actually you
+
+300
+00:14:47,629 --> 00:14:44,699
+can't because you only know that they
+301
+00:14:49,719 --> 00:14:47,639
+are correlated once Alice and Bob come
+
+302
+00:14:52,069 --> 00:14:49,729
+together and they have to come together
+
+303
+00:14:53,719 --> 00:14:52,079
+according to the limits of the speed of
+
+304
+00:14:56,569 --> 00:14:53,729
+light you know they have to walk towards
+
+305
+00:14:58,699 --> 00:14:56,579
+one another take a bus whatever and then
+
+306
+00:15:00,499 --> 00:14:58,709
+they can compare notes and only then do
+
+307
+00:15:03,289 --> 00:15:00,509
+they see that what they measured was
+
+308
+00:15:04,849 --> 00:15:03,299
+highly correlated that Alice's
+
+309
+00:15:07,279 --> 00:15:04,859
+measurements were highly correlated with
+
+310
+00:15:09,589 --> 00:15:07,289
+Bob's measurements before they come
+
+311
+00:15:11,569 --> 00:15:09,599
+together they only see their own
+
+312
+00:15:14,299 --> 00:15:11,579
+measurements and their own measurements
+
+313
+00:15:17,149 --> 00:15:14,309
+are random it taken in and of themselves
+
+314
+00:15:19,549 --> 00:15:17,159
+the measurements obey the criteria for
+
+315
+00:15:21,259 --> 00:15:19,559
+randomness so they cannot transmit
+
+316
+00:15:22,999 --> 00:15:21,269
+information to an another faster than
+
+317
+00:15:24,799 --> 00:15:23,009
+the speed of light because the
+
+318
+00:15:27,069 --> 00:15:24,809
+phenomenon in question is only real is
+
+319
+00:15:30,199 --> 00:15:27,079
+only notes about once they come together
+
+320
+00:15:31,460 --> 00:15:30,209
+but but synchronicity Gephart
+
+321
+00:15:33,259 --> 00:15:31,470
+synchronicity is a different thing
+
+322
+00:15:35,239 --> 00:15:33,269
+synchronicity is not saying that we can
+
+323
+00:15:37,029 --> 00:15:35,249
+transmit information faster than the
+
+324
+00:15:41,229 --> 00:15:37,039
+speed of light it's only saying that
+
+325
+00:15:43,719 --> 00:15:41,239
+events that do not obey local causal
+326
+00:15:46,429 --> 00:15:43,729
+relationship in other words events that
+
+327
+00:15:49,609 --> 00:15:46,439
+happen without a causal link between
+
+328
+00:15:52,389 --> 00:15:49,619
+them that they can still be correlated
+
+329
+00:15:55,609 --> 00:15:52,399
+despite the absence of this causal link
+
+330
+00:15:58,039 --> 00:15:55,619
+and for those events we would normally
+
+331
+00:15:59,809 --> 00:15:58,049
+use the word coincidence things that
+
+332
+00:16:01,969 --> 00:15:59,819
+happen together but are not causally
+
+333
+00:16:06,349 --> 00:16:01,979
+related you say well it's a co incidence
+
+334
+00:16:08,629 --> 00:16:06,359
+of two events and what you said is these
+
+335
+00:16:13,280 --> 00:16:08,639
+coincidences are meaningful in other
+
+336
+00:16:15,590 --> 00:16:13,290
+words they are not random they review
+
+337
+00:16:18,680 --> 00:16:15,600
+patterns of correlation in the physical
+
+338
+00:16:20,780 --> 00:16:18,690
+world and that is entirely consistent
+
+339
+00:16:22,850 --> 00:16:20,790
+with entanglement but without the need
+
+340
+00:16:25,519 --> 00:16:22,860
+for faster-than-light information
+
+341
+00:16:28,550 --> 00:16:25,529
+transfer one of the points I think
+
+342
+00:16:31,699 --> 00:16:28,560
+you're making if two particles are
+
+343
+00:16:34,249 --> 00:16:31,709
+correlated at the opposite end of the
+
+344
+00:16:37,430 --> 00:16:34,259
+universe theoretically speaking it
+
+345
+00:16:41,809 --> 00:16:37,440
+suggests that in a very real sense the
+
+346
+00:16:44,930 --> 00:16:41,819
+universe is an undivided whole yes yes
+
+347
+00:16:47,780 --> 00:16:44,940
+then that is largely acknowledged and I
+
+348
+00:16:51,170 --> 00:16:47,790
+think that you know if everything
+
+349
+00:16:53,269 --> 00:16:51,180
+ultimately is a quantum system then no
+
+350
+00:16:55,519 --> 00:16:53,279
+single part of the universe can be
+351
+00:16:57,710 --> 00:16:55,529
+described independently of the rest of
+
+352
+00:17:01,040 --> 00:16:57,720
+the universe it ultimately the universe
+
+353
+00:17:05,929 --> 00:17:01,050
+must be an entangled hole and what we
+
+354
+00:17:09,079 --> 00:17:05,939
+consider to be local causality like if
+
+355
+00:17:10,610 --> 00:17:09,089
+if I hit a ball and a snooker table and
+
+356
+00:17:12,260 --> 00:17:10,620
+the ball hits another ball you know
+
+357
+00:17:14,960 --> 00:17:12,270
+there is a chain of local calls and
+
+358
+00:17:17,240 --> 00:17:14,970
+interactions there that is an emergent
+
+359
+00:17:20,740 --> 00:17:17,250
+phenomenon it is there is an appearance
+
+360
+00:17:23,480 --> 00:17:20,750
+appearance of a deeper reality of
+
+361
+00:17:26,020 --> 00:17:23,490
+entanglement and how exactly that
+
+362
+00:17:28,460 --> 00:17:26,030
+appearance emerges from the quantum
+
+363
+00:17:31,280 --> 00:17:28,470
+substrate that ultimately is the only
+
+364
+00:17:32,480 --> 00:17:31,290
+real reality it is an open question and
+
+365
+00:17:35,270 --> 00:17:32,490
+we do not know yet
+
+366
+00:17:38,270 --> 00:17:35,280
+I've had people explain it this way to
+
+367
+00:17:40,820 --> 00:17:38,280
+me that if you look at the universe at a
+
+368
+00:17:43,700 --> 00:17:40,830
+quantum level like take an atom an atom
+
+369
+00:17:45,919 --> 00:17:43,710
+is mostly vacuum that like the solar
+
+370
+00:17:48,649 --> 00:17:45,929
+system itself the particles within the
+
+371
+00:17:50,810 --> 00:17:48,659
+atom are very very far apart it's
+
+372
+00:17:54,409 --> 00:17:50,820
+practically all vacuum and yet in our
+
+373
+00:17:58,130 --> 00:17:54,419
+macro world things seem solid but that's
+
+374
+00:18:01,850 --> 00:17:58,140
+really an artifact of our perceptual
+
+375
+00:18:06,010 --> 00:18:01,860
+apparatus absolutely in our notion of
+376
+00:18:10,010 --> 00:18:06,020
+solidity of concreteness these are all
+
+377
+00:18:12,860 --> 00:18:10,020
+artifacts of our perceptual apparatus we
+
+378
+00:18:15,500 --> 00:18:12,870
+do not know what governs this transition
+
+379
+00:18:19,130 --> 00:18:15,510
+from quantum reality to classical
+
+380
+00:18:20,990 --> 00:18:19,140
+appearance but we do know with a very
+
+381
+00:18:22,520 --> 00:18:21,000
+high degree of confidence that
+
+382
+00:18:25,039 --> 00:18:22,530
+regardless of how this transition
+
+383
+00:18:26,610 --> 00:18:25,049
+happens at bottom realities quantum and
+
+384
+00:18:29,100 --> 00:18:26,620
+therefore
+
+385
+00:18:33,060 --> 00:18:29,110
+it is there is unit at the bottom of
+
+386
+00:18:35,070 --> 00:18:33,070
+reality now we've talked briefly in our
+
+387
+00:18:38,610 --> 00:18:35,080
+previous interview on Schopenhauer's
+
+388
+00:18:41,840 --> 00:18:38,620
+metaphysics about how the findings of
+
+389
+00:18:45,120 --> 00:18:41,850
+quantum mechanics which have been earned
+
+390
+00:18:47,760 --> 00:18:45,130
+through very careful experiments over a
+
+391
+00:18:49,860 --> 00:18:47,770
+hundred years now are really quite
+
+392
+00:18:53,360 --> 00:18:49,870
+consistent with the metaphysical
+
+393
+00:18:57,600 --> 00:18:53,370
+insights that Schopenhauer arrived at
+
+394
+00:19:00,000 --> 00:18:57,610
+what nearly 200 years ago yeah yeah
+
+395
+00:19:04,260 --> 00:19:00,010
+little over a little over 200 years now
+
+396
+00:19:05,640 --> 00:19:04,270
+210 years I would say I would put it in
+
+397
+00:19:09,150 --> 00:19:05,650
+a slightly different I would say
+
+398
+00:19:11,610 --> 00:19:09,160
+Schopenhauer's insights could have could
+
+399
+00:19:13,799 --> 00:19:11,620
+I can still make sense of the apparent
+
+400
+00:19:16,080 --> 00:19:13,809
+paradoxes of quantum mechanics and if we
+401
+00:19:18,030 --> 00:19:16,090
+had heeded those insights earlier we
+
+402
+00:19:20,790 --> 00:19:18,040
+wouldn't be talking about paradoxes of
+
+403
+00:19:24,180 --> 00:19:20,800
+quantum mechanics today and the reason
+
+404
+00:19:27,740 --> 00:19:24,190
+being that the paradoxes arise from this
+
+405
+00:19:31,470 --> 00:19:27,750
+assumption that all reality is physical
+
+406
+00:19:34,700 --> 00:19:31,480
+but if you look at what physics is
+
+407
+00:19:39,210 --> 00:19:34,710
+physics is the science of perception it
+
+408
+00:19:40,740 --> 00:19:39,220
+models and predict the behavior of what
+
+409
+00:19:43,560 --> 00:19:40,750
+is on the screen of perception the
+
+410
+00:19:45,390 --> 00:19:43,570
+things you can see is mel touch physics
+
+411
+00:19:47,070 --> 00:19:45,400
+doesn't predict your next feeling
+
+412
+00:19:49,890 --> 00:19:47,080
+physics doesn't predict your next
+
+413
+00:19:52,260 --> 00:19:49,900
+thoughts it predicts how things will
+
+414
+00:19:55,770 --> 00:19:52,270
+appear to perception and then we
+
+415
+00:19:57,540 --> 00:19:55,780
+discovered that it is very handy to to
+
+416
+00:19:59,400 --> 00:19:57,550
+model these perceptions according to
+
+417
+00:20:01,350 --> 00:19:59,410
+mathematical equations it allows us to
+
+418
+00:20:04,290 --> 00:20:01,360
+make predictions and develop technology
+
+419
+00:20:08,340 --> 00:20:04,300
+and then ultimately we replace that
+
+420
+00:20:10,919 --> 00:20:08,350
+which is described perceptions with the
+
+421
+00:20:12,299 --> 00:20:10,929
+description we say that perceptions are
+
+422
+00:20:14,190 --> 00:20:12,309
+epiphenomenon the qualities of
+
+423
+00:20:16,200 --> 00:20:14,200
+experience are created by the brain and
+
+424
+00:20:18,419 --> 00:20:16,210
+what is out there is purely quantitative
+
+425
+00:20:21,210 --> 00:20:18,429
+its mass charge momentum geometrical
+426
+00:20:23,100 --> 00:20:21,220
+relationships so we replace the original
+
+427
+00:20:27,570 --> 00:20:23,110
+thing the qualities of the world around
+
+428
+00:20:29,490 --> 00:20:27,580
+us with a description and then because
+
+429
+00:20:32,150 --> 00:20:29,500
+of the experiments with quantum
+
+430
+00:20:35,970 --> 00:20:32,160
+mechanics and entanglement and all that
+
+431
+00:20:38,730 --> 00:20:35,980
+we fall into contradiction if the world
+
+432
+00:20:40,350 --> 00:20:38,740
+really were only that description if
+
+433
+00:20:42,270 --> 00:20:40,360
+there were if there were nothing
+
+434
+00:20:44,220 --> 00:20:42,280
+more to be said about the world other
+
+435
+00:20:48,299 --> 00:20:44,230
+than what is captured in physical
+
+436
+00:20:50,370 --> 00:20:48,309
+descriptions we face contradictions we
+
+437
+00:20:52,460 --> 00:20:50,380
+face dilemmas for instance quantum
+
+438
+00:20:54,600 --> 00:20:52,470
+mechanics tells us that there is no
+
+439
+00:20:55,350 --> 00:20:54,610
+physicality out there until a
+
+440
+00:21:01,560 --> 00:20:55,360
+measurement
+
+441
+00:21:04,230 --> 00:21:01,570
+performed by something physical but if
+
+442
+00:21:06,270 --> 00:21:04,240
+that's something physical doesn't exist
+
+443
+00:21:07,860 --> 00:21:06,280
+until it's measured and then there is
+
+444
+00:21:12,030 --> 00:21:07,870
+nothing to measure it and there should
+
+445
+00:21:14,490 --> 00:21:12,040
+be nothing I mean we go nuts because of
+
+446
+00:21:16,680 --> 00:21:14,500
+this underlying assumption that only the
+
+447
+00:21:19,230 --> 00:21:16,690
+physical exists and what Schopenhauer
+
+448
+00:21:20,280 --> 00:21:19,240
+told us was that you know the physical
+
+449
+00:21:22,950 --> 00:21:20,290
+is what Schopenhauer calls
+
+450
+00:21:25,950 --> 00:21:22,960
+representation it's how things appear on
+451
+00:21:27,990 --> 00:21:25,960
+the screen of perception but behind the
+
+452
+00:21:30,270 --> 00:21:28,000
+representations underlying the
+
+453
+00:21:33,510 --> 00:21:30,280
+representations as the essence that
+
+454
+00:21:36,270 --> 00:21:33,520
+leads to representations there is the
+
+455
+00:21:38,340 --> 00:21:36,280
+wheel and the wheel is not something on
+
+456
+00:21:41,010 --> 00:21:38,350
+the screen of perception on it's defined
+
+457
+00:21:43,799 --> 00:21:41,020
+as that which is not perception it is
+
+458
+00:21:47,100 --> 00:21:43,809
+defined as endogenous mental states like
+
+459
+00:21:49,560 --> 00:21:47,110
+desire fear comfort discomfort so for
+
+460
+00:21:52,950 --> 00:21:49,570
+Schopenhauer nature ultimately is real
+
+461
+00:21:55,320 --> 00:21:52,960
+and and representation or perception is
+
+462
+00:21:57,480 --> 00:21:55,330
+just how the wheel appears to
+
+463
+00:21:59,490 --> 00:21:57,490
+observation now if you bring that into
+
+464
+00:22:04,080 --> 00:21:59,500
+quantum mechanics the paradoxes
+
+465
+00:22:06,060 --> 00:22:04,090
+disappear representations are an outcome
+
+466
+00:22:08,430 --> 00:22:06,070
+of measurement in other words the
+
+467
+00:22:10,770 --> 00:22:08,440
+physicality is an outcome of measurement
+
+468
+00:22:12,960 --> 00:22:10,780
+but before measurement is done there is
+
+469
+00:22:15,180 --> 00:22:12,970
+still something which is not physical
+
+470
+00:22:19,409 --> 00:22:15,190
+these are endogenous transpersonal
+
+471
+00:22:22,140 --> 00:22:19,419
+mental states and upon observation these
+
+472
+00:22:24,169 --> 00:22:22,150
+transpersonal mental states present
+
+473
+00:22:26,970 --> 00:22:24,179
+themselves to us in the form of
+
+474
+00:22:29,850 --> 00:22:26,980
+measurable physical things displayed on
+
+475
+00:22:31,560 --> 00:22:29,860
+the screen of perception that is the the
+476
+00:22:34,049 --> 00:22:31,570
+key thing about Schopenhauer's
+
+477
+00:22:36,360 --> 00:22:34,059
+philosophy that would you know make
+
+478
+00:22:38,100 --> 00:22:36,370
+sense of all the reigning confusion
+
+479
+00:22:40,919 --> 00:22:38,110
+about quantum mechanics what you're
+
+480
+00:22:43,740 --> 00:22:40,929
+saying is that the the science that we
+
+481
+00:22:47,580 --> 00:22:43,750
+call physics is really a science of
+
+482
+00:22:50,190 --> 00:22:47,590
+consciousness it's a science of a
+
+483
+00:22:53,379 --> 00:22:50,200
+particular type of contents of
+
+484
+00:22:55,479 --> 00:22:53,389
+consciousness namely perception
+
+485
+00:22:58,389 --> 00:22:55,489
+but perception are not the only things
+
+486
+00:23:01,329 --> 00:22:58,399
+we experience I mean I can close my eyes
+
+487
+00:23:03,759 --> 00:23:01,339
+or go into a perfect ideal sensory
+
+488
+00:23:05,739 --> 00:23:03,769
+deprivation chamber and then I would see
+
+489
+00:23:08,229 --> 00:23:05,749
+nothing here see nothing hear nothing
+
+490
+00:23:11,529 --> 00:23:08,239
+smell nothing sense nothing through my
+
+491
+00:23:14,049 --> 00:23:11,539
+skin but I will still experience I was
+
+492
+00:23:16,199 --> 00:23:14,059
+to experience my my neurosis my thoughts
+
+493
+00:23:19,539 --> 00:23:16,209
+my desires
+
+494
+00:23:22,769 --> 00:23:19,549
+there are endogenous experiential states
+
+495
+00:23:26,019 --> 00:23:22,779
+that are not perceptual in formal
+
+496
+00:23:28,209 --> 00:23:26,029
+philosophy terminology would say there
+
+497
+00:23:30,009 --> 00:23:28,219
+are experiential states that have no
+
+498
+00:23:32,560 --> 00:23:30,019
+intentional content that have no
+
+499
+00:23:35,310 --> 00:23:32,570
+aboutness they are not about something
+
+500
+00:23:37,779 --> 00:23:35,320
+out there they are pure inner states
+501
+00:23:40,089 --> 00:23:37,789
+that are experienced from a first-person
+
+502
+00:23:42,789 --> 00:23:40,099
+perspective and have no correlate in a
+
+503
+00:23:44,529 --> 00:23:42,799
+2nd person perspective and for
+
+504
+00:23:47,889 --> 00:23:44,539
+Schopenhauer these endogenous States
+
+505
+00:23:50,079 --> 00:23:47,899
+were real and if you were to observe the
+
+506
+00:23:52,779 --> 00:23:50,089
+wheel from a certain point of view then
+
+507
+00:23:55,959 --> 00:23:52,789
+the wheel would present itself to you as
+
+508
+00:23:56,499 --> 00:23:55,969
+perception or as representation as he
+
+509
+00:23:58,479 --> 00:23:56,509
+called it
+
+510
+00:24:00,359 --> 00:23:58,489
+so in Schopenhauer's terminology we
+
+511
+00:24:03,759 --> 00:24:00,369
+could say physics is the science of
+
+512
+00:24:06,279 --> 00:24:03,769
+representation and the moment it exists
+
+513
+00:24:08,919 --> 00:24:06,289
+that representations are all there is it
+
+514
+00:24:11,699 --> 00:24:08,929
+falls into contradiction because physics
+
+515
+00:24:13,719 --> 00:24:11,709
+itself is telling you that there are no
+
+516
+00:24:16,209 --> 00:24:13,729
+representations before measurement or
+
+517
+00:24:17,709 --> 00:24:16,219
+observation and then the contradiction
+
+518
+00:24:19,359 --> 00:24:17,719
+is well but there is nothing else so
+
+519
+00:24:21,940 --> 00:24:19,369
+yeah that's the problem and Schopenhauer
+
+520
+00:24:24,129 --> 00:24:21,950
+will just say no there is the wheel that
+
+521
+00:24:26,289 --> 00:24:24,139
+underlies every representation before
+
+522
+00:24:28,239 --> 00:24:26,299
+measurement there is only the wheel it's
+
+523
+00:24:30,219 --> 00:24:28,249
+not appearing to you in any way because
+
+524
+00:24:32,279 --> 00:24:30,229
+he didn't look at it once you look at it
+
+525
+00:24:35,049 --> 00:24:32,289
+then the wheel presents itself as
+526
+00:24:37,629 --> 00:24:35,059
+physicality as perception representation
+
+527
+00:24:40,389 --> 00:24:37,639
+whatever term I suppose in theological
+
+528
+00:24:43,299 --> 00:24:40,399
+terms the the will might be associated
+
+529
+00:24:45,369 --> 00:24:43,309
+with creation itself he could have
+
+530
+00:24:49,449 --> 00:24:45,379
+called it endogenous experiential state
+
+531
+00:24:53,049 --> 00:24:49,459
+a much more neutral term but he chose
+
+532
+00:24:55,810 --> 00:24:53,059
+the word will and he chose it for two
+
+533
+00:24:58,619 --> 00:24:55,820
+reasons I believe and I argue that in
+
+534
+00:25:01,599 --> 00:24:58,629
+the book these are not just abstract
+
+535
+00:25:04,359 --> 00:25:01,609
+experiential states these states entail
+
+536
+00:25:07,240 --> 00:25:04,369
+volition volition in the sense of desire
+
+537
+00:25:08,920 --> 00:25:07,250
+or fear and it's equally volitional when
+
+538
+00:25:11,020 --> 00:25:08,930
+you reject something when if you I don't
+
+539
+00:25:13,420 --> 00:25:11,030
+want that that's volitional as well
+
+540
+00:25:16,090 --> 00:25:13,430
+negative religion so Schopenhauer
+
+541
+00:25:18,940 --> 00:25:16,100
+thought that our endogenous states or
+
+542
+00:25:21,280 --> 00:25:18,950
+the world's endogenous inner states were
+
+543
+00:25:23,770 --> 00:25:21,290
+volitional in nature and and he said
+
+544
+00:25:26,160 --> 00:25:23,780
+that because through this he could
+
+545
+00:25:29,110 --> 00:25:26,170
+explain why things happen at all if
+
+546
+00:25:32,080 --> 00:25:29,120
+everything in essence from from from the
+
+547
+00:25:35,410 --> 00:25:32,090
+from the first-person perspective from
+
+548
+00:25:37,870 --> 00:25:35,420
+the inner side is will then that will
+
+549
+00:25:39,760 --> 00:25:37,880
+provides the impetus for things to
+
+550
+00:25:41,860 --> 00:25:39,770
+happen for events to unfold
+551
+00:25:45,280 --> 00:25:41,870
+if those endogenous states were not
+
+552
+00:25:48,010 --> 00:25:45,290
+volitional if the were states of pure
+
+553
+00:25:50,650 --> 00:25:48,020
+contentment then nothing would happen
+
+554
+00:25:53,190 --> 00:25:50,660
+there would be no impetus for action
+
+555
+00:25:56,440 --> 00:25:53,200
+from movement for evolution in nature
+
+556
+00:25:58,600 --> 00:25:56,450
+that's one reason he called it we'll the
+
+557
+00:26:00,310 --> 00:25:58,610
+other reason was to make sure that those
+
+558
+00:26:01,840 --> 00:26:00,320
+states were endogenous you wanted to
+
+559
+00:26:03,610 --> 00:26:01,850
+capture that in the word that he's
+
+560
+00:26:07,050 --> 00:26:03,620
+talking about endogenous States not
+
+561
+00:26:09,790 --> 00:26:07,060
+perceptual or intentional states
+
+562
+00:26:10,900 --> 00:26:09,800
+intentional in the strict philosophical
+
+563
+00:26:13,180 --> 00:26:10,910
+sense which has nothing to do with
+
+564
+00:26:17,680 --> 00:26:13,190
+intent maybe I shouldn't use these terms
+
+565
+00:26:20,320 --> 00:26:17,690
+because I could use people so from that
+
+566
+00:26:22,510 --> 00:26:20,330
+perspective if the inner essence of the
+
+567
+00:26:25,360 --> 00:26:22,520
+world is volitional we have an
+
+568
+00:26:27,400 --> 00:26:25,370
+explanation for why things are unfolding
+
+569
+00:26:30,250 --> 00:26:27,410
+why did we come from the Big Bang up to
+
+570
+00:26:34,000 --> 00:26:30,260
+the point we are now why there are there
+
+571
+00:26:36,550 --> 00:26:34,010
+are dynamic laws of nature what why
+
+572
+00:26:38,830 --> 00:26:36,560
+things happen at all well I wonder if I
+
+573
+00:26:41,670 --> 00:26:38,840
+can jump around a little bit and and
+
+574
+00:26:45,700 --> 00:26:41,680
+maybe ask you some questions outside of
+
+575
+00:26:48,430 --> 00:26:45,710
+the elegant chapter on Schopenhauer and
+576
+00:26:50,770 --> 00:26:48,440
+quantum mechanics we were talking
+
+577
+00:26:53,620 --> 00:26:50,780
+earlier about Einstein and general
+
+578
+00:26:56,770 --> 00:26:53,630
+relativity and the speed of light and I
+
+579
+00:26:59,020 --> 00:26:56,780
+am under the impression since I'm much
+
+580
+00:27:04,240 --> 00:26:59,030
+less of a physicist than than you are
+
+581
+00:27:06,460 --> 00:27:04,250
+that there's there's still a major
+
+582
+00:27:13,420 --> 00:27:06,470
+problem that hasn't been reconciled
+
+583
+00:27:15,580 --> 00:27:13,430
+which is that general relativity an
+
+584
+00:27:19,150 --> 00:27:15,590
+accepted theory in special relativity
+
+585
+00:27:19,930 --> 00:27:19,160
+and accepted theory is doesn't seem to
+
+586
+00:27:22,270 --> 00:27:19,940
+be
+
+587
+00:27:24,700 --> 00:27:22,280
+compatible with quantum physics no one
+
+588
+00:27:28,960 --> 00:27:24,710
+has figured out yet how these theories
+
+589
+00:27:31,510 --> 00:27:28,970
+work together that's right the current
+
+590
+00:27:35,590 --> 00:27:31,520
+state is when we look at very big things
+
+591
+00:27:38,530 --> 00:27:35,600
+like galaxies galaxy clusters special
+
+592
+00:27:41,890 --> 00:27:38,540
+relativity applies to a phenomenal
+
+593
+00:27:43,510 --> 00:27:41,900
+degree of precision in accuracy and when
+
+594
+00:27:47,380 --> 00:27:43,520
+we look at very small things like
+
+595
+00:27:49,390 --> 00:27:47,390
+subatomic particles things behave
+
+596
+00:27:52,140 --> 00:27:49,400
+exactly according to the predictions of
+
+597
+00:27:56,140 --> 00:27:52,150
+quantum field theory down to a
+
+598
+00:27:58,420 --> 00:27:56,150
+phenomenal level of precision but we
+
+599
+00:28:00,280 --> 00:27:58,430
+know that they contradict one another so
+
+600
+00:28:02,470 --> 00:28:00,290
+somewhere between the very small and a
+601
+00:28:06,550 --> 00:28:02,480
+very big something is happening that we
+
+602
+00:28:09,520 --> 00:28:06,560
+don't understand and that has been the
+
+603
+00:28:12,130 --> 00:28:09,530
+inlet impetus behind physics going way
+
+604
+00:28:15,430 --> 00:28:12,140
+beyond empiricism in the last couple of
+
+605
+00:28:19,570 --> 00:28:15,440
+decades because no empirically we only
+
+606
+00:28:22,600 --> 00:28:19,580
+observed a very big or a very small but
+
+607
+00:28:23,890 --> 00:28:22,610
+we know that theoretically there is a
+
+608
+00:28:25,990 --> 00:28:23,900
+contradiction and there has to be
+
+609
+00:28:27,790 --> 00:28:26,000
+something new and that has motivated
+
+610
+00:28:31,300 --> 00:28:27,800
+super string theory
+
+611
+00:28:32,890 --> 00:28:31,310
+m-theory multiverse theory and all that
+
+612
+00:28:34,660 --> 00:28:32,900
+which in a sense is a kind of
+
+613
+00:28:37,410 --> 00:28:34,670
+mathematical philosophy because it has
+
+614
+00:28:40,150 --> 00:28:37,420
+lost empirical ground it's a theoretical
+
+615
+00:28:41,650 --> 00:28:40,160
+exercise it's very valid but it's
+
+616
+00:28:44,490 --> 00:28:41,660
+questionable whether it's really physics
+
+617
+00:28:47,890 --> 00:28:44,500
+or philosophy mathematical philosophy
+
+618
+00:28:49,530 --> 00:28:47,900
+and yeah it is it has this being a good
+
+619
+00:28:54,040 --> 00:28:49,540
+thing or a bad thing
+
+620
+00:28:56,020 --> 00:28:54,050
+I don't know but we do know that there
+
+621
+00:28:59,590 --> 00:28:56,030
+is something we don't understand
+
+622
+00:29:01,750 --> 00:28:59,600
+I can be more specific quantum field
+
+623
+00:29:03,700 --> 00:29:01,760
+theory says that okay there are
+
+624
+00:29:06,070 --> 00:29:03,710
+different quantum fields and we can
+
+625
+00:29:08,050 --> 00:29:06,080
+explain all microscopic reality by
+626
+00:29:10,120 --> 00:29:08,060
+postulating a few different quantum
+
+627
+00:29:12,760 --> 00:29:10,130
+fields and there are efforts to unify
+
+628
+00:29:15,520 --> 00:29:12,770
+these fields and come to a unified field
+
+629
+00:29:17,800 --> 00:29:15,530
+theory of the very small and we probably
+
+630
+00:29:19,630 --> 00:29:17,810
+are going to get there the problem is
+
+631
+00:29:23,260 --> 00:29:19,640
+when you bring the when you bring
+
+632
+00:29:26,110 --> 00:29:23,270
+gravity into that gravity fits
+
+633
+00:29:26,680 --> 00:29:26,120
+nowhere and these are the problems of
+
+634
+00:29:30,580 --> 00:29:26,690
+so-called
+
+635
+00:29:33,010 --> 00:29:30,590
+quantum gravity theories and this is an
+
+636
+00:29:35,470 --> 00:29:33,020
+unsolved open problem well do you
+
+637
+00:29:38,170 --> 00:29:35,480
+think metaphysic the the metaphysics of
+
+638
+00:29:41,470 --> 00:29:38,180
+Schopenhauer might be in any way helpful
+
+639
+00:29:42,100 --> 00:29:41,480
+with regard to that problem I don't
+
+640
+00:29:44,530 --> 00:29:42,110
+think so
+
+641
+00:29:47,620 --> 00:29:44,540
+I think this is an altogether different
+
+642
+00:29:50,670 --> 00:29:47,630
+problem than the seeming contradictions
+
+643
+00:29:53,290 --> 00:29:50,680
+of quantum entanglement because you see
+
+644
+00:29:55,990 --> 00:29:53,300
+the problem of quantum entanglement is
+
+645
+00:29:57,990 --> 00:29:56,000
+purely interpretation our prejudices
+
+646
+00:30:01,330 --> 00:29:58,000
+don't match with the experiment and
+
+647
+00:30:03,490 --> 00:30:01,340
+people are trying to find theoretical
+
+648
+00:30:05,830 --> 00:30:03,500
+loopholes to accommodate our prejudices
+
+649
+00:30:07,870 --> 00:30:05,840
+but this is artificial this is silly the
+
+650
+00:30:10,600 --> 00:30:07,880
+experiments are very clear nature is not
+651
+00:30:16,480 --> 00:30:10,610
+what we think it was with materialist
+
+652
+00:30:19,030 --> 00:30:16,490
+glasses on so it that is soluble but the
+
+653
+00:30:21,310 --> 00:30:19,040
+conflict between gravity and the other
+
+654
+00:30:22,840 --> 00:30:21,320
+fundamental fields it's not a matter of
+
+655
+00:30:26,920 --> 00:30:22,850
+interpretation it's a matter of
+
+656
+00:30:28,570 --> 00:30:26,930
+prediction it's an all together more
+
+657
+00:30:31,270 --> 00:30:28,580
+challenging thing I think even if we
+
+658
+00:30:33,760 --> 00:30:31,280
+were to abandon materialism at a
+
+659
+00:30:36,250 --> 00:30:33,770
+cultural level and then I think many of
+
+660
+00:30:38,410 --> 00:30:36,260
+the paradox of paradoxes of quantum
+
+661
+00:30:40,570 --> 00:30:38,420
+mechanics would disappear but the
+
+662
+00:30:43,810 --> 00:30:40,580
+conflict between general relativity and
+
+663
+00:30:45,190 --> 00:30:43,820
+quantum mechanics wouldn't that that
+
+664
+00:30:47,530 --> 00:30:45,200
+needs a solution a different solution
+
+665
+00:30:50,380 --> 00:30:47,540
+because when I think about general
+
+666
+00:30:53,710 --> 00:30:50,390
+relativity from my non physicist
+
+667
+00:30:56,140 --> 00:30:53,720
+perspective I it seemed very paradoxical
+
+668
+00:30:58,980 --> 00:30:56,150
+for example nothing can travel faster
+
+669
+00:31:02,350 --> 00:30:58,990
+than the speed of light as we've already
+
+670
+00:31:04,270 --> 00:31:02,360
+stated and yet if I'm traveling at the
+
+671
+00:31:07,060 --> 00:31:04,280
+speed of light my watch will stop
+
+672
+00:31:09,730 --> 00:31:07,070
+completely there there is no time at all
+
+673
+00:31:12,340 --> 00:31:09,740
+so I could travel from one end of the
+
+674
+00:31:15,100 --> 00:31:12,350
+universe to the other and from my
+
+675
+00:31:16,900 --> 00:31:15,110
+perspective it would take no time let's
+676
+00:31:19,660 --> 00:31:16,910
+illustrate that with the famous paradox
+
+677
+00:31:21,610 --> 00:31:19,670
+of between brothers there are two twin
+
+678
+00:31:23,560 --> 00:31:21,620
+brothers one stays on earth the other
+
+679
+00:31:28,360 --> 00:31:23,570
+jumps into a spaceship that's traveling
+
+680
+00:31:30,910 --> 00:31:28,370
+close to the speed of light so when the
+
+681
+00:31:33,670 --> 00:31:30,920
+twin brother that went travelling in
+
+682
+00:31:35,560 --> 00:31:33,680
+space returns lo and behold he's a lot
+
+683
+00:31:38,950 --> 00:31:35,570
+younger than his sibling who stayed on
+
+684
+00:31:40,930 --> 00:31:38,960
+earth right right now from the
+
+685
+00:31:43,690 --> 00:31:40,940
+perspective of the twin who stayed on
+
+686
+00:31:46,630 --> 00:31:43,700
+earth let's say 50 years have passed and
+
+687
+00:31:46,810 --> 00:31:46,640
+he experienced those 50 years as you and
+
+688
+00:31:49,539 --> 00:31:46,820
+I
+
+689
+00:31:52,330 --> 00:31:49,549
+experience 50 years from the perspective
+
+690
+00:31:55,690 --> 00:31:52,340
+of the twin went traveling five years
+
+691
+00:31:58,419 --> 00:31:55,700
+have passed but from his perspective he
+
+692
+00:32:01,930 --> 00:31:58,429
+experienced the five years like you and
+
+693
+00:32:04,720 --> 00:32:01,940
+I experienced five years not he would be
+
+694
+00:32:06,549 --> 00:32:04,730
+none the wiser about any difference it's
+
+695
+00:32:09,759 --> 00:32:06,559
+only when he comes back to earth and
+
+696
+00:32:12,220 --> 00:32:09,769
+meets his twin brother ah now they
+
+697
+00:32:15,249 --> 00:32:12,230
+realize that something very weird has
+
+698
+00:32:16,960 --> 00:32:15,259
+happened for one of them they feel he
+
+699
+00:32:18,490 --> 00:32:16,970
+feels five years have passed but for the
+
+700
+00:32:20,320 --> 00:32:18,500
+other he feels fifty years have passed
+701
+00:32:22,269 --> 00:32:20,330
+and physically that's exactly what
+
+702
+00:32:25,360 --> 00:32:22,279
+happened for one five years for the
+
+703
+00:32:26,980 --> 00:32:25,370
+other 50 years but individually they
+
+704
+00:32:29,830 --> 00:32:26,990
+don't experience anything strange
+
+705
+00:32:32,680 --> 00:32:29,840
+now you described in your chapter and
+
+706
+00:32:35,320 --> 00:32:32,690
+Schopenhauer in quantum mechanics a a
+
+707
+00:32:38,740 --> 00:32:35,330
+perspective called relational quantum
+
+708
+00:32:43,749 --> 00:32:38,750
+mechanics that seems to suggest we each
+
+709
+00:32:48,100 --> 00:32:43,759
+live in our own universe yes in our own
+
+710
+00:32:51,279 --> 00:32:48,110
+physical universe and you see again the
+
+711
+00:32:53,440 --> 00:32:51,289
+paradoxes arise when we insist that
+
+712
+00:32:55,299 --> 00:32:53,450
+physicality is all there is because the
+
+713
+00:32:58,330 --> 00:32:55,309
+experiments are telling us this can't be
+
+714
+00:32:59,830 --> 00:32:58,340
+and everybody throw their hands up how
+
+715
+00:33:01,749 --> 00:32:59,840
+can that be
+
+716
+00:33:04,240 --> 00:33:01,759
+but if you abandon this and you realize
+
+717
+00:33:05,049 --> 00:33:04,250
+that physicality is an appearance of
+
+718
+00:33:09,940 --> 00:33:05,059
+something else
+
+719
+00:33:14,560 --> 00:33:09,950
+its mental or experiential then the
+
+720
+00:33:17,980 --> 00:33:14,570
+paradoxes disappear so if physicality
+
+721
+00:33:20,379 --> 00:33:17,990
+appears only upon measurement or
+
+722
+00:33:23,919 --> 00:33:20,389
+observation because physicality is an
+
+723
+00:33:28,149 --> 00:33:23,929
+appearance to begin with then you as an
+
+724
+00:33:31,690 --> 00:33:28,159
+observer will live in the world that is
+
+725
+00:33:35,350 --> 00:33:31,700
+constructed by virtue of your personal
+726
+00:33:38,440 --> 00:33:35,360
+observations I as a different observer
+
+727
+00:33:41,649 --> 00:33:38,450
+or measurement instrument will live in
+
+728
+00:33:44,529 --> 00:33:41,659
+another physical world that comes into
+
+729
+00:33:47,350 --> 00:33:44,539
+being by virtue of my personal
+
+730
+00:33:49,869 --> 00:33:47,360
+observations so according to relational
+
+731
+00:33:52,840 --> 00:33:49,879
+quantum mechanics physicality is always
+
+732
+00:33:55,060 --> 00:33:52,850
+relational or relative it's like
+
+733
+00:33:56,919 --> 00:33:55,070
+movement movement is always relative to
+
+734
+00:33:58,570 --> 00:33:56,929
+the point of observation sharing side
+
+735
+00:34:00,560 --> 00:33:58,580
+the train the train is not moving if
+
+736
+00:34:03,500 --> 00:34:00,570
+you're on a platform the train is moving
+
+737
+00:34:07,310 --> 00:34:03,510
+so according to the relational quantum
+
+738
+00:34:09,620 --> 00:34:07,320
+mechanics by Carlo Rovelli all physical
+
+739
+00:34:12,820 --> 00:34:09,630
+parameters all physical quantities are
+
+740
+00:34:16,010 --> 00:34:12,830
+relational just like movement is and
+
+741
+00:34:18,770 --> 00:34:16,020
+therefore they are private to you as an
+
+742
+00:34:20,659 --> 00:34:18,780
+observer but in saying that you have
+
+743
+00:34:22,700 --> 00:34:20,669
+your own physical world and I have my
+
+744
+00:34:27,110 --> 00:34:22,710
+own physical world I'm not denying that
+
+745
+00:34:30,230 --> 00:34:27,120
+there is a shared world in which we both
+
+746
+00:34:33,470 --> 00:34:30,240
+inhabit I'm just saying that this shared
+
+747
+00:34:35,990 --> 00:34:33,480
+world is not physical it is made of
+
+748
+00:34:38,840 --> 00:34:36,000
+transpersonal thoughts so we do share a
+
+749
+00:34:41,330 --> 00:34:38,850
+world I mean we would both describe the
+
+750
+00:34:43,790 --> 00:34:41,340
+same earth the same sky the same storms
+751
+00:34:45,740 --> 00:34:43,800
+the same trees in the same cars so
+
+752
+00:34:48,530 --> 00:34:45,750
+obviously there is something out there
+
+753
+00:34:51,470 --> 00:34:48,540
+that is enveloping both of us within
+
+754
+00:34:54,460 --> 00:34:51,480
+which we are immersed you and I the
+
+755
+00:34:56,810 --> 00:34:54,470
+point is only that this objective
+
+756
+00:34:59,390 --> 00:34:56,820
+context this objective world we inhabit
+
+757
+00:35:01,490 --> 00:34:59,400
+is not physical it is mental and
+
+758
+00:35:04,460 --> 00:35:01,500
+physical it arises from observation and
+
+759
+00:35:06,350 --> 00:35:04,470
+therefore physicalities private in some
+
+760
+00:35:09,260 --> 00:35:06,360
+experiments I think the double-slit
+
+761
+00:35:11,720 --> 00:35:09,270
+experiment is the classic example that's
+
+762
+00:35:14,750 --> 00:35:11,730
+used the result of the experiment
+
+763
+00:35:16,970 --> 00:35:14,760
+depends on how the experimenter sets it
+
+764
+00:35:20,900 --> 00:35:16,980
+up and whether you see particles or
+
+765
+00:35:26,920 --> 00:35:20,910
+waves when you shoot photons through the
+
+766
+00:35:30,230 --> 00:35:26,930
+double slit some people suggest that
+
+767
+00:35:32,900 --> 00:35:30,240
+consciousness itself plays a role then
+
+768
+00:35:37,840 --> 00:35:32,910
+in terms of whether you're getting
+
+769
+00:35:40,900 --> 00:35:37,850
+particles or or waves and therefore
+
+770
+00:35:43,280 --> 00:35:40,910
+people especially in the sort of New Age
+
+771
+00:35:46,720 --> 00:35:43,290
+metaphysical community would argue we
+
+772
+00:35:50,510 --> 00:35:46,730
+have a role in creating our own reality
+
+773
+00:35:54,770 --> 00:35:50,520
+if we apply that idea to what you've
+
+774
+00:35:59,660 --> 00:35:54,780
+just said that we share reality it would
+
+775
+00:36:03,230 --> 00:35:59,670
+suggest that sort of sociological II or
+776
+00:36:05,260 --> 00:36:03,240
+as a as a group as a community human
+
+777
+00:36:07,220 --> 00:36:05,270
+beings together create our own reality
+
+778
+00:36:10,520 --> 00:36:07,230
+yeah
+
+779
+00:36:14,810 --> 00:36:10,530
+and I don't mean that just perceptually
+
+780
+00:36:16,730 --> 00:36:14,820
+I mean physically so I'll say something
+
+781
+00:36:20,359 --> 00:36:16,740
+now that it's not necessarily my opinion
+
+782
+00:36:22,849 --> 00:36:20,369
+but if you obliged to say this so there
+
+783
+00:36:24,740 --> 00:36:22,859
+is clarity about what we think and what
+
+784
+00:36:25,880 --> 00:36:24,750
+is actually implied by theory and
+
+785
+00:36:29,480 --> 00:36:25,890
+experiments and there may be a
+
+786
+00:36:32,150 --> 00:36:29,490
+difference between these two things to
+
+787
+00:36:34,430 --> 00:36:32,160
+say that we each inhabit the physical
+
+788
+00:36:37,640 --> 00:36:34,440
+world that arises by virtue of our
+
+789
+00:36:39,680 --> 00:36:37,650
+personal observation doesn't necessarily
+
+790
+00:36:42,890 --> 00:36:39,690
+mean that we have control over that
+
+791
+00:36:45,310 --> 00:36:42,900
+physical world other than by interacting
+
+792
+00:36:49,160 --> 00:36:45,320
+with it physically with our hands why
+
+793
+00:36:52,840 --> 00:36:49,170
+because the point is this physical world
+
+794
+00:36:55,070 --> 00:36:52,850
+that is individual arises from a
+
+795
+00:36:58,190 --> 00:36:55,080
+interaction between our personal
+
+796
+00:36:59,030 --> 00:36:58,200
+mentation within and the transpersonal
+
+797
+00:37:01,000 --> 00:36:59,040
+mendacious
+
+798
+00:37:04,700 --> 00:37:01,010
+the state of the world out there and
+
+799
+00:37:07,130 --> 00:37:04,710
+that state of there is what it is it
+
+800
+00:37:10,040 --> 00:37:07,140
+doesn't depend on us and then the
+801
+00:37:14,210 --> 00:37:10,050
+question is in that interaction who who
+
+802
+00:37:15,680 --> 00:37:14,220
+exerts control who influence is more the
+
+803
+00:37:18,620 --> 00:37:15,690
+result the result being the physical
+
+804
+00:37:22,580 --> 00:37:18,630
+world is it that transfers no mental
+
+805
+00:37:25,310 --> 00:37:22,590
+environment the size of a universe or is
+
+806
+00:37:28,040 --> 00:37:25,320
+it the little individual observer with a
+
+807
+00:37:30,910 --> 00:37:28,050
+mental with with an individual mental
+
+808
+00:37:34,820 --> 00:37:30,920
+perspective that that interacts with it
+
+809
+00:37:36,800 --> 00:37:34,830
+based on the fact that nature seems to
+
+810
+00:37:39,050 --> 00:37:36,810
+go merrily on regardless of what we
+
+811
+00:37:40,880 --> 00:37:39,060
+think of it regardless of what we wish I
+
+812
+00:37:43,010 --> 00:37:40,890
+mean I would certainly wish to get rid
+
+813
+00:37:47,180 --> 00:37:43,020
+of gravity I would like to flow it
+
+814
+00:37:49,280 --> 00:37:47,190
+around but I don't get my wish so I
+
+815
+00:37:51,140 --> 00:37:49,290
+would think that it is the objective
+
+816
+00:37:54,800 --> 00:37:51,150
+transpersonal mental states out there
+
+817
+00:37:56,780 --> 00:37:54,810
+that way in much much more than our own
+
+818
+00:37:58,700 --> 00:37:56,790
+individual contribution so that
+
+819
+00:38:01,370 --> 00:37:58,710
+interaction process that gives rise to
+
+820
+00:38:02,780 --> 00:38:01,380
+our physical world in other words the
+
+821
+00:38:04,520 --> 00:38:02,790
+fact that the physical world is
+
+822
+00:38:07,250 --> 00:38:04,530
+individual and private doesn't mean that
+
+823
+00:38:10,070 --> 00:38:07,260
+you can control it by just wishing it to
+
+824
+00:38:14,750 --> 00:38:10,080
+be different so then there is no
+
+825
+00:38:16,640 --> 00:38:14,760
+implication here now could we have a
+826
+00:38:18,980 --> 00:38:16,650
+little more control over the physical
+
+827
+00:38:21,080 --> 00:38:18,990
+then materialism or grant
+
+828
+00:38:23,930 --> 00:38:21,090
+perhaps because materialism
+
+829
+00:38:26,960 --> 00:38:23,940
+states that you know you have no control
+
+830
+00:38:29,180 --> 00:38:26,970
+it is zero it's not only a lot less than
+
+831
+00:38:34,060 --> 00:38:29,190
+what the transpersonal states out there
+
+832
+00:38:37,970 --> 00:38:34,070
+would would admit it is precisely zero
+
+833
+00:38:40,700 --> 00:38:37,980
+well I don't know that perhaps goes too
+
+834
+00:38:43,460 --> 00:38:40,710
+far I think we live in our own reality
+
+835
+00:38:45,620 --> 00:38:43,470
+at least at a narrative level we don't
+
+836
+00:38:47,060 --> 00:38:45,630
+experience really the world as it is we
+
+837
+00:38:49,820 --> 00:38:47,070
+experience the world as we tell
+
+838
+00:38:52,070 --> 00:38:49,830
+ourselves it is and on that narrative
+
+839
+00:38:55,250 --> 00:38:52,080
+level this is this is certainly a
+
+840
+00:38:57,170 --> 00:38:55,260
+cultural construct I mean take a
+
+841
+00:38:58,670 --> 00:38:57,180
+language out of the equation and the
+
+842
+00:39:01,850 --> 00:38:58,680
+world would already be completely
+
+843
+00:39:06,020 --> 00:39:01,860
+different if there is no language and
+
+844
+00:39:09,440 --> 00:39:06,030
+you see a colorful bird now imagine that
+
+845
+00:39:11,360 --> 00:39:09,450
+experience without labeling it bird and
+
+846
+00:39:13,190 --> 00:39:11,370
+associating it with everything you're
+
+847
+00:39:14,630 --> 00:39:13,200
+supposed to know about birds and what
+
+848
+00:39:17,900 --> 00:39:14,640
+they are how they came about what they
+
+849
+00:39:21,110 --> 00:39:17,910
+do suddenly it's a magical dance of
+
+850
+00:39:21,500 --> 00:39:21,120
+pixels and perceptual stimulus of every
+851
+00:39:27,370 --> 00:39:21,510
+sort
+
+852
+00:39:30,860 --> 00:39:27,380
+it's literally magical so between our
+
+853
+00:39:34,670 --> 00:39:30,870
+reality being a cultural construct from
+
+854
+00:39:37,070 --> 00:39:34,680
+language and internal narratives and our
+
+855
+00:39:39,650 --> 00:39:37,080
+having zero influence on the physical
+
+856
+00:39:42,620 --> 00:39:39,660
+world by mere meditation between these
+
+857
+00:39:44,690 --> 00:39:42,630
+two extremes there may be the answer I
+
+858
+00:39:47,480 --> 00:39:44,700
+don't know but I certainly don't think
+
+859
+00:39:47,810 --> 00:39:47,490
+that we can wish the world to be what we
+
+860
+00:39:50,090 --> 00:39:47,820
+want
+
+861
+00:39:52,850 --> 00:39:50,100
+I think empirically that's certainly not
+
+862
+00:39:55,400 --> 00:39:52,860
+true it doesn't seem to be the case but
+
+863
+00:39:57,310 --> 00:39:55,410
+there certainly from all the
+
+864
+00:39:59,660 --> 00:39:57,320
+parapsychological research on
+
+865
+00:40:03,050 --> 00:39:59,670
+psychokinesis for example the
+
+866
+00:40:05,180 --> 00:40:03,060
+possibility that we have a what my
+
+867
+00:40:09,220 --> 00:40:05,190
+friend Jean Houston likes to call leaky
+
+868
+00:40:12,230 --> 00:40:09,230
+margins that there there's some room for
+
+869
+00:40:14,930 --> 00:40:12,240
+an influence that can't be accounted for
+
+870
+00:40:17,660 --> 00:40:14,940
+by either of the two hypotheses that
+
+871
+00:40:18,590 --> 00:40:17,670
+you've just expressed I am sympathetic
+
+872
+00:40:21,590 --> 00:40:18,600
+today
+
+873
+00:40:26,390 --> 00:40:21,600
+well Bernardo once again this has been a
+
+874
+00:40:28,700 --> 00:40:26,400
+fascinating conversation I could ask you
+
+875
+00:40:32,520 --> 00:40:28,710
+a hundred more questions I think
+876
+00:40:35,250 --> 00:40:32,530
+but it's hard enough to digest
+
+877
+00:40:36,840 --> 00:40:35,260
+the material that we've already gone
+
+878
+00:40:40,080 --> 00:40:36,850
+through I think I would begin to
+
+879
+00:40:44,250 --> 00:40:40,090
+overload many of our viewers if if I
+
+880
+00:40:46,560 --> 00:40:44,260
+pursued this further with you now I'm
+
+881
+00:40:48,750 --> 00:40:46,570
+very happy to have had this time with
+
+882
+00:40:50,850 --> 00:40:48,760
+you once again thank you for being with
+
+883
+00:40:54,030 --> 00:40:50,860
+me thanks a lot Jeff there's a lot of
+
+884
+00:40:59,910 --> 00:40:54,040
+fun as usual and for those of you
+
+885
+00:40:59,920 --> 00:41:15,099
+[Music]

@@ -1,7 +1,7 @@
 {
-  "created_at": "2026-09-04T22:13:56Z",
-  "input_segments": 461,
-  "kept_segments": 461,
+  "created_at": "2026-12-10T04:33:31Z",
+  "input_segments": 437,
+  "kept_segments": 429,
   "removed_repeated_filler_segments": 0,
   "long_gaps": [
     {
@@ -10,5 +10,48 @@
       "duration_ms": 10040
     }
   ],
-  "removed_repeated_filler": []
+  "removed_repeated_filler": [],
+  "removed_empty_segments": 8,
+  "empty_segments": [
+    {
+      "line_number": 38,
+      "start": 135340,
+      "end": 135340
+    },
+    {
+      "line_number": 39,
+      "start": 135340,
+      "end": 135340
+    },
+    {
+      "line_number": 40,
+      "start": 135340,
+      "end": 135340
+    },
+    {
+      "line_number": 41,
+      "start": 135340,
+      "end": 135340
+    },
+    {
+      "line_number": 42,
+      "start": 135340,
+      "end": 135340
+    },
+    {
+      "line_number": 43,
+      "start": 135340,
+      "end": 135340
+    },
+    {
+      "line_number": 44,
+      "start": 135340,
+      "end": 135340
+    },
+    {
+      "line_number": 45,
+      "start": 135340,
+      "end": 135340
+    }
+  ]
 }

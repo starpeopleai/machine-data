@@ -1,0 +1,472 @@
+{"schema": "ufo-files-archive-ocr/v1", "engine": "source-text-extraction/v4", "engine_mode": "embedded-text", "source_file": "Archives-for-the-Unexplained/documents/North-Texas-Skeptic---Vol-18-No-06---2004.pdf", "source_sha256": "f7f92651a1e808e6bbedc8e3e5b30ac0cdea5cd6971643bb81f709e53515fe92", "source_bytes": 199623, "source_mtime": 1796754838, "source_mtime_ns": 1796754838746984306, "source_ctime_ns": 1796754839631444755, "source_hash_basis": "archived-file", "created_utc": "2026-12-08T19:00:40.075297+00:00"}
+
+Volume 18                     June 2004                     Number 6                        http://www.ntskeptics.org
+
+
+
+
+Computer evolution
+                                                                                           EVENTS CALENDAR
+by John Blanton
+
+
+C      reationists of the “Intelligent Design” variety have a habit of making the claim
+       that evolution by means of genetic mutation combined with natural selection
+cannot generate novelty.
+                                                                                           Social Dinner and
+                                                                                           Board Meeting
+
+    Many of their arguments are similar to the ones we heard before from the young         Saturday, June 26, at 7 p.m.
+Earth creationists (YEC). The YECs, for example, will agree that domestic dogs are
+descendents of wild wolves. However, they maintain that the divergent characteristics      Bread Winners Cafe
+of domestic dogs, from the diminutive Chihuahua to the St. Bernard, to the stretch
+                                                                                           By the Inwood theatre, plenty of
+dachshund and the pug-nosed bulldog, are just variations on a theme, and nothing new
+                                                                                           parking.
+has been created.
+                                                                                           5560 W. Lovers Lane, #260
+    Particularly, creationist author William Dembski likes to point out that a passive
+                                                                                           Inwood Village, Dallas, TX
+and unintelligent process (like evolution using natural selection) cannot generate any-    75209 (214-351-3339)
+thing new, but can only take what exists and shape it into different forms (my interpre-   http://breadwinnerscafe.com
+tation of Dembski’s words). Dembski’s most recent book is No Free Lunch: Why
+Specified Complexity Cannot Be Purchased Without Intelligence.1 Nothing is free,           It's a great place to eat, but the
+Dembski tells us. If you want novelty out you have to put novelty in. Unintelligent        servings arelarge. Bring a friend
+agencies are not able to provide any lift on their own.                                    or a homeless person to share
+                                                                                           your meal with. It's on Lovers
+    Computer scientists are not so quick to agree. The idea of using mutation and selec-   Lane in Dallas, between Inwood
+tion to guide machine-based invention has been around since the 1950s. With the ad-        Road and the Dallas North
+vent of cheap, high-performance computers, the impetus to use them in this enterprise      Tollway. It's in the shopping
+has grown. Today computers employing genetic algorithms are developing new de-             center, on the south side of
+signs and solving problems previously left up to carbon-based thinkers.                    Lovers Lane, same block as the
+                                                                                           Inwood Theater.
+    Figure 1 helps to illustrate the problem and the approach to a solution. The wavy
+line represents a problem for the computer to solve. The computer knows the line as        Phone 214-335-9248 for
+just a mathematical function. Given any position on the x-axis, the computer can           information and to let us know if
+quickly determine the corresponding height of the line at that point. The specific prob-   you are coming. We need to
+lem to be solved is a little more difficult. The computer must find the highest point on   make reservations.
+the line.
+                                                                                           Web site:
+                                                                                           http://www.ntskeptics.org
+Page 2                                                         The North Texas Skeptics                                             June 2004
+
+
+                                                                                                                                   Figure 2 il-
+                                                                                                                               lustrates one
+       North Texas Skeptics                                                                                                    approach. First
+                                                                                                                               pick a point and
+                                                                                                                               determine the
+                           Officers                                                                                            height of the
+                                                                                                                               line on either
+   President · · · · · · · · · · · · · · · · Daniel Barnett                                                                    side along the
+   Vice President· · · · · · · · · · · · · · · John Brandt
+                                                                                                                               x-axis. If one
+   Secretary· · · · · · · · · · · · · · · · · · Mike Selby
+   Treasurer · · · · · · · · · · · · · · · · · Mark Meyer                                                                      side is higher,
+                                                                                                                               then pick a new
+                             Staff                                                                                             point on that
+                                                                                                                               side and repeat
+   Newsletter Editor · · · · · · · · · · · · Keith Blanton                                     Figure 1
+   Webmaster · · · · · · · · · · · · · · · · John Blanton
+                                                                                                                               the process.
+   Meetings and Social Director · · · · · · · Mike Selby              The problem: Find the highest point.                     Eventually this
+                                                                                                                               algorithm will
+                    Board of Directors                                                                                         draw the search
+                                                                      to point A, at which time it may be convenient to stop and declare vic-
+       Greg Aicklen, Laura Ainsworth, Daniel Barnett,                 tory.
+   Virginia Barnett, John Blanton, John Brandt, Prasad
+   Golla, Elizabeth Hittson, Jack Hittson, Mike Selby and                 However, the line illustrated in Figure 1 may present some difficul-
+   Curtis Severns
+                                                                      ties. Using my remarkable human brain and eyesight, I can readily de-
+      Directors Emeritus Tony Dousette, Ron Hastings,                 termine that point A is the highest point. However, the computer is not
+   Mark Meyer, John Thomas, Joe Voelkering, and Mel
+   Zemek                                                              gifted with my eyesight and certainly not with my remarkable brain. If
+                                                                      the search is started in the wrong place, the computer may quickly locate
+                                                                      and settle on one of point B, C, D, or even one of the other, minor,
+         Scientific and Technical Advisors:                           unlabeled peaks in the line. That’s because once the computer finds it-
+
+   Joe Barnhart, Professor of Philosophy
+   David E. Dunn, Ph.D., Geologist
+   Raymond A. Eve, Ph.D., Professor of Sociology, UT
+   Arlington
+   Timothy N. Gorski, M.D., Physician
+   Ronnie J. Hastings, Ph.D., Science Teacher
+   Anthony P. Picchioni, Ph.D., Licensed Professional
+   Counselor
+   James Rusk, Director, Russell Planetarium
+   Lakshman S. Tamil, Ph.D., Engineer
+   John Thomas, Attorney
+
+
+        The North Texas Skeptics is a tax-exempt
+   501 (c) (3) scientific and educational organization. All
+   members receive the NTS newsletter and may attend
+   NTS functions at which admission is charged at no or
+   reduced cost. In addition, members will receive mailings
+   on topics of current interest or social events.
+
+       Our newsletter, The North Texas Skeptic, is
+   published monthly by The North Texas Skeptics, P.O.                                                  Figure 2
+   Box 111794, Carrollton, Texas 75011-1794.
+                                                                      The micro approach: Climb the nearest mountain.
+       Permission to reprint: Articles in The North Texas
+   Skeptic may be reprinted without further permission,
+   provided that The Skeptic is credited as the source, the           self at one of the lesser peaks it has no reason to look elsewhere. In ev-
+   mailing address above is listed, and a copy of the                 ery direction away from the point it is only down, and the computer is
+   publication containing the reprint is sent to the Editor.
+   Opinions expressed in The Skeptic are those of the                 looking for up.
+   individual authors and do not necessarily reflect the
+   views of The North Texas Skeptics. Contents and logo                  But what if we told the computer to mount multiple, simultaneous
+   © 2004 by North Texas Skeptics.
+                                                                      searches? And, furthermore, what if the instructions were to “get outside
+June 2004                                          The North Texas Skeptics                                                    Page 3
+
+the box” so to speak. Look beyond the next peak. Occasionally        tion space can be as wildly variable as the line in Figure 1, and
+shake things up a bit and pick new search points, not so close to    more so. A real solution space is apt to be very nonlinear—an-
+home, beyond the next peak or valley.                                other way of saying that doubling the change in an input vari-
+                                                                     able does not double the change in the output.
+   That’s the essence of genetic algorithms, and that’s the es-
+sence of evolution by mutation coupled with natural selection.           A typical approach using a genetic algorithm will mimic life
+Mutation is what shakes things up, and natural selection is what     by starting with a large population of trial solutions. Con-
+determines that the higher of several choices is the better one.     tinuing to mimic life, the quality of the different solutions is
+                                                                     evaluated, and higher quality solutions are given extended life
+    If the problem of biological evolution were as simple as this    and allowed to continue to the next generation of the solution
+illustration then everybody, and not just the creationists, would    population. The algorithm may mimic sexual reproduction by
+give a big yawn and look around for something more entertain-        swapping parts of the genomes of the better solutions and intro-
+ing. Fortunately for our entertainment value there is more to        ducing mutation by ratcheting some of the genome’s compo-
+life than a wavy line. The example shown in the figure is a lin-     nents up or down. This is possible, because in the computer the
+ear search problem, because it’s a line, in one dimension. Imag-     genome will be represented by sets of numbers that get swapped
+ine next we are searching a mountain range for the highest           around and modified.
+mountain peak — better, but still nothing that would raise a lot
+of excitement.                                                           Let’s take a look at how well this method works. Adam
+                                                                     Marczyk has summarized the whole issue of Genetic Algo-
+    The problem of life, however, is not just one or                 rithms and Evolutionary Computation in a Web article of the
+two-dimensional. It is multi-dimensional in a grand scale. The       same name.2 I will describe just two of his examples:
+number of dimensions of life’s search space is the size of the
+genome of an organism. The dimensionality of a genome is the             Edward Altshuler and Derek Linden used a genetic algo-
+millions of base pairs that make up the organism’s DNA, and          rithm to design a circularly polarized, seven-segment antenna
+the organism, in searching this multidimensional space, can          with hemispherical coverage. The resulting design is “unusu-
+vary any of its base-pair sequences that code for a protein. Mu-     ally weird” and “counter-intuitive.” It has a nearly uniform ra-
+tation can produce a change in any code sequence                     diation pattern, and it closely matched the design specification.3
+(three-base-pair codon), and we can see what results from that.
+In living organisms what happens is usually nothing of much              Kumar Chellapilla and David Fogel used a genetic algo-
+consequence, and often times it is bad to fatal. On rare occa-       rithm to develop checkers-playing neural networks. Using only
+sions the result is beneficial, and the organism’s offspring climb   six months of computer time, the algorithm produced a neural
+the hill along one of the dimensions of its genome space.            network that plays checkers at a rating of 2045.85. In one game
+                                                                     the neural network defeated a player ranked 27 points below
+    For an organism, “climbing the hill” as opposed to “de-          master level.4
+scending the hill” is whatever produces an offspring that will
+have a better chance of reproducing (and producing more copies           Dembski is having none of this, of course. He argues all the
+of the new genome).                                                  intelligence exhibited by these computer programs has been
+                                                                     “smuggled in” by their designers. In effect he is saying the de-
+    Computer scientists have been remarkably successful at           signing programs were designed to win—to produce good de-
+co-opting nature’s idea of evolution. It works much like this:       signs. Their makers built the solution in by carefully describing
+The problem of interest has a large number of variables, often       what they wanted out.
+mutually independent, that affect the performance of a system
+to be invented, designed, or merely improved. For example, the           If I were inclined to cut Dembski some slack here I would
+performance of an internal combustion engine will be affected        agree that these designer programs were designed to succeed.
+by a combination of design parameters, such as the cylinder di-      Once their designer wrote all the code, entered all the initial pa-
+ameter, the compression ratio, the size and number of valves,        rameters, and typed the run command, the result was
+the positioning of the spark plug, and more. For the problem to      pre-ordained. Even though these programs simulate random-
+be tractable for the computer it must be possible for the com-       ness by using pseudo random number generators, they are, in
+puter to determine the resulting performance of the system,          principle, completely predictable.
+knowing all the design parameters. The computer will deter-
+mine the performance characteristics by using the design pa-             But that’s all the slack Dembski gets. Whether the computer
+rameters in a simulation of the system. The computed                 programs provide (in principle) predictable results or not, their
+performance characteristics as a function of the design parame-      designers at the beginning cannot predict the results. They can-
+ters is the solution space of the problem. In real life, the solu-   not rig the programs in advance to produce optimal designs.
+                                                                     The programs follow the rules of life, and the results are the
+Page 4                                              The North Texas Skeptics                                                   June 2004
+
+same as is often the case in life: The successful candidates sur-
+vive the winnowing process of, in this case, unnatural selection.      Has science found God?
+   Dembski and the “intelligent design” creationists can attack
+from another front: “Life does not tell you to design an ideal         by Prasad Golla
+antenna or a master checkers player. It only tells you to sur-
+vive. It’s like a box of chocolates. You never know what
+
+
+                                                                       A
+you’re going to get.”5 He might further elaborate: “Just because
+your genome is working (unintelligently) to survive and make
+                                                                              pparently not.
+copies of itself, that doesn’t explain why you have eyes.”
+                                                                           In April Victor Stenger came from Colorado to talk about
+    And it doesn’t. The best answer to that argument is that
+                                                                       his latest book, Has Science Found God? The Latest Results in
+eyes are so useful—even essential—to survival, that not only do
+                                                                       the Search for Purpose in the Universe, (Prometheus Books,
+I have eyes, but other creatures have eyes of vastly different de-
+                                                                       373 pages, ISBN: 1591020182).
+signs from my own.
+                                                                           It’s good when a noted skeptical author comes to visit us.
+     Finally, Dembski and the other “intelligent design”
+                                                                       We tend to wind up with more than the usual crowd, and there
+creationists make a lot of noise about “intelligence” and “com-
+                                                                       is no way of knowing who will turn out. This time we had a
+plexity.” I am not sure they or most other people involved in
+                                                                       fair number of walk-ins plus a full house of skeptics. We had to
+this argument have a correct grasp of these two terms. How can
+                                                                       bring in extra chairs.
+you tell “intelligence?” Is an Apollo spacecraft the result of in-
+telligent activity? Is an anthill? The creationists seem to be
+looking for a master designer who exhibits human qualities and
+wants to do what people do. People design things for the same
+reason they rearrange furniture in a room. They want to make
+themselves more comfortable. They want to extend their exis-
+tence. They want to survive.
+
+   Ouch! We’ve come full circle. “Intelligence,” if there is
+such a thing, is just a manifestation of the need to survive. It’s a
+product of evolution. A product of nature. A product of the
+chemistry of carbon-based molecules. Just like William
+Dembski.
+                                                                r
+References
+
+1 You can buy this book from Amazon. The link is at
+  http://www.ntskeptics.org/books/creationists.htm.
+2 http://www.talkorigins.org/faqs/genalg/genalg.html
+3 Altshuler, Edward and Derek Linden. “Design of a wire                Autographs! Virginia Barnett snags one for her copy of Stenger’s
+  antenna using a genetic algorithm.” Journal of Electronic            book
+  Defense, vol.20, no.7, p.50-52 (July 1997).
+4 Chellapilla, Kumar and David Fogel. “Evolving an expert
+                                                                           Vic has been a physicist for about half a century, and he’s
+  checkers playing program without using human expertise.”
+                                                                       retired after teaching at the University of Hawaii. He is cur-
+  IEEE Transactions on Evolutionary Computation, vol.5,
+  no.4, p.422-428 (August 2001). Available online at                   rently an adjunct professor of philosophy at the University of
+  http://www.natural-selection.com/NSIPublicationsOnline.ht            Colorado.
+  m.
+                                                                          Vic uses his vast experience of teaching and researching
+5 See Not a Free Lunch But a Box of Chocolates, A critique of          “how things are” to address the pseudo scientific pursuit of
+  William Dembski’s book No Free Lunch by Richard Wein.                “how things aren’t.”
+  http://www.talkorigins.org/design/faqs/nfl/
+June 2004                                          The North Texas Skeptics                                                       Page 5
+
+                                                                        Furthermore, lack of positive evidence for the supernatural
+                                                                    poses a problem for the belief in God, which is being fit into the
+                                                                    ever narrowing gaps of our ignorance, gaps that science is con-
+                                                                    stantly constricting.
+
+                                                                        The god that lives in that vanishing realm is called the God
+                                                                    of the Gaps.
+
+                                                                        The laws of nature and the properties of the void show that
+                                                                    the right question to ask is “why is there no thing rather than
+                                                                    some thing.” Additionally, the argument for design—as put
+                                                                    forth by the Intelligent Design (ID) creationists—regarding the
+                                                                    creation of the universe is flawed and has no basis in science.
+
+                                                                        Creationism mistakenly talks about how evolution incorpo-
+                                                                    rating natural selection violates the second law of thermody-
+                                                                    namics, specifically with respect to entropy. The ID proponents
+Many questions awaited Stenger after the lecture                    have a wrong understanding of this principle, which Vic ex-
+                                                                    plained in terms of the “house and trash” analogy. In this sce-
+                                                                    nario “trash” pertains to the mess natural processes make of the
+    Unscrupulous and, by and large ignorant, people have sug-       universe, the entropy of the second law of thermodynamics.
+gested that science—especially modern science in the form of        The “house” represents the universe, which accumulates mess
+quantum physics—has validated many of their age old beliefs,        with every action of an irreversible process. ID creationists in-
+including belief in the supernatural.                               sist the house is getting messier and cannot support naturally
+                                                                    occurring designs as magnificent as ourselves. In reality the
+    Since evidence for the paranormal is something skeptics         house is getting larger and at a faster rate than the mess is being
+have long sought—without a hint of success, I might add—we
+are eager to discuss the tension between science and the super-
+natural.
+
+   Vic’s title slide contained the “case in point.” The cover
+page of Newsweek magazine in bold letters proclaimed, “Sci-
+ence finds God,” with the “church window mosaic” of astrono-
+mers peering through a telescope into the heavens and stick
+diagrams of molecules in the foreground.
+
+    As this popular magazine—which purportedly reports “true
+current events”–shows, the media are ever too ready to distort
+the findings of science and to perpetuate the myth that science
+has found evidence for people’s beliefs.
+
+    Who better to repudiate these false claims than a physicist?
+In the New Age, when “quantum” is being attached to every
+weird belief and cult fad, a nuclear physicist who actually
+knows what quantum stands and who has worked on a team              Vic Stenger takes on creationism and intelligent design during his
+which demonstrated strong evidence that neutrinos have mass,        presentation
+should step up and point where we and the media have gone
+wrong.
+                                                                    made. The result is we never run out of room to make addi-
+    As scientists peer into atoms and the far reaches of the uni-   tional mess and new designs. Please don’t attempt this at home,
+verse, explaining, the mechanics of how things work, it is sig-     however.
+nificant discover that there is no evidence for our paranormal or
+supernatural beliefs. In fact, there is counter evidence for such       Vic talked about the problems of many epidemiological
+beliefs.                                                            studies and much of the confusion that is associated with health
+Page 6                                              The North Texas Skeptics                                              June 2004
+
+studies. Although these “statistically” based studies are called
+scientific studies, they lack the rigor or the high standards of      What’s new
+other branches of science, such as particle physics. Epidemio-
+logical studies are often flawed, Vic emphasized, because they
+do not consider all parameters that effect a particular “phenome-     By Robert Park
+non,” hence accepting results that have no statistical signifi-
+cance.                                                                    [Robert Park publishes the What’s New column at
+                                                                      http://www.aps.org/WN/. Following are some clippings of inter-
+    These studies often get published and hyped by the media,         est.]
+while the “file drawer effect”—the practice of discarding stud-
+ies that do not produce a positive result—skews the public’s im-      Placebo effect: use of alternative remedies
+pression of the underlying facts.
+                                                                      continues to grow.
+                                                                          A new government survey of adult Americans found that 36
+                                                                      percent of us use some kind of “complementary or alternative”
+   Finally, Vic provided some major points from his book:             therapy. The number jumps to 62 percent when prayer is in-
+                                                                      cluded. I find it surprising that the percentages are not higher;
+    l No laws of physics were violated at the origin of our           you make the list if you take vitamins, or meditate, or get a mas-
+        universe.                                                     sage, or go on some fad diet. Echinacea turns out to be the most
+                                                                      popular herbal supplement, although studies stubbornly refuse
+    l No observations in science require the hypothesis of            to uncover any benefit. Wisdom has it that echinacea wards off
+        God or the supernatural.                                      colds, but when adults taking echinacea three times a day in-
+                                                                      haled a strain of common cold virus, ninety percent came down
+    l The laws and constants of nature are not intentionally          with a cold.
+        fine tuned for the production of life by natural means.
+
+    l Biological complexity can be generated by solely                Homeopathy: demonstrators in Belgium
+        natural processes.                                            resort to mass suicide.
+                                                                           A Special Report in the current issue of Skeptical Inquirer
+    l Even if a connection between religious behavior and
+                                                                      looks into the ultimate protest by a group of skeptics. They ob-
+        health existed, there is likely a natural explanation.
+                                                                      jected to a decision by the major health insurance companies in
+    l No experimental evidence exists that prayer or other            Belgium to begin covering the costs of homeopathy in response
+        supernatural healing method works.                            to popular demand. Depressed by the willingness of the insur-
+                                                                      ance companies to encourage quackery, the 23 skeptics resigned
+    l No experimental verification of paranormal powers of            themselves to committing mass suicide by drinking a cocktail of
+        the mind has been found.                                      lethal poisons including arsenic, snake venom and deadly night-
+                                                                      shade. To the horror of the homeopathists, they even increased
+    l Quantum mechanics does not provide support for the              the potency in true homeopathic fashion by preparing a 30C so-
+        supernatural.                                                 lution of the cocktail. That means the cocktail was diluted one
+                                                                      part per hundred and shaken, which was then repeated sequen-
+    The presentation is available on Vic’s Web page (see the          tially, 30 times. All newspapers and TV stations were invited to
+URLs below). He also maintains an e-mail list called avoid-L.         watch the death agonies of the 23 deranged suicides, who in-
+The list consists of physicists, scientists, professors, and some     cluded a number of prominent citizens and professors of medi-
+interested parties and is exclusively for the discussion of science   cine, “and a few normal people armed only with common
+and skepticism. You may join the group by sending Vic an              sense.” The media coverage was excellent, but the suicide at-
+e-mail (He calls himself the Fuhrer of the list, which I take to      tempt was a failure.
+mean he doesn’t suffer fools gladly. If you join the list, tread
+lightly and stay on topic.)                                           Open-access journals: does anyone care
+                                                                      who pays the bills?
+http://www.colorado.edu/philosophy/vstenger/Found
+   /Found.ppt                                                             “Evidence-based Complementary and Alternative Medicine
+                                                                      (eCAM) is a new international journal that seeks to encourage
+http://www.colorado.edu/philosophy/vstenger                      r    rigorous research in this new, yet ancient world of complemen-
+                                                                      tary and alternative medicine...particularly traditional Asian
+                                                                      healing systems.” So begins an Oxford University Press an-
+                                                                      nouncement http://www.oup.co.uk/jnls/list/ecam/. All eCAM
+June 2004                                     The North Texas Skeptics                                                  Page 7
+
+
+
+
+   Skeptic
+   Ink
+   by Prasad Golla and
+   John Blanton. © 2004.
+   Free, non-commercial
+   reuse permitted
+
+
+
+papers are available online at no cost                                                      The announcement ended many
+and without subscription. Unlike other     Web news                                     years of debate and speculation in Zam-
+open-access journals there are no author                                                bia as to whether modern and traditional
+submission fees. Who pays, skeptics                                                     medicines could be combined in the
+might ask? The “generous support of            The World Wide Web is a great            fight against the pandemic.
+Ishikawa Natural Medicinal Products        source of skeptical news. Here are some
+Research Center, co-owner of the jour-     clippings:
+nal with OUP.” Yes, it’s the an-
+                                                                                        Crazy For Kabbalah
+cient-wisdom scam. You are asked to
+                                           Zambia: Traditional Healers                  http://www.ntskeptics.org/news
+believe that before it was known that
+blood circulates or germs cause disease    Called in to Treat HIV/Aids                  /news2004-05-21.htm#kabbalah
+there were these miraculous cures. If
+                                           http://www.ntskeptics.org/news               http://www.nypost.com/entertainment
+you can live with a little superstition,
+                                           /news2004-05-21.htm#zambia                   /24275.htm
+you can save a couple of bucks on page
+charges. They may be on to something
+big here. Other industries might be        http://allafrica.com/stories                 By COREY LEVITAN
+equally generous. Perhaps the Journal of   /200405200322.html
+Gambling Studies, which deals with                                                           May 18, 2004 — LOS
+gambling addiction, could cut a deal       From UN Integrated Regional                       ANGELES - CRITICS can’t
+                                           Information Networks                              hurt Scientology, Hollywood’s
+with the slot-machine industry. And per-
+                                                                                             leading independent religion.
+haps Join Together Online, which op-
+                                               With less than two percent of                 They’ve been trying for de-
+poses gun violence, could team up with
+                                           HIV-infected Zambians able to access              cades. But competition might.
+the National Rifle Association. On the
+                                           antiretrovirals, plans were announced on          Compared to the celebrities
+other hand, maybe not.
+                                                                                             who’ve been hawking Scien-
+                                           Tuesday to begin testing traditional
+                                                                                             tology since the ‘80s - Tom
+                                           medicines as an alternative treatment for
+Dietary supplements:                                                                         Cruise, John Travolta and
+                                           the pandemic.                                     Kirstie Alley - the recent con-
+Consumer Reports lists the
+                                                                                             verts to kabbalah study pack far
+“dirty dozen.”                                 Dr Patrick Chikusu, head of the de-           brighter starpower: Ashton &
+                                           partment of pharmacy at the University            Demi, Madonna and even
+   A cover story in the May issue of       of Zambia (UNZA), and chairman of the             Britney Spears.
+Consumer Reports identifies 12 supple-     National Aids Council (NAC) Technical
+ments that should be banned, increasing    Working Group on Traditional and Al-             “Positive energy” kabbalah water is
+pressure to amend or repeal the obscene    ternative Remedies, said orthodox medi-      the draw at “this one-story former youth
+1994 Dietary Supplement and Health         cines on their own had failed to contain     center that combines Spanish missionary
+Education Act (WN 02 Jan 04).              the rising number of HIV/AIDS deaths,        architecture with Taco Bell.” Kabbalah
+                                           and it was time alternative medicines        water claims to cure cancer and is only
+    Bob Park can be reached via email      were tested for their efficacy in treating   $3 per 1.5 liters. Sure beats chemo at
+at opa@aps.org                             the disease.                                 twice the price.                       r
+North Texas Skeptics
+P.O. Box 111794
+Carrollton, Texas 75011-1794
+
+
+
+
+                                                                                                               FIRST CLASS
+
+
+
+
+Address Correction Requested
+
+
+
+
+ Application for Membership
+
+                                                                                                   Indicate your choice:
+  Name ______________________________________________________
+                                                                                                   Member: A voting member and newsletter
+  Address ____________________________________________________                                     recipient. Family privileges included.
+  City ______________________________ State _________Zip ________                                  Annual dues $35.00
+  E-Mail address________________________________________________                                   Newsletter recipient: No membership
+  Home Phone ______________________ Work Phone _______________                                     privileges. Annual subscription
+                                                                                                   rate $15.00
+  Occupation __________________________________________________
+  Special expertise and/or interests ________________________________                              Receive a $5 discount on either of the two
+                                                                                                   newsletter subscription levels above by
+                                                                                                   choosing to receive your newsletter
+  Name _______________________________________________________                                     by e-mail only.
+  Address _____________________________________________________                                    Introduce a friend to The North Texas
+  City ______________________________State __________Zip ________                                  Skeptic: Let us send a FREE three-month
+                                                                                                   gift subscription of The Skeptic to
+  Membership agreement:                                                                            this individual (or institution).
+
+  Yes, I agree with your purposes in exploring paranormal and pseudoscientific claims from a       Enclosed is a tax-deductible donation
+  responsible and scientific point of view, and while I do not endorse the a priori rejection of   to The North Texas Skeptics in the
+  paranormal phenomena and pseudoscientific claims, I believe that such claims must be             amount of $_________.
+  subjected to the fair and systematic testing which rational enquiry demands.
+                                                                                                   Bill me: Please bill me for the
+                                                                                                   choices I have made above.
+  Signature _________________________________Date ________________
+
+  The North Texas Skeptics, P.O. Box 111794, Carrollton, Texas 75011-1794 (972) 306-3187                     www.ntskeptics.org

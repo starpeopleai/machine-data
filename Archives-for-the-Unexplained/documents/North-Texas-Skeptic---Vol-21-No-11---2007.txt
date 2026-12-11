@@ -1,0 +1,450 @@
+{"schema": "ufo-files-archive-ocr/v1", "engine": "source-text-extraction/v4", "engine_mode": "embedded-text", "source_file": "Archives-for-the-Unexplained/documents/North-Texas-Skeptic---Vol-21-No-11---2007.pdf", "source_sha256": "4546c80f514323225ef4a09f76d45bdea2dbf6ecddf67a58a2a484fd43a553be", "source_bytes": 176524, "source_mtime": 1796754852, "source_mtime_ns": 1796754852498776560, "source_ctime_ns": 1796754853504644128, "source_hash_basis": "archived-file", "created_utc": "2026-12-08T19:00:40.582228+00:00"}
+
+Volume 21                  November 2007                    Number 11                           http://www.ntskeptics.org
+
+
+
+
+No Free Lunch                                                                                  EVENTS CALENDAR
+
+Why William Dembski thinks mathematics proves ID
+(and why he’s wrong)                                                                           November
+                                                                                               Program
+by John Brandt
+                                                                                               Saturday, 10 November 2007
+                                                                                               2 PM
+
+A        favorite tactic of creationists arguing against evolution has long been the “judo
+argument.” A judo argument (a term coined by the late science-fiction author and sci-
+                                                                                               Center for Nonprofit
+                                                                                               Management 2900 Live Oak
+                                                                                               Street in Dallas
+ence popularizer Isaac Asimov) is an argument that evolution violates some theorem or
+scientific law that’s even more firmly established than evolution itself; therefore, the ar-
+gument goes, evolution is no more scientific than creationism.                                 The Secret
+                                                                                               Erling Beck will tell how
+     The judo argument most familiar to the public, of course, is that evolution violates      “The Secret” mixes self help with
+the second law of thermodynamics. But this is easily refuted: the second law of                mysticism.
+thermodynamics doesn’t prohibit spontaneous local decreases in entropy (as in the
+highly organized winds of a hurricane, or the highly organized structure of a living
+organism) provided they are offset by an equal or greater entropy increase elsewhere (in       Social
+the case of the hurricane or green plants, absorption of short wavelengths of sunlight
+and the emission of longer far-infrared wavelengths). Less-sophisticated creationists          Dinner/Board
+still make this argument, but Intelligent Design (ID) advocates rarely do so anymore.          Meeting
+    ID’s fundamental argument, of course, is that living things have features (such as
+bacterial flagella) that could not have evolved through natural selection because they         Saturday, 17 November 2007
+are “irreducibly complex;” that is, any simpler version of the feature would supposedly        7 PM
+perform no useful function and therefore, could not be selected for naturally. But that
+argument has an obvious problem: there’s no proof that bacterial flagella are irreducibly      Good Eats
+complex, so ID proponents are reduced to arguing that no one has thought of a plausible        6950 Greenville Avenue in
+means for them to have evolved. Since “plausible” is in the eye of the beholder, this is       Dallas
+essentially a “God of the gaps” argument, and biologists have been disconcertingly
+successful at filling in those gaps. Wouldn’t it be better if there were something like the    Let us know if you are coming.
+second law of thermodynamics that proved life was irreducibly complex?                         We need to reserve a table.
+                                                                                               214-335-9248
+Page 2                                                    The North Texas Skeptics                                  November 2007
+
+
+                                                                     This is what William Dembski claims to have found, in the form of
+                                                                  an obscure pair of theorems from computer science (a branch of
+    North Texas                                                   mathematics dealing with what computers can and cannot do) called the
+  Skeptics                                                        No Free Lunch (NFL) theorems. This is a particularly insidious judo
+                                                                  argument because:
+
+                                                                      l The NFL theorems are, like all mathematical theorems, provably
+                          Officers                                        correct: unlike even the second law of thermodynamics, there is
+                                                                          no possibility they could be falsified.
+  President · · · · · · · · · · · · · · · · · John Brandt
+  Vice President · · · · · · · · · · · Kristine Danowski
+  Secretary· · · · · · · · · · · · · · · · · · Mike Selby
+                                                                      l The NFL theorems are quite technical and therefore easy to
+  Treasurer · · · · · · · · · · · · · · · · · Mark Meyer                  misunderstand (or to mischaracterize).
+
+                            Staff
+                                                                  Search problems
+  Newsletter Editor · · · · · · · · · · · · Keith Blanton
+  Webmaster · · · · · · · · · · · · · · · · John Blanton              The NFL theorems deal with two related kinds of problems in
+  Meetings and Social Director · · · · · · · Mike Selby           computer science: search and optimization. Search refers to the problem
+                                                                  of finding a path from a given starting point to one of a set of “goal
+                   Board of Directors
+                                                                  states.” A couple of everyday examples are unscrambling a Rubik’s
+                                                                  Cube and winning a game of chess. With the Rubik’s Cube, the starting
+       Laura Ainsworth, Daniel Barnett, Virginia Barnett,         point is a scrambled cube, and the goal state is the unscrambled cube,
+  Erling Beck, John Blanton, John Brandt, Kristine
+  Danowski, Prasad Golla, Elizabeth Hittson, Jack Hittson,        where each side is a single solid color. With chess, the starting point is
+  Claudia Meek, Pat Reeder, and Mike Selby                        the familiar arrangement of pieces at the beginning of the game; the goal
+     Directors Emeritus Tony Dousette, Ron Hastings,
+                                                                  states are board positions in which your opponent is checkmated.
+  Mark Meyer, John Thomas, Joe Voelkering, and Mel
+  Zemek                                                               To study search problems, computer scientists use a simple
+                                                                  abstraction called a graph. A graph is defined mathematically as two
+        Scientific and Technical Advisors                         sets: a set of nodes and a set of pairs of nodes called arcs. A graph’s
+                                                                  nodes represent a search problem’s various states, and its arcs represent
+                                                                  valid moves between those states. Graphs for some problems have
+  Joe Barnhart, Professor of Philosophy                           “one-way” arcs (for example, in chess, certain moves can’t be undone;
+  Raymond A. Eve, Ph.D., Professor of Sociology, UT
+  Arlington                                                       pawns can move forward but not backward, and captured pieces can’t be
+  Timothy N. Gorski, M.D., Physician                              “uncaptured”), so in general, arcs are “ordered” pairs of nodes: each arc
+  Ronnie J. Hastings, Ph.D., Science Teacher                      has a “from” node and a “to” node, and an arc in the reverse direction
+  Anthony P. Picchioni, Ph.D., Licensed Professional
+  Counselor
+                                                                  may or may not exist. A path is a sequence of nodes, each of which has
+  James Rusk, Director, Russell Planetarium                       an arc leading from the previous to the next.
+  Lakshman S. Tamil, Ph.D., Engineer
+  John Thomas, Attorney                                               Given that definition, solving a search problem is equivalent to
+                                                                  finding a path from the node representing the starting point to one of the
+       The North Texas Skeptics is a tax-exempt                   nodes representing a goal state. Obviously, for a complex problem like a
+  501 (c) (3) scientific and educational organization. All        game of chess or a Rubik’s Cube, the sets of nodes and arcs will be very
+  members receive the NTS newsletter and may attend
+  NTS functions at which admission is charged at no or            large; but given enough time and paper, in theory they could be written
+  reduced cost. In addition, members will receive mailings        out for any imaginable problem.
+  on topics of current interest or social events.
+                                                                      Computer programmers use a variety of procedures (called
+      Our newsletter, The North Texas Skeptic, is
+  published monthly by The North Texas Skeptics,                  algorithms) to “teach” computers to solve problems. For search
+  P.O. Box 111794, Carrollton, Texas 75011-1794.                  problems, the most general search algorithm is called a “blind” search. A
+                                                                  blind search incorporates no knowledge specific to the problem to be
+      Permission to reprint: Articles in The North Texas
+  Skeptic may be reprinted without further permission,            solved; therefore, it can search any graph.
+  provided that The Skeptic is credited as the source, the
+  mailing address above is listed, and a copy of the                  A blind search is easy to describe: the computer simply examines all
+  publication containing the reprint is sent to the Editor.
+  Opinions expressed in The Skeptic are those of the
+                                                                  nodes that can be reached from the starting node by traversing a single
+  individual authors and do not necessarily reflect the           arc, then all nodes that can be reached from those nodes, etc. until a goal
+  views of The North Texas Skeptics. Contents and logo            node is found.
+  © 2007 by North Texas Skeptics.
+November 2007                                    The North Texas Skeptics                                                      Page 3
+
+    A blind search works well for simple problems. Not only          small or large) value for a complicated mathematical function,
+does it find a solution if one exists, it always finds a solution    perhaps while obeying certain constraints. A simple everyday
+with the fewest possible moves! But for complex problems like        example might be trying to order the least expensive meal at a
+a Rubik’s Cube, it’s completely impractical: there are just too      restaurant that met some minimal nutritional requirements (say,
+many possibilities for any real computer to consider in a            between 500 and 800 calories, at least 10 grams of protein, etc.).
+realistic amount of time. To solve complex problems like the         You would need to consider various combinations of entrees,
+Rubik’s Cube, a special-purpose algorithm is used instead – one      side dishes, and beverages, including any “combos” offered by
+that is written specifically to solve Rubik’s Cube problems and      the restaurant, to get the best deal.
+nothing else.
+                                                                         A search problem can be considered a special case of an
+    So an obvious question is: Does a general-purpose algorithm      optimization problem by simply declaring a function F(x) to be
+exist, which can efficiently solve complex problems like the         minimized, where x is the sequence of moves from the starting
+Rubik’s Cube? To get a handle on this question, note that for a      point, and F(x) is 0 if that sequence leads to a goal state, and 1 if
+given number of nodes, there are only a finite number of             it doesn’t. (In practice, a more “informative” function is usually
+possible graphs. (To be precise, there are 2n(n-1) possible graphs   used which decreases in value as the state reached by the
+having n nodes.) Thus, it’s meaningful to talk about “all            sequence gets “closer” to a goal state.)
+possible search problems” of a given size.
+                                                                          There is a No Free Lunch Theorem for optimization
+   The No Free Lunch Theorem for Search simply states that           corresponding to the one for search, which states there is no
+no computer algorithm will consistently outperform the blind         general-purpose optimization algorithm that consistently
+search algorithm, when averaged over all possible graphs             outperforms the “blind” method of simply trying all possible
+containing a given number of nodes.                                  combinations and selecting the best one. This is easy to prove:
+                                                                     if there were a “free lunch” algorithm for optimization, it could
+    At first glance, this would seem to be bad news for the field    be used for searches also, by using it to optimize the simple
+of artificial intelligence, because no matter how cleverly a         function F(x) described above. But we already know there’s no
+computer is programmed, there are bound to be some search            “free lunch” for search; therefore, there can’t be one for
+problems it can’t solve in any practical amount of time. So are      optimization either.
+computer programs destined to be “idiot savants,” good at, say,
+solving Rubik’s Cube, but completely stumped when                        This is where Dembski thinks he’s disproved evolution.
+confronted with Rubik’s Revenge?                                     Dembski thinks of biological fitness as a function to be
+                                                                     optimized, and variation plus natural selection as an
+    Maybe not. One important thing to notice about “all possible     optimization algorithm. “Aha,” he says, “the No Free Lunch
+graphs” of a given size is that the vast majority consists of        Theorem proves evolution can’t optimize fitness any better than
+complete randomness; there’s no rhyme, reason, or pattern to         blindly trying, say, all possible DNA sequences, and we know
+the way the various nodes are interconnected by arcs. (Finding a     this is hopeless! Therefore, evolution can’t possibly work; an
+path through a maze is an example of such a “random”                 Intelligent Designer must be involved.”
+problem.) Even we intelligent humans have to resort to blind
+search when confronted with such problems; we shouldn’t be               But Dembski forgets that the same considerations apply to
+surprised that computers do also.                                    the optimization theorem as to the search theorem. The
+                                                                     overwhelming majority of possible optimization problems are
+    So it may indeed be possible to program a computer to            completely random, and we wouldn’t expect there to be any
+efficiently solve the broad array of problems we humans can          way to solve them other than blindly trying every combination.
+figure out. The No Free Lunch Theorem for Search may be              But just as we humans can usually solve real-world search and
+merely a theoretical result with little practical consequence.       optimization problems despite No Free Lunch, it’s perfectly
+                                                                     plausible that evolution could solve the real-world problem of
+    To be fair, there are a few search problems that act like        optimizing biological fitness. (Note that optimization problems,
+random graphs even though they’re not. Indeed, the entire field      including biological survival, usually don’t require the absolute
+of cryptography is based on the difficulty of solving such           best solution, but only a solution that’s “good enough,” which
+problems. But these problems seem to be very much the                makes optimization substantially easier than it might otherwise
+exception rather than the rule.                                      be.)
+
+Optimization problems                                                    Indeed, computer programmers often use “evolutionary
+                                                                     algorithms,” which mimic biological evolution, to solve
+    Optimization refers to the problem of finding a set of values    optimization problems efficiently, even when a systematic
+that produce a minimum or maximum (or at least, a suitably           method for finding a good solution is far from obvious.
+Page 4                                          The North Texas Skeptics                                   November 2007
+
+    Dembski is aware that evolutionary algorithms exist, and          At this point, I tried to stop rolling my eyes. Here was yet
+that they often work well. He charges that they work because      another quack claiming a medical-establishment conspiracy to
+computer programmers “smuggle” the desired solution into          conceal the benefits of an unconventional method. It was so
+their programs. But this is ridiculous: why on earth would we     stereotypical that I had to try not to laugh.
+bother with evolutionary algorithms if we knew of a more
+straightforward technique to get a good answer? Computer              John asked me and the other guest to volunteer for his
+programmers don’t use evolutionary algorithms just to prove       dowsing. He assured us it was painless and noninvasive.
+evolution works; they use evolutionary algorithms because that    Comparing it to water dowsing, he told us that he can find
+technique is often the only technique known for finding good      impurities in the blood that are characteristic of disease.
+solutions to some problems. The fact that they work even when     Needless to say, I was reluctant to appear to support this
+the programmer has no idea how to find a solution directly is     chicanery. Had I known in advance the topic would be
+good evidence that Dembski is wrong.                              something as ridiculous as medical dowsing, I would not have
+                                                             r    attended. I guess Diane kept the topic a surprise for a reason.
+
+   John Brandt is President of the North Texas Skeptics.             The other attendee volunteered to be dowsed. John then
+                                                                  took out his dowsing rod. Larger than a typical water dowsing
+                                                                  rod, it looked like a tree branch and was forked at one end.
+                                                                  John asked the volunteer to sit in a straight-backed chair,
+                                                                  “center” herself, and relax. He again assured her that the
+                                                                  process was painless, although he said she might feel a tingling
+An encounter with medical                                         sensation as he uncovered her trouble spots.
+
+dowsing                                                               Starting at the volunteer’s head, John slowly ran the
+                                                                  dowsing rod over one side of her body, then the other. He kept
+                                                                  the rod about eight inches away from her body. When he
+by Kristine Danowski                                              reached a major organ, he paused the rod and said he felt
+                                                                  something was awry. He asked the volunteer if she “ever had
+                                                                  trouble” with the area in question. He seemed to be merely cold
+                                                                  reading for common illnesses as he waved the rod over a
+W        hen I first moved to Arizona, I didn’t know many peo-
+ple there. So when my neighbor “Diane” introduced herself and
+                                                                  particular spot on her body.
+
+                                                                      For example, John asked her if she ever had had headaches.
+invited me to a Native American lecture, I decided to go. My
+                                                                  Who hasn’t had a headache? Moving down to her neck, he
+neighbor said I would be very impressed with it, and she wanted
+                                                                  asked about neck problems; she revealed she had had whiplash
+to leave the details a surprise. Okay, I said, what the heck.     from an automobile accident several years previously. At her
+                                                                  throat he asked her if she had had her tonsils out; she said yes.
+    There was only one other person there besides me, the         What a surprise - someone who’s had her tonsils out. When he
+presenter, and Diane. At first I felt bad, but then I was glad.   reached her heart, he asked her about heart problems. When he
+The presenter was Diane’s husband “John,” who said he was         reached her abdomen, he asked her about stomach problems.
+half-Cherokee. John told us he was an ordained minister in a      She admitted to a tummy ache or two. Again, who hasn’t had
+church he started himself, and the church combined Cherokee       indigestion or a stomach ache? John asked her if she had had
+religion with Christianity. John described how he and his         her appendix out; she said yes. When he moved the rod over
+followers were persecuted in the USA and even banned from         her lower back, he asked her about backaches. Again, many
+Mexico. To me it sounded bizarre. However, the more bizarre       people have had back pain; it’s not an uncommon problem.
+was yet to come.                                                  Never did John ask about a specific illness, such as ulcers or
+                                                                  arthritis.
+    John told us that he was a medical dowser. He used his holy
+dowsing rod to detect illnesses in humans and other animals.          When the volunteer answered his questions affirmatively,
+John warned us that the “medical establishment” and the “AMA      John claimed success. When she answered negatively, as she
+[presumably the American Medical Association]” have attacked      did most of the time, he merely moved on. This is typical of
+him personally for his medical dowsing. To make matters           cold readers. At the end of the demonstration, the volunteer
+worse, John asserted that people have also made racist remarks    said that John correctly revealed many medical problems. She
+to him about his medical dowsing, which he claimed was a          seemed very impressed and enthusiastic about medical dowsing.
+Cherokee tradition. He told us that he pitied all his woefully    She confirmed that she felt tingling when John hovered the
+misguided critics.
+November 2007                                    The North Texas Skeptics                                                     Page 5
+
+dowsing rod over her trouble spots. She did not seem to notice          “I guess so.”
+that she had confirmed his guesses.
+                                                                        “Did you feel anything when I dowsed you? It was painless,
+    Then John and Diane urged me to be dowsed. I declined,           wasn’t it?” he persisted.
+but then I thought I could at least inject some critical thinking
+into this ridiculous scene. So I decided to try it. Sitting in the      “Feel anything? You just waved a stick over me. Why
+chair, I took a few deep breaths and put on my game face. John       should that hurt?” I asked reasonably.
+commenced his dowsing. I must admit the whole process gave
+me the creeps.                                                           Diane chimed in. “Aren’t you glad John helped you? He
+                                                                     did this for you for free. Usually you have to pay $175.”
+   Waving his big stick over my head, John asked me if I had
+ever had headaches. “You’re the psychic. You tell me,” I told            One hundred seventy-five dollars for some guy to spend 10
+him.                                                                 minutes waving a big stick over you, I thought angrily. I knew
+                                                                     there had to be a catch. John and Diane seemed sincere, but of
+  John was genuinely surprised. “You’re not going to help            course that was meaningless. Clearly they were not altruists.
+me?” he laughed uncertainly.
+                                                                         I explained to them that John was merely cold reading,
+  “Nope. Why should you need any help? You’re the psychic.           claiming credit for his hits, and ignoring his misses, of which
+You tell me,” I repeated.                                            there were considerably more than hits. Far from helping us,
+                                                                     John didn’t tell the first volunteer anything she didn’t already
+   “Oh, I didn’t know you were one of those,” John said a bit        know. I told them I could do the same thing. Although I
+crossly.                                                             remained cordial, John was insulted. He told me he had had
+                                                                     training and “a special gift” from his Cherokee ancestors which
+   Well, I didn’t know you were one of those, either, I thought.     I could never attain. He implied I was a racist, yet I never once
+                                                                     mentioned his ethnicity, nor did doing so occur to me. There is
+                                                                     a distinct difference between racism and legitimate criticism.
+    John continued his medical dowsing. Honestly, I expected
+him to stop and claim that my negative vibes or something was             I responded that John didn’t tell me or the other attendee
+interfering with him. But he persevered; maybe he thought I          anything specific. What exactly are “spleen problems,” for
+would relent as he continued. But I didn’t. As he did with the       example? Should I see a doctor? If John could truly diagnose
+previous volunteer, he hovered his dowsing rod over me and           illness, he would be specific. Instead John was deliberately
+asked if I had any problems with the area in question. I always      vague, whether he realized it or not, so that the dowsees would
+answered “you’re the psychic. You tell me.” He then moved            fill in the blanks. I should add that I was not confrontational or
+the rod down to the next area and the next question.                 accusatory at all; I remained conversational and mildly
+                                                                     interested. John replied that for detailed diagnoses, we would
+    When John and his dowsing rod arrived at my abdomen,             have to return for a more thorough dowsing, which of course
+something strange happened (as if this wasn’t strange enough.)       cost more money. What he gave us here was a quick
+John asked me if I ever had had spleen problems. I repeated my       demonstration.
+usual answer, but John kept the rod hovering over my abdomen.
+“I feel some strong vibrations from your spleen. Are you sure            I asked John if he had ever been tested scientifically. Had
+you’ve never had any spleen problems?” I repeated my mantra.         he ever had his “diagnoses” confirmed by medical
+“Well, I feel you have some spleen problems,” he said                professionals? Was his accuracy ever evaluated in a
+somewhat impatiently. When I neither confirmed nor denied            double-blind trial? John and Diane were dumbfounded.
+his claim, he moved on. Why he picked my spleen, I don’t             Clearly no one had ever questioned them so thoroughly, and I
+know. Maybe he thought he could catch me off-guard. For the          didn’t even attempt an explanation for medical dowsing’s
+record, I have never had any spleen-related medical problems.        alleged mechanism. They just looked at each other and said they
+                                                                     were trying to help people, and if I had a problem with that,
+    After claiming I had problems with my ankles, which again        then that was too bad for me. I said that if they really wanted to
+I neither confirmed nor denied, John completed his dowsing of        be sure they were helping people, they would get tested
+me. He appeared baffled with the outcome, probably because I         independently. Then I let it go. Obviously I wasn’t going to
+didn’t help him. “I really feel you have problems with your          convince them.
+spleen and ankles,” he concluded. “Other than that, you’re
+very, very healthy. You are very lucky to be so healthy.”               We all left together, and the other attendee kept looking at
+                                                                     me quizzically. I inferred that I had surprised her as well. She
+Page 6                                            The North Texas Skeptics                                   November 2007
+
+didn’t seem so enthusiastic now. Still, she said she would                 most recent experiences without looking at the person
+follow up with John another time. I never saw either of them               or talking to them. The only criteria that I know I need
+again.                                                                     is a quiet comfortable room.
+
+    For the record, I had never heard of medical dowsing before         Shirley lives in far off Nacogdoches and wants to come to
+this experience. In addition, not only did John completely miss     Dallas to give us a demo. Prasad Golla is currently negotiating
+on his guesses about me, but he also completely missed a            with Shirley on a means to evaluate her claim. Before we
+known, genuine medical problem. But I suppose discovering           actually test someone for the prize we ask them to give us a
+the latter would require a more costly dowsing.                     meaningful demonstration. By this method we have in the past
+                                                                    eliminated a number of would be claimants when they failed to
+    After the demo I saw Diane occasionally. I always greeted       demonstrate anything close to what they claimed. In fact, we
+her cheerfully, but she never socialized with me again. After a     have thus far eliminated all claimants who have submitted to
+few months, I didn’t see her at all. I asked another neighbor       this test. 1,2
+where she was. This neighbor told me that John and Diane
+moved because John was being charged with practicing                    Bob phoned from Long Island, New York. He can cure
+medicine without a license. This neighbor said that John and        people through the power of prayer. He wants us to gather a
+Diane were always trying to sell her John’s homemade                group of sick people, and he will come on down and show us
+remedies, which she never bought. Calling John a huckster, this     his stuff. Bob misunderstands. We will not be gathering a
+neighbor said that John claimed his patent medicine business        group of anybody. If Bob will only read the Challenge
+was Cherokee, and the charges against him were religious            statement, it’s up to him to work up the test. He’s going to find
+persecution.                                                        out soon enough, just as soon as he decides to quit ranting on
+                                                                    the phone and get down to business.
+   I wonder if John and Diane thought I was involved in their
+downfall. After all, I am one of those.                                 Bob makes another mistake common to nearly all claimants.
+                                                                r   He doesn’t seem to have the ability to describe exactly what he
+                                                                    can do. For example, a few months back Rosemary Hunter
+   Kristine Danowski is Vice President of the North Texas           claimed God talked to her and allowed her to read peoples
+Skeptics.                                                           minds. I had to remind Rosemary to claim only what she could
+                                                                    prove. If she were able to read my mind she would still have to
+                                                                    prove God talked to her. Rosemary’s tale is recounted in the
+                                                                    August issue of this newsletter. 3
+
+                                                                       In the mean time, events are developing. Within a few
+Energy and prayer                                                   weeks we will be able to report on progress with Shirley and
+                                                                    Bob. Stand by.
+
+by John Blanton
+                                                                                                                                      r
+
+
+S   keptics, it’s getting hectic out here.
+                                                                       John Blanton is the Webmaster of the North Texas Skeptics
+
+                                                                    References
+   It seems as long as we offer up a $12,000 reward we will
+never be lonely. Also, as long as the supply of tomfoolery          1 See the Challenge page for details:
+                                                                      http://www.ntskeptics.org/challenge/challenge.htm
+holds out. Are we worried?
+                                                                    2 See the story of Russell Shipp for another account of a failed
+   Shirley has contacted us. Here is her story:                       claimant:
+                                                                      http://www.ntskeptics.org/2003/2003may/may2003.htm
+       I was poisoned with nuclear chemical waste while in            #mind
+       the Amy. As a result, I developed brain damage. In           3 http://www.ntskeptics.org/2007/2007august/august
+       2002 I began seeing energy. As time past, I noticed            2007.htm#challenge
+       patterns in the energy. With the help of some local
+       college students, I learned how to read and understand
+       these patterns. It seems that I am now able to see and
+       understand a person’s personality, childhood and
+November 2007                                    The North Texas Skeptics                                                    Page 7
+
+
+
+  Skeptic
+  Ink
+  by Prasad Golla and
+  John Blanton.
+  © 2007. Free,
+  non-commercial reuse
+  permitted
+
+
+
+
+                                                                     Yesterday at the Carnegie Institution in Washington, Hillary
+What’s new                                                           Clinton spoke on “Reclaiming our Commitment to Science and
+                                                                     Innovation.” Her strongest words came after the speech in an
+                                                                     interview with the NY Times. She called for protection of
+by Robert Park                                                       research from “political pressure,” including restoration of cuts
+                                                                     in space-based climate research.
+[Robert Park publishes the What’s New column at
+http://www.bobpark.org/. Following are some clippings of
+interest.]
+                                                                     MALICIOUS: AUTHOR OF FRAUDULENT
+                                                                     PAPER SUES CRITIC.
+SPUTNIK AT 50: ITS INFERNAL BEEPING
+DROVE US NUTS.                                                           We’ve been reporting on the Columbia prayer study for six
+                                                                     years (WN 23 Feb 07) . It claimed that the prayers of total
+    A month later, Sputnik II was taking radiation                   strangers halfway around the world doubled the success of in
+measurements. Our embarrassment was compounded by the                Vitro fertilization. As problems showed up, one author, the
+Vanguard debacle 2 months later. But just 4 months after             Ob/Gyn Dept Chair at Columbia Univ. said he had nothing to
+Sputnik I, Explorer I detected the Van Allen radiation belts - the   do with the work, a breech of scientific ethics. Another, a
+first major discovery of what lay beyond the ionosphere. The         business-man/fertility-doctor who operates fertility clinics in
+U.S. had taken the lead in the scientific exploration of space,      Korea and California, was charged with plagiarism in Korea in
+and has never relinquished it. Forget the dogs and chimpanzees       a separate case. A third author, a parapsychologist and lawyer,
+and astronauts - the herd shot ?round the world - they have          went to federal prison for an unrelated swindling conviction.
+made no contribution at all to life here on Earth. It is our space   Meanwhile, Bruce Flamm, clinical professor of Ob/Gyn at U.C.
+machines that expand our knowledge of the universe and enrich        Irvine, who uncovered much of this, thought the J. of
+our lives. We urgently need more space machines to tell us           Reproductive Medicine should pull the paper, and Columbia
+what’s happening to Earth                                            should disavow it - neither happened. So Flamm kept up the
+                                                                     pressure. The result? Kwang Y. Cha, the fertility-clinic
+                                                                     operator, is suing Flamm for defamation. The infamous paper,
+                                                                     meanwhile, can still be found at the Journal site
+POLITICAL SCIENCE: SCIENCE HELD                                      http://www.reproductivemedicine.com/Features/2001/2001Sep.
+HOSTAGE TO POLITICS.                                                 htm.
+
+   How did Sputnik II miss the Van Allen belts, you might
+wonder? The data recorder on board wasn’t working. Scientists
+                                                                                                                                    r
+wanted to delay launch to make repairs. Khrushchev refused -
+he was headed to an important international conference and              Bob Park can be reached via email at
+wanted to announce another success. Thus, at the dawn of the         whatsnew@bobpark.org
+Space Age, science was already held hostage to politics.
+North Texas Skeptics
+P.O. Box 111794
+Carrollton, Texas 75011-1794
+
+
+
+
+                                                                                                               FIRST CLASS
+
+
+
+
+Address Correction Requested
+
+
+
+
+ Application for Membership
+
+                                                                                                   Indicate your choice:
+  Name ______________________________________________________
+                                                                                                   Member: A voting member and newsletter
+  Address ____________________________________________________                                     recipient. Family privileges included.
+  City ______________________________ State _________Zip ________                                  Annual dues $35.00
+  E-Mail address________________________________________________                                   Newsletter recipient: No membership
+  Home Phone ______________________ Work Phone _______________                                     privileges. Annual subscription
+                                                                                                   rate $15.00
+  Occupation __________________________________________________
+  Special expertise and/or interests ________________________________                              Receive a $5 discount on either of the two
+                                                                                                   newsletter subscription levels above by
+                                                                                                   choosing to receive your newsletter
+  Name _______________________________________________________                                     by e-mail only.
+  Address _____________________________________________________                                    Introduce a friend to The North Texas
+  City ______________________________State __________Zip ________                                  Skeptic: Let us send a FREE three-month
+                                                                                                   gift subscription of The Skeptic to
+  Membership agreement:                                                                            this individual (or institution).
+
+  Yes, I agree with your purposes in exploring paranormal and pseudoscientific claims from a       Enclosed is a tax-deductible donation
+  responsible and scientific point of view, and while I do not endorse the a priori rejection of   to The North Texas Skeptics in the
+  paranormal phenomena and pseudoscientific claims, I believe that such claims must be             amount of $_________.
+  subjected to the fair and systematic testing which rational enquiry demands.
+                                                                                                   Bill me: Please bill me for the
+                                                                                                   choices I have made above.
+  Signature _________________________________Date ________________
+                                                                                                             www.ntskeptics.org
+  The North Texas Skeptics, P.O. Box 111794, Carrollton, Texas 75011-1794 (972) 306-3187

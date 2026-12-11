@@ -1,13 +1,13 @@
 {
-  "created_at": "2026-09-06T09:27:30Z",
+  "created_at": "2026-12-09T10:42:05Z",
   "input_segments": 4,
   "kept_segments": 4,
   "removed_repeated_filler_segments": 0,
   "long_gaps": [
     {
       "start": 7900,
-      "end": 39720,
-      "duration_ms": 31820
+      "end": 39740,
+      "duration_ms": 31840
     },
     {
       "start": 41360,
@@ -20,5 +20,7 @@
       "duration_ms": 40340
     }
   ],
-  "removed_repeated_filler": []
+  "removed_repeated_filler": [],
+  "removed_empty_segments": 0,
+  "empty_segments": []
 }

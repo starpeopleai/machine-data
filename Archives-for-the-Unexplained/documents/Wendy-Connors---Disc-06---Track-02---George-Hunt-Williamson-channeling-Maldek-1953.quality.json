@@ -1,7 +1,7 @@
 {
-  "created_at": "2026-09-24T09:59:01Z",
+  "created_at": "2026-12-09T16:29:35Z",
   "input_segments": 170,
-  "kept_segments": 170,
+  "kept_segments": 151,
   "removed_repeated_filler_segments": 0,
   "long_gaps": [
     {
@@ -85,5 +85,103 @@
       "duration_ms": 30600
     }
   ],
-  "removed_repeated_filler": []
+  "removed_repeated_filler": [],
+  "removed_empty_segments": 19,
+  "empty_segments": [
+    {
+      "line_number": 95,
+      "start": 884280,
+      "end": 884280
+    },
+    {
+      "line_number": 96,
+      "start": 884280,
+      "end": 884280
+    },
+    {
+      "line_number": 97,
+      "start": 884280,
+      "end": 884280
+    },
+    {
+      "line_number": 98,
+      "start": 884280,
+      "end": 884280
+    },
+    {
+      "line_number": 99,
+      "start": 884280,
+      "end": 884280
+    },
+    {
+      "line_number": 100,
+      "start": 884280,
+      "end": 884280
+    },
+    {
+      "line_number": 101,
+      "start": 884280,
+      "end": 884280
+    },
+    {
+      "line_number": 102,
+      "start": 884280,
+      "end": 884280
+    },
+    {
+      "line_number": 103,
+      "start": 884280,
+      "end": 884280
+    },
+    {
+      "line_number": 104,
+      "start": 884280,
+      "end": 884280
+    },
+    {
+      "line_number": 105,
+      "start": 884280,
+      "end": 884280
+    },
+    {
+      "line_number": 106,
+      "start": 884280,
+      "end": 884280
+    },
+    {
+      "line_number": 107,
+      "start": 884280,
+      "end": 884280
+    },
+    {
+      "line_number": 108,
+      "start": 884280,
+      "end": 884280
+    },
+    {
+      "line_number": 109,
+      "start": 884280,
+      "end": 884280
+    },
+    {
+      "line_number": 110,
+      "start": 884280,
+      "end": 884280
+    },
+    {
+      "line_number": 145,
+      "start": 1220640,
+      "end": 1220640
+    },
+    {
+      "line_number": 146,
+      "start": 1220640,
+      "end": 1220640
+    },
+    {
+      "line_number": 147,
+      "start": 1220640,
+      "end": 1220640
+    }
+  ]
 }
