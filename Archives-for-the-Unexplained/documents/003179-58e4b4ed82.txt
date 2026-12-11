@@ -1,32 +1,79 @@
-{"schema": "ufo-files-archive-ocr/v1", "engine": "source-text-extraction/v4", "engine_mode": "embedded-text", "source_file": "Archives-for-the-Unexplained/documents/003179-58e4b4ed82.pdf", "source_sha256": "3531b97e782de88fe7b80a606b367c0edac284a3ad9cd9b204c8bddb278e3ea1", "source_bytes": 164265, "source_mtime": 1790775316, "source_mtime_ns": 1790775316676233753, "source_ctime_ns": 1790775316707945145, "source_hash_basis": "archived-file", "created_utc": "2026-10-26T17:27:39.361501+00:00"}
+{"collection": "UFO Files Data Archive", "created_utc": "2026-12-11T04:14:19Z", "dpi": 600, "engine": "mac-m3-imagemagick-tesseract-vision-ocr", "engine_mode": "ocr", "lang": "eng", "pages": 1, "preprocessing": "imagemagick target 600dpi (oversized page boxes bounded to 40 megapixels and 9000 pixels per edge): plain gray/auto-orient plus deskew/normalize/contrast/threshold variants; scored Apple Vision OCR and tesseract psm candidates", "schema": "ufo-files-archive-ocr/v1", "source_bytes": 164265, "source_ctime_ns": 1796672890407860853, "source_file": "Archives-for-the-Unexplained/documents/003179-58e4b4ed82.pdf", "source_mtime_ns": 1796672888879475948, "source_rel": "Archives-for-the-Unexplained/documents/003179-58e4b4ed82.pdf", "source_sha256": "3531b97e782de88fe7b80a606b367c0edac284a3ad9cd9b204c8bddb278e3ea1"}
 
-Tab. I.   Radioaktivttetsmätning vid färd Sver sjön Kölm­
-                     järv.
-
-
-    Kl*          Räkneverket»      Impuls er/min.         Anmärkning
-                 ställning
-12.44.00              00               —            överfarten börjar
-12.44.45              33               4th          Vassgränsen passera*
-12.45.45              35                2
-12.46.45              35                0
-  47.45               40                5
-   48.45              51               11
-  49.15                                             Vassgränsen passeras
-                                                    Framme ivd nedslags-
-  49.45               67                16          platsen.
-12.51.45              83                            Vid provet riktas
-                                            '       apparatfönstret pä
-12.52.45              94                11 '        nära håll mot en av
-                                          j         de upprivna näckros­
-                                                    rötterna.
-12.53.15              02                            Prov sorn föreg.
-12.54.15              22               20           mot en annan rot.
-   56.30              15               —            Återfärden börjar
-   57.15              40               33
-   57.30              51               44           Vasegränsen passera»
-   58.30              74               23
-   59.30             113               39
-13.00.30             130               17
-   01.00             139               18           Vassgriinsen passeras
-   01.30             142              ,6            Framme vid stranden.
+===== PAGE 1 =====
+{"alpha_words": 61, "chars": 653, "method": "ocr", "page": 1, "variant": "plain-vision"}
+Tab. I. Radioaktivitetemätning vid färd över sjön Kölm-
+Järv.
+KL.
+12.44.00
+12.44.45
+12.45.45
+12.46.45
+47.45
+48.45
+49.15
+49.45
+12.51.45
+12.52.45
+Räkneverketa
+ställning
+00
+33
+35
+35
+40
+51
+Impulser/min.
+Anmärkning
+Överfarten börjar
+Vasagränsen passeras
+2
+5
+11
+67
+83
+94
+16
+11
+12.53.15
+12.54.15
+56.30
+57.15
+57.30
+58.30
+59.30
+13.00.30
+01.00
+01. 30
+02
+22
+15
+40
+51
+74
+113
+130
+139
+142
+20
+Vasegränsen passeras
+Framme ivd nedslags-
+platsen.
+Vid provet riktas
+apparatfönstret på
+nira håll mot en av
+de upprivna näckros-
+rötterna.
+Prov som föreg.
+mot en annan rot.
+Aterfurden börjar
+33
+44
+2
+39
+17
+18
+• 6
+Vasegränsen passeras
+Vasegränsen passeras
+Framme vid stranden.
