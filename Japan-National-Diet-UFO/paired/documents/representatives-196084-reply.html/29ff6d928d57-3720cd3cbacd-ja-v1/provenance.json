@@ -1,0 +1,43 @@
+{
+  "schema": "multilingual-paired/v7",
+  "source_rel": "Japan-National-Diet-UFO/documents/representatives-196084-reply.html",
+  "source": {
+    "bytes": 8246,
+    "country": "JP",
+    "direct_file_url": "https://www.shugiin.go.jp/internet/itdb_shitsumon.nsf/html/shitsumon/b196084.htm",
+    "error": "",
+    "identifier": "japan-national-diet:representatives-196084-reply",
+    "institution": "National Diet of Japan",
+    "landing_page_url": "https://www.shugiin.go.jp/internet/itdb_shitsumon.nsf/html/shitsumon/196084.htm",
+    "media_type": "text/html",
+    "original_language": "ja",
+    "relative_path": "documents/representatives-196084-reply.html",
+    "retrieval": {},
+    "retry": {},
+    "rights_url": "",
+    "sha256": "29ff6d928d57f335764527acbda1a4f50b232983f50082ba2fbe09ab136f3437",
+    "source_name": "National Diet UFO questions and Cabinet replies",
+    "status": "downloaded",
+    "title": "未確認飛行物体にかかわる政府の認識に関する質問主意書（答弁）"
+  },
+  "extraction": {
+    "schema": "ufo-files-archive-ocr/v1",
+    "engine": "source-text-extraction/v4",
+    "engine_mode": "diet-html-body",
+    "source_file": "Japan-National-Diet-UFO/documents/representatives-196084-reply.html",
+    "source_sha256": "29ff6d928d57f335764527acbda1a4f50b232983f50082ba2fbe09ab136f3437",
+    "source_bytes": 8246,
+    "source_mtime": 1796970664,
+    "source_mtime_ns": 1796970664224116883,
+    "source_ctime_ns": 1796970664225301006,
+    "source_hash_basis": "download-manifest",
+    "created_utc": "2026-12-11T06:31:06.399398+00:00"
+  },
+  "ocr_sha256": "3720cd3cbacde832743ca00d8005b85b3a568ef7c0e803376b29f456596cd54a",
+  "source_sha256": "29ff6d928d57f335764527acbda1a4f50b232983f50082ba2fbe09ab136f3437",
+  "version": "multilingual-paired/ja-v1",
+  "model": "mlx-community/aya-expanse-8b-4bit",
+  "revision": "3a7cee37dd4ab4ed76642f61f6253da4748e63ba",
+  "generated_at": "2026-12-11T06:33:13Z",
+  "prompt_sha256": "308197fa5d356dd6f8422cd173eb27a7e7c048353d58f10f6548b9de470f84a9"
+}
