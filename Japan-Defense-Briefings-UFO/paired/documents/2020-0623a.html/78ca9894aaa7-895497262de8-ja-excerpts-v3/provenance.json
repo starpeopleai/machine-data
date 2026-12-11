@@ -1,0 +1,57 @@
+{
+  "schema": "multilingual-paired/v7",
+  "source_rel": "Japan-Defense-Briefings-UFO/documents/2020-0623a.html",
+  "source": {
+    "bytes": 38168,
+    "country": "JP",
+    "direct_file_url": "https://warp.ndl.go.jp/20250115/20250106202431/www.mod.go.jp/j/press/kisha/2020/0623a.html",
+    "error": "",
+    "excerpt_indices": [
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62
+    ],
+    "identifier": "japan-mod-briefings:2020-0623a",
+    "institution": "Ministry of Defense of Japan",
+    "landing_page_url": "https://www.mod.go.jp/j/press/kisha/2020/0623a.html",
+    "media_type": "text/html",
+    "original_language": "ja",
+    "relative_path": "documents/2020-0623a.html",
+    "retrieval": {
+      "method": "local-snapshot-import",
+      "snapshot_url": "https://warp.ndl.go.jp/20250115/20250106202431/www.mod.go.jp/j/press/kisha/2020/0623a.html"
+    },
+    "retry": {},
+    "rights_url": "",
+    "sha256": "78ca9894aaa7d53f0068e911681b347ece105bb1c0590c391d7ef222a74ed05c",
+    "snapshot_url": "https://warp.ndl.go.jp/20250115/20250106202431/www.mod.go.jp/j/press/kisha/2020/0623a.html",
+    "source_name": "Defense minister briefings on unidentified objects",
+    "status": "existing",
+    "title": "防衛大臣記者会見 2020/0623a"
+  },
+  "extraction": {
+    "schema": "ufo-files-archive-ocr/v1",
+    "engine": "source-text-extraction/v4",
+    "engine_mode": "defense-briefing-excerpt",
+    "source_file": "Japan-Defense-Briefings-UFO/documents/2020-0623a.html",
+    "source_sha256": "78ca9894aaa7d53f0068e911681b347ece105bb1c0590c391d7ef222a74ed05c",
+    "source_bytes": 38168,
+    "source_mtime": 1796971593,
+    "source_mtime_ns": 1796971593036990286,
+    "source_ctime_ns": 1796971593037072577,
+    "source_hash_basis": "download-manifest",
+    "created_utc": "2026-12-11T06:46:33.064723+00:00"
+  },
+  "ocr_sha256": "895497262de874e0865b8a4ca0dd07b4bfb04586308336ab890cdb807bd93214",
+  "source_sha256": "78ca9894aaa7d53f0068e911681b347ece105bb1c0590c391d7ef222a74ed05c",
+  "version": "multilingual-paired/ja-excerpts-v3",
+  "model": "mlx-community/aya-expanse-8b-4bit",
+  "revision": "3a7cee37dd4ab4ed76642f61f6253da4748e63ba",
+  "generated_at": "2026-12-11T07:17:21Z",
+  "prompt_sha256": "308197fa5d356dd6f8422cd173eb27a7e7c048353d58f10f6548b9de470f84a9"
+}

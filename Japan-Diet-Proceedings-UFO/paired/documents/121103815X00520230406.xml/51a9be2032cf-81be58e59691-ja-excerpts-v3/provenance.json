@@ -1,0 +1,47 @@
+{
+  "schema": "multilingual-paired/v7",
+  "source_rel": "Japan-Diet-Proceedings-UFO/documents/121103815X00520230406.xml",
+  "source": {
+    "bytes": 402491,
+    "country": "JP",
+    "direct_file_url": "https://kokkai.ndl.go.jp/api/meeting?issueID=121103815X00520230406&recordPacking=xml",
+    "error": "",
+    "excerpt_indices": [
+      32,
+      33
+    ],
+    "identifier": "japan-diet-proceedings:121103815X00520230406",
+    "institution": "National Diet Library",
+    "landing_page_url": "https://kokkai.ndl.go.jp/txt/121103815X00520230406/32",
+    "media_type": "application/xml",
+    "original_language": "ja",
+    "relative_path": "documents/121103815X00520230406.xml",
+    "retrieval": {},
+    "retry": {},
+    "rights_url": "https://kokkai.ndl.go.jp/api.html",
+    "sha256": "51a9be2032cfc9379ac92ceb9024f30f5082f69b7e9799c37e591a473fcb8432",
+    "source_name": "National Diet UFO/UAP proceedings",
+    "status": "downloaded",
+    "title": "2023-04-06 国会会議録（UFO・UAP関連質疑）"
+  },
+  "extraction": {
+    "schema": "ufo-files-archive-ocr/v1",
+    "engine": "source-text-extraction/v4",
+    "engine_mode": "diet-meeting-excerpt",
+    "source_file": "Japan-Diet-Proceedings-UFO/documents/121103815X00520230406.xml",
+    "source_sha256": "51a9be2032cfc9379ac92ceb9024f30f5082f69b7e9799c37e591a473fcb8432",
+    "source_bytes": 402491,
+    "source_mtime": 1796971602,
+    "source_mtime_ns": 1796971602330308591,
+    "source_ctime_ns": 1796971602554976168,
+    "source_hash_basis": "download-manifest",
+    "created_utc": "2026-12-11T06:47:40.269966+00:00"
+  },
+  "ocr_sha256": "81be58e596916b4e245d4ee4350a758f61c38e25fdac95c5d811c29bb4eed42f",
+  "source_sha256": "51a9be2032cfc9379ac92ceb9024f30f5082f69b7e9799c37e591a473fcb8432",
+  "version": "multilingual-paired/ja-excerpts-v3",
+  "model": "mlx-community/aya-expanse-8b-4bit",
+  "revision": "3a7cee37dd4ab4ed76642f61f6253da4748e63ba",
+  "generated_at": "2026-12-11T07:05:25Z",
+  "prompt_sha256": "308197fa5d356dd6f8422cd173eb27a7e7c048353d58f10f6548b9de470f84a9"
+}
