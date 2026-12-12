@@ -1,0 +1,37 @@
+{
+  "created_at": "2026-12-12T03:58:22Z",
+  "input_segments": 1993,
+  "kept_segments": 1992,
+  "removed_repeated_filler_segments": 0,
+  "long_gaps": [
+    {
+      "start": 692260,
+      "end": 720160,
+      "duration_ms": 27900
+    },
+    {
+      "start": 2259960,
+      "end": 2288700,
+      "duration_ms": 28740
+    },
+    {
+      "start": 8872780,
+      "end": 8901520,
+      "duration_ms": 28740
+    },
+    {
+      "start": 9500180,
+      "end": 9519060,
+      "duration_ms": 18880
+    }
+  ],
+  "removed_repeated_filler": [],
+  "removed_empty_segments": 1,
+  "empty_segments": [
+    {
+      "line_number": 1693,
+      "start": 8333340,
+      "end": 8333340
+    }
+  ]
+}
