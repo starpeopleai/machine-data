@@ -1,27 +1,23 @@
-{"schema": "ufo-files-archive-ocr/v1", "engine": "source-text-extraction/v4", "engine_mode": "embedded-text", "source_file": "Archives-for-the-Unexplained/documents/1954-02-15_The-Advertiser-Australia---_Saucer_-Wot-Kite.pdf", "source_sha256": "1d08e34d0dd880cf4a3d96f49dd0ed52fa4498a08f3080fc680afd0beac1ee37", "source_bytes": 89120, "source_mtime": 1790689069, "source_mtime_ns": 1790689069712411677, "source_ctime_ns": 1790689069738350737, "source_hash_basis": "archived-file", "created_utc": "2026-10-26T18:08:57.696879+00:00"}
+{"collection": "UFO Files Data Archive", "created_utc": "2026-12-12T17:49:51Z", "dpi": 600, "engine": "mac-m3-imagemagick-tesseract-vision-ocr", "engine_mode": "ocr", "lang": "eng", "pages": 1, "preprocessing": "imagemagick target 600dpi (oversized page boxes bounded to 40 megapixels and 9000 pixels per edge): plain gray/auto-orient plus deskew/normalize/contrast/threshold variants; scored Apple Vision OCR and tesseract psm candidates", "schema": "ufo-files-archive-ocr/v1", "source_bytes": 89120, "source_ctime_ns": 1796676501958794016, "source_file": "Archives-for-the-Unexplained/documents/1954-02-15_The-Advertiser-Australia---_Saucer_-Wot-Kite.pdf", "source_mtime_ns": 1796676499434721602, "source_rel": "Archives-for-the-Unexplained/documents/1954-02-15_The-Advertiser-Australia---_Saucer_-Wot-Kite.pdf", "source_sha256": "1d08e34d0dd880cf4a3d96f49dd0ed52fa4498a08f3080fc680afd0beac1ee37"}
 
-Advertiser (Adelaide, SA : 1931 - 1954), Monday 15 February 1954, page 3
-
-
-        'Saucer' Was                      Kit.
-            A     flying saucer    seen    'at
-       Lugs Bay            on   Friday night
-       is
-          believed to have been        a
-       large kite.
-          Several people saw       the
-        cite land in telephone wires
-       in Cloughton road         about
-       9.15 p.m. and      it was    re
-       moved    by a man.           ,
-
-
-
-            The     kite   appeared to be
-       illuminated and carried               a
-       model  aeroplane engine.
-
-
-
-
-National Library of Australia                                http://nla.gov.au/nla.news-article47584666
+===== PAGE 1 =====
+{"alpha_words": 67, "chars": 441, "method": "ocr", "page": 1, "variant": "plain-vision"}
+Advertiser (Adelaide, SA: 1931 - 1954), Monday 15 February 1954, page 3
+"Saucer' Was Kite
+A flying saucer seen
+at
+cars bay on Friday night
+is believed to have been a
+large kite.
+Several people saw
+kite land in tel
+the
+sphone wires
+in Cloughton road about
+9.15 p.m. and it was re-
+moved by a man.
+The kite appeared to be
+illuminated and carried
+model aeroplane engine.
+National Library of Australia
+http://nla.gov.au/nla.news-article47584666
