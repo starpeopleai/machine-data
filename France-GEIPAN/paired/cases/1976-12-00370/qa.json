@@ -1,35 +1,10 @@
 {
   "document_id": "doc-420505b0f89a1afd807f732b",
-  "findings": [
-    {
-      "added_in_translation": [],
-      "check": "times",
-      "missing_from_translation": [
-        "01:15",
-        "01:27"
-      ],
-      "segment_id": "seg-8abfc40c327f0ac9b276eac0",
-      "severity": "error",
-      "status": "mismatch"
-    },
-    {
-      "added_in_translation": [
-        "1",
-        "1",
-        "15",
-        "27"
-      ],
-      "check": "numbers",
-      "missing_from_translation": [],
-      "segment_id": "seg-8abfc40c327f0ac9b276eac0",
-      "severity": "warning",
-      "status": "mismatch"
-    }
-  ],
+  "findings": [],
   "page_count_match": true,
   "schema": "ufo-files-french-translation-qa/v1",
   "segment_count_match": true,
   "source_language": "fr-FR",
-  "status": "needs-review",
+  "status": "pass",
   "target_language": "en"
 }

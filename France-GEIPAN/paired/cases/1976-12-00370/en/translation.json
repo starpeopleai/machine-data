@@ -43,15 +43,15 @@
           "field": "region",
           "page_id": "page-452e0f0ea9478fbc43d2f4a4",
           "qa_findings": [],
-          "review_status": "machine-unreviewed",
+          "review_status": "not-required",
           "segment_id": "seg-2a38d0f9875fc4285c4fa624",
           "segment_index": 3,
           "source_segment_id": "seg-2a38d0f9875fc4285c4fa624",
           "source_text_sha256": "c90eb06cbbee3a1d9a057c232e87081fbc882766578c9e8a1249bfef9fb1fd1c",
           "start_ms": null,
-          "status": "machine-unreviewed",
-          "text": "Region: Corsica",
-          "translation_text_sha256": "8cb8aaa2db7d9ae385ed8284fe0891e5bd06f7c2375984da37b0b1ecfdac88cc"
+          "status": "not-required",
+          "text": "Region: Corse",
+          "translation_text_sha256": "41f3899875e01eba09a7d7e4e8738fdcc03fa7099b8a7b8d0b87c3014f52a235"
         },
         {
           "end_ms": null,
@@ -59,15 +59,15 @@
           "field": "department",
           "page_id": "page-452e0f0ea9478fbc43d2f4a4",
           "qa_findings": [],
-          "review_status": "machine-unreviewed",
+          "review_status": "not-required",
           "segment_id": "seg-4eb9f872bfcdc61b622681c4",
           "segment_index": 4,
           "source_segment_id": "seg-4eb9f872bfcdc61b622681c4",
           "source_text_sha256": "56d9d123dfb77bf5734453dcef984a43c69862d483a7211d8179fa0cb9edf318",
           "start_ms": null,
-          "status": "machine-unreviewed",
-          "text": "Department: South Corsica",
-          "translation_text_sha256": "9ba89717a851afcdfbf3f1441d1deb2dfa5bf6e6e3f38330982b145f3b2ce226"
+          "status": "not-required",
+          "text": "Department: Corse-du-Sud",
+          "translation_text_sha256": "acaa7ba6fcd8ee6cd3922ecb98eaddec2c65d1c557d61279dbfcebf78c4fac49"
         },
         {
           "end_ms": null,
@@ -82,8 +82,8 @@
           "source_text_sha256": "af3c393e0cd98390c556fb921630c5c6f7383d31ac86d78af17576637a6e230b",
           "start_ms": null,
           "status": "machine-unreviewed",
-          "text": "Classification: A (Unclassified)",
-          "translation_text_sha256": "450a8e10fb4b2312baf262f45436f2fa2cfc060460470e5168c7ac58772230cb"
+          "text": "Classification: A",
+          "translation_text_sha256": "af3c393e0cd98390c556fb921630c5c6f7383d31ac86d78af17576637a6e230b"
         },
         {
           "end_ms": null,
@@ -123,15 +123,15 @@
           "field": "documents",
           "page_id": "page-452e0f0ea9478fbc43d2f4a4",
           "qa_findings": [],
-          "review_status": "machine-unreviewed",
+          "review_status": "not-required",
           "segment_id": "seg-2201203681548084b3affd84",
           "segment_index": 8,
           "source_segment_id": "seg-2201203681548084b3affd84",
           "source_text_sha256": "1f16f143ff4d14fc13b964f19178e6903377b5f82c71ac558050fa41a8ab01d2",
           "start_ms": null,
-          "status": "machine-unreviewed",
-          "text": "Documents: PV n° 507 (1976309134).pdf",
-          "translation_text_sha256": "5741923359e84b4c004f9a681f7a53ba49a94958dea975a8fffa92976f7fd549"
+          "status": "not-required",
+          "text": "Documents: PV n°507 (1976309134).pdf",
+          "translation_text_sha256": "1f16f143ff4d14fc13b964f19178e6903377b5f82c71ac558050fa41a8ab01d2"
         },
         {
           "end_ms": null,
@@ -139,13 +139,13 @@
           "field": "testimonies",
           "page_id": "page-452e0f0ea9478fbc43d2f4a4",
           "qa_findings": [],
-          "review_status": "machine-unreviewed",
+          "review_status": "not-required",
           "segment_id": "seg-42bd9fda46bf0b961c59d6a4",
           "segment_index": 9,
           "source_segment_id": "seg-42bd9fda46bf0b961c59d6a4",
           "source_text_sha256": "4abc0a371a68d9f41295f6b1370489d0b9ae140117cef896144b5e70faed25dc",
           "start_ms": null,
-          "status": "machine-unreviewed",
+          "status": "not-required",
           "text": "Testimonies: AJACCIO (2A) 14.12.1976",
           "translation_text_sha256": "3e3de910ad9f25b8cc073597a4784b626942c5c6cf0618b480b2bffa89d11702"
         },
@@ -170,39 +170,16 @@
           "error": null,
           "field": "description",
           "page_id": "page-452e0f0ea9478fbc43d2f4a4",
-          "qa_findings": [
-            {
-              "added_in_translation": [],
-              "check": "times",
-              "missing_from_translation": [
-                "01:15",
-                "01:27"
-              ],
-              "severity": "error",
-              "status": "mismatch"
-            },
-            {
-              "added_in_translation": [
-                "1",
-                "1",
-                "15",
-                "27"
-              ],
-              "check": "numbers",
-              "missing_from_translation": [],
-              "severity": "warning",
-              "status": "mismatch"
-            }
-          ],
-          "review_status": "needs-review",
+          "qa_findings": [],
+          "review_status": "machine-unreviewed",
           "segment_id": "seg-8abfc40c327f0ac9b276eac0",
           "segment_index": 11,
           "source_segment_id": "seg-8abfc40c327f0ac9b276eac0",
           "source_text_sha256": "4ad66eb882147bd8abf95f17430a0ac6d8dab8d70d9531e1f62f570b4489923e",
           "start_ms": null,
-          "status": "needs-review",
-          "text": "Description: On Tuesday, December 14, 1976, between 01:15 and 01:27, a motorist observes an unusual light above the airport. A bright white sphere moves laterally and slowly, followed by a second sphere. They initially remain stationary before quickly ascending and disappearing. A gendarmerie investigation determines that this person witnessed the release of a weather balloon: all his observations perfectly describe the balloon's maneuvers.",
-          "translation_text_sha256": "f95fefa8be02ee0840118bbb36060b48e2e1b1a8ee7c9842cafd6bc13c58943b"
+          "status": "machine-unreviewed",
+          "text": "Description: On Tuesday, December 14, 1976, between 01:15 and 01:27, a motorist observes an unusual glow above the airport. A ball of intense white moves laterally and slowly, followed by a second ball. They initially stop before quickly ascending and disappearing. A gendarmerie investigation determines that this person witnessed the release of a weather balloon: all his observations perfectly describe the balloon's maneuvers.",
+          "translation_text_sha256": "f2b98f25e9244a72cc1cc1004fcde1b0bfb8e3c914c0d33084a9ecca2b4ffdfc"
         }
       ],
       "source_page_id": "page-452e0f0ea9478fbc43d2f4a4"
@@ -213,13 +190,13 @@
   "source_language": "fr-FR",
   "target_language": "en",
   "translation": {
-    "generated_at": "2026-08-26T07:50:29Z",
+    "generated_at": "2026-12-12T04:40:50Z",
     "method": "local-mlx-lm",
     "model": "mlx-community/aya-expanse-8b-4bit",
     "model_revision": "3a7cee37dd4ab4ed76642f61f6253da4748e63ba",
-    "prompt_sha256": "2212752d6ec719b84c87d65b09fe6ecd9c52f6b671c5f793ff2b80fd0934d6b0",
-    "review_status": "needs-review",
+    "prompt_sha256": "6e05a472dd3a9630569cd08a1cdb536271348d81c7b54228eca5c68644d7eee2",
+    "review_status": "machine-unreviewed",
     "runtime_version": "0.30.7",
-    "workflow_version": "fr-en-geipan-translation-prompt/v1"
+    "workflow_version": "fr-en-geipan-translation-prompt/v5"
   }
 }
