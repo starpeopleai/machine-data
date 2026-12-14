@@ -1,19 +1,15 @@
-{"schema": "ufo-files-archive-ocr/v1", "engine": "source-text-extraction/v4", "engine_mode": "embedded-text", "source_file": "Archives-for-the-Unexplained/documents/1948-01-30_The-Guardian-Australia---Killed-In-Plane-Explosion.pdf", "source_sha256": "da3f1105c10eba51d49b7ea3cb4ac601773076662ca83e32cc859a44765e8b97", "source_bytes": 116623, "source_mtime": 1790760933, "source_mtime_ns": 1790760933289207234, "source_ctime_ns": 1790760933988642666, "source_hash_basis": "archived-file", "created_utc": "2026-10-26T17:53:39.529618+00:00"}
+{"collection": "UFO Files Data Archive", "created_utc": "2026-12-14T01:51:23Z", "dpi": 600, "engine": "mac-m3-imagemagick-tesseract-vision-ocr", "engine_mode": "ocr", "lang": "eng", "pages": 1, "preprocessing": "imagemagick target 600dpi (oversized page boxes bounded to 40 megapixels and 9000 pixels per edge): plain gray/auto-orient plus deskew/normalize/contrast/threshold variants; scored Apple Vision OCR and tesseract psm candidates", "schema": "ufo-files-archive-ocr/v1", "source_bytes": 116623, "source_ctime_ns": 1796675782689166843, "source_file": "Archives-for-the-Unexplained/documents/1948-01-30_The-Guardian-Australia---Killed-In-Plane-Explosion.pdf", "source_mtime_ns": 1796675780414660829, "source_rel": "Archives-for-the-Unexplained/documents/1948-01-30_The-Guardian-Australia---Killed-In-Plane-Explosion.pdf", "source_sha256": "da3f1105c10eba51d49b7ea3cb4ac601773076662ca83e32cc859a44765e8b97"}
 
-Guardian (Perth, WA : 1937 - 1954), Friday 30 January 1948, page 5
-
-
-
-                   KILLED            IN PLANE
-
-            Killed     in
-                     plane explosion near    Frank
-        lin, Kentucky:   Captain Thomas    Mantell,
-        sent  to chase    a  "Flying Saucer"    over
-        Fort   Knox.     Plane   exploded in mid-
-        air.
-
-
-
-
-National Library of Australia                               http://nla.gov.au/nla.news-article266886652
+===== PAGE 1 =====
+{"alpha_words": 44, "chars": 319, "method": "ocr", "page": 1, "variant": "plain-vision"}
+Guardian (Perth, WA: 1937 - 1954), Friday 30 January 1948, page 5
+KILLED IN PLANE
+EXPLOSION
+Killed in plane explosion near Frank-
+lin, Kentucky: Captain Thomas Mantell,
+sent to chase a "Flying Saucer" over
+Fort Knox.
+Plane exploded in mid-
+air.
+National Library of Australia
+http://nla.gov.au/nla.news-article266886652
