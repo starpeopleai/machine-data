@@ -1,0 +1,27 @@
+{
+  "created_at": "2026-12-20T01:00:12Z",
+  "input_segments": 1514,
+  "kept_segments": 1512,
+  "removed_repeated_filler_segments": 0,
+  "long_gaps": [
+    {
+      "start": 14560,
+      "end": 25840,
+      "duration_ms": 11280
+    }
+  ],
+  "removed_repeated_filler": [],
+  "removed_empty_segments": 2,
+  "empty_segments": [
+    {
+      "line_number": 1096,
+      "start": 4350920,
+      "end": 4350920
+    },
+    {
+      "line_number": 1338,
+      "start": 5256120,
+      "end": 5256120
+    }
+  ]
+}
